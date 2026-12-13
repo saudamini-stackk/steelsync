@@ -1,0 +1,11 @@
+{
+  "incident_id": "PILOT_03",
+  "model_requested": "gemini-3.8-flash",
+  "ok": false,
+  "model_used": "gemini-3.8-flash",
+  "latency_ms": 8546.22,
+  "usage": null,
+  "error_code": "API_ERROR",
+  "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "parsed_json": null
+}

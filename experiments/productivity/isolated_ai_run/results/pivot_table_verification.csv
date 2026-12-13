@@ -1,0 +1,10 @@
+hazard,hazard_category,is_ambiguous,morning,evening,night,unknown_shift,total_occurrences,distinct_shifts,recurs_across_shifts,recurs_across_shifts_any,shift_classification
+Oil leakage,Slip and trip hazard,False,1,1,0,0,2,2,True,True,Recurring across shifts
+Abnormal clicking sound,Electrical hazard,False,0,1,0,0,1,1,False,False,Single known shift
+Acid mist escape,Airborne dust / fume hazard,False,1,0,0,0,1,1,False,False,Single known shift
+Exposed electrical cable,Electrical hazard,False,1,0,0,0,1,1,False,False,Single known shift
+Forklift blind-spot near miss,Mobile equipment / forklift hazard,False,1,0,0,0,1,1,False,False,Single known shift
+Overhead crane load swing,Crane & rigging hazard,False,1,0,0,0,1,1,False,False,Single known shift
+Unsecured floor grating,Structural / housekeeping hazard,False,0,0,1,0,1,1,False,False,Single known shift
+Unusual smell,Ambiguous / unconfirmed hazard,True,0,0,1,0,1,1,False,False,Single known shift
+Faint burning odour,Ambiguous / unconfirmed hazard,True,0,0,0,1,1,0,False,False,Unknown shift / Insufficient information

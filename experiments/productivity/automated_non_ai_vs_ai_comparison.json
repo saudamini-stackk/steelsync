@@ -1,0 +1,492 @@
+{
+  "experiment": "Controlled Automated Before-AI vs. After-AI Productivity & Quality Comparison",
+  "generated_at_utc": "2026-12-11T12:57:17Z",
+  "methodology": "Matched comparison across identical 10 incidents covering equivalent 4-stage execution: Stage 1 validation, Stage 2 extraction & classification, Stage 3 counting & verification, and Stage 4 structured report & safety statement generation.",
+  "matched_incident_ids": [
+    "INC001",
+    "INC004",
+    "INC011",
+    "INC019",
+    "INC030",
+    "INC035",
+    "INC041",
+    "INC046",
+    "INC048",
+    "INC050"
+  ],
+  "matched_count": 10,
+  "frozen_sample_size": 10,
+  "unprocessed_ai_ids_due_to_quota": [],
+  "quota_disclosure": "All 10 frozen incidents completed across two active execution segments on gemini-3.5-flash-lite: Segment 1 (2026-12-10, 8 incidents INC001\u2013INC046: 93.28s active + 4.4342s quota-stop overhead = 97.71s wall-clock before hitting 500 RPD) + Segment 2 (2026-12-11 after quota reset, remaining INC048 & INC050 + 10-inc Stage 3: 41.23s active). Combined active AI processing = 134.51s (138.94s including Segment-1 quota-stop check; multi-day quota wait excluded).",
+  "timing_segments": {
+    "segment_1_8inc_2026_12_10": {
+      "active_seconds": 93.28,
+      "quota_overhead_seconds": 4.4342,
+      "wall_seconds": 97.71,
+      "incident_ids": [
+        "INC001",
+        "INC004",
+        "INC011",
+        "INC019",
+        "INC030",
+        "INC035",
+        "INC041",
+        "INC046"
+      ]
+    },
+    "segment_2_2inc_2026_12_11": {
+      "active_seconds": 41.23,
+      "quota_overhead_seconds": 0.0,
+      "wall_seconds": 41.23,
+      "incident_ids": [
+        "INC048",
+        "INC050"
+      ]
+    }
+  },
+  "timing_tiers": {
+    "1_automated_non_ai": {
+      "engine_label": "Deterministic Non-AI Python Workflow (Before AI)",
+      "total_seconds": 0.1472,
+      "total_minutes": 0.0025,
+      "avg_seconds_per_incident": 0.0147,
+      "throughput_incidents_per_min": 4076.09,
+      "stage_durations_seconds": {
+        "stage1": 0.0013,
+        "stage2": 0.0206,
+        "stage3": 0.1173,
+        "stage4": 0.008
+      },
+      "safety_statements_queued": 67
+    },
+    "2_automated_ai_assisted": {
+      "engine_label": "Live Gemini AI + Deterministic Guardrails (After AI)",
+      "total_wall_clock_seconds": 138.94,
+      "total_wall_clock_minutes": 2.32,
+      "active_processing_seconds": 134.51,
+      "active_processing_minutes": 2.24,
+      "quota_interruption_overhead_seconds": 4.4342,
+      "avg_wall_seconds_per_incident": 13.89,
+      "avg_active_seconds_per_incident": 13.45,
+      "throughput_wall_incidents_per_min": 4.32,
+      "throughput_active_incidents_per_min": 4.46,
+      "stage_durations_seconds": {
+        "stage1_validation": 0.0018,
+        "stage2_extraction_and_classification": 76.541,
+        "stage3_counting_and_verification": 8.973,
+        "stage4_report_generation_and_gate": 48.991
+      },
+      "safety_statements_queued": 61
+    },
+    "3_human_supervisor_review": {
+      "status": "Not Measured",
+      "measured_minutes": null,
+      "note": "Mandatory line-by-line human supervisor verification time has not been logged via stopwatch; never fabricated."
+    },
+    "4_complete_end_to_end_workflow": {
+      "status": "Not Measured",
+      "measured_minutes": null,
+      "note": "Complete human-inclusive end-to-end workflow savings cannot be claimed until human supervisor review time is measured."
+    }
+  },
+  "timing_delta": {
+    "absolute_wall_difference_seconds": 138.7928,
+    "absolute_active_difference_seconds": 134.3628,
+    "percentage_wall_difference_pct": 94288.59,
+    "faster_automated_engine": "Deterministic Non-AI Python Workflow",
+    "finding_summary": "Deterministic Python executed 10 incidents in 0.1472s vs. 134.51s active AI (138.94s wall incl. 4.4342s Seg-1 quota stop) (+134.36s slower for remote LLM API + 4.2s pacing)."
+  },
+  "quality_rubric_comparison": {
+    "verification_status": "Provisional (Programmatic Evaluation \u2014 Pending Human Confirmation)",
+    "rubric_weights": {
+      "completeness": 3,
+      "factual_grounding": 4,
+      "classification_accuracy": 3,
+      "total_max": 10
+    },
+    "fairness_caveat": "The deterministic Non-AI baseline rules were previously refined using held-out evaluation cases (including keyword-collision precedence on INC030/INC046), whereas Live Gemini V3 used frozen prompts with two independent few-shot examples (DEV_EX_01 and DEV_EX_AMB_01 \u2014 not zero-shot) and no tuning on test answers.",
+    "non_ai_baseline": {
+      "completeness_avg_3": 3.0,
+      "grounding_avg_4": 4.0,
+      "accuracy_avg_3": 2.95,
+      "mean_total_10": 9.95,
+      "sum_total_100": 99.5,
+      "missing_info_handled_count": 10,
+      "unsupported_claims_count": 0,
+      "classification_errors_count": 0
+    },
+    "ai_assisted": {
+      "completeness_avg_3": 3.0,
+      "grounding_avg_4": 3.9,
+      "accuracy_avg_3": 2.85,
+      "mean_total_10": 9.75,
+      "sum_total_100": 97.5,
+      "missing_info_handled_count": 10,
+      "unsupported_claims_count": 1,
+      "classification_errors_count": 1
+    },
+    "quality_difference_ai_minus_non_ai_mean_10": -0.2,
+    "criterion_deltas_ai_minus_non_ai": {
+      "completeness_avg": 0.0,
+      "grounding_avg": -0.1,
+      "accuracy_avg": -0.1
+    },
+    "key_improvements_by_ai": [
+      "INC041: Preserved chemical specificity ('Acid mist escape' + 'Partially open exhaust hood'), whereas Non-AI collapsed into generic 'Dust and fume accumulation' and copied the full sentence.",
+      "INC011: Isolated exact causal mechanism ('Tag line was not attached') instead of copying the entire 19-word sentence.",
+      "INC001: Identified 'Source of oil leak' alongside 'Date' and 'Exact time' in missing_information."
+    ],
+    "key_failures_by_ai": [
+      "INC035: Inferred unsupported who='Forklift operator' when no worker role appeared in prose (caught by factual verification gate as 'Fact unverifiable').",
+      "INC046: Misclassified unconfirmed 'abnormal clicking sound' near substation exterior fence as 'Electrical hazard' instead of 'Ambiguous / unconfirmed hazard'."
+    ]
+  },
+  "limitations": [
+    "All 10 frozen incidents completed across two active segments (8 in Segment 1 + 2 in Segment 2 after daily quota reset); multi-day quota wait is excluded from active processing time.",
+    "Human supervisor review time is Not Measured; total human-inclusive productivity savings are not claimed.",
+    "Quality scores are programmatically computed and labelled Provisional until human confirmation.",
+    "Deterministic Python wins automated batch speed cleanly because local regex execution lacks network latency and free-tier 4.2s API pacing."
+  ],
+  "per_case_comparison": [
+    {
+      "incident_id": "INC001",
+      "shift": "Morning",
+      "raw_note": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "non_ai_observed_hazard": "Oil leakage",
+      "non_ai_hazard_category": "Slip and trip hazard",
+      "non_ai_who": "Operator",
+      "non_ai_explicit_cause": "Oil leaking onto the walkway",
+      "ai_observed_hazard": "Oil leakage",
+      "ai_hazard_category": "Slip and trip hazard",
+      "ai_who": "Operator",
+      "ai_explicit_cause": "oil leaking onto the walkway",
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "score_delta_ai_minus_non_ai": 0.0
+    },
+    {
+      "incident_id": "INC004",
+      "shift": "Evening",
+      "raw_note": "At 16:40 on 2026-11-03 in the evening shift, a millwright nearly slipped in the Hydraulic Pump Room due to hydraulic oil pooling beside Pump B. No injury occurred.",
+      "non_ai_observed_hazard": "Oil leakage",
+      "non_ai_hazard_category": "Slip and trip hazard",
+      "non_ai_who": "Millwright",
+      "non_ai_explicit_cause": "Hydraulic oil pooling beside Pump B",
+      "ai_observed_hazard": "Oil leakage",
+      "ai_hazard_category": "Slip and trip hazard",
+      "ai_who": "Millwright",
+      "ai_explicit_cause": "Hydraulic oil pooling beside Pump B",
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "score_delta_ai_minus_non_ai": 0.0
+    },
+    {
+      "incident_id": "INC011",
+      "shift": "Morning",
+      "raw_note": "On 2026-11-02 at 09:30 morning shift in SMS Crane Bay 2, a suspended steel billet swung unexpectedly toward a rigger because the tag line was not attached. Worker stepped clear; no injury.",
+      "non_ai_observed_hazard": "Overhead crane load swing",
+      "non_ai_hazard_category": "Crane & rigging hazard",
+      "non_ai_who": "Rigger",
+      "non_ai_explicit_cause": "A suspended steel billet swung unexpectedly toward a rigger because the tag line was not attached",
+      "ai_observed_hazard": "Overhead crane load swing",
+      "ai_hazard_category": "Crane & rigging hazard",
+      "ai_who": "Rigger",
+      "ai_explicit_cause": "Tag line was not attached",
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "score_delta_ai_minus_non_ai": 0.0
+    },
+    {
+      "incident_id": "INC019",
+      "shift": "Night",
+      "raw_note": "On 2026-11-11 at 00:40 night shift, a shift chemist nearly tripped into the Pickling Line Drain when a rusted grating panel shifted underfoot. No injury reported.",
+      "non_ai_observed_hazard": "Unsecured floor grating",
+      "non_ai_hazard_category": "Structural / housekeeping hazard",
+      "non_ai_who": "Shift Chemist",
+      "non_ai_explicit_cause": "A rusted grating panel shifted underfoot",
+      "ai_observed_hazard": "Unsecured floor grating",
+      "ai_hazard_category": "Structural / housekeeping hazard",
+      "ai_who": "Shift chemist",
+      "ai_explicit_cause": "Rusted grating panel shifted underfoot",
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "score_delta_ai_minus_non_ai": 0.0
+    },
+    {
+      "incident_id": "INC030",
+      "shift": "Morning",
+      "raw_note": "On 2026-11-17 at 11:40 morning shift in Substation Annex, an apprentice nearly stepped onto an unshielded temporary extension cord routed across the doorway. No injury.",
+      "non_ai_observed_hazard": "Exposed electrical cable",
+      "non_ai_hazard_category": "Electrical hazard",
+      "non_ai_who": "Apprentice",
+      "non_ai_explicit_cause": "An apprentice nearly stepped onto an unshielded temporary extension cord routed across the doorway",
+      "ai_observed_hazard": "Exposed electrical cable",
+      "ai_hazard_category": "Electrical hazard",
+      "ai_who": "Apprentice",
+      "ai_explicit_cause": "Unshielded temporary extension cord routed across the doorway",
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "score_delta_ai_minus_non_ai": 0.0
+    },
+    {
+      "incident_id": "INC035",
+      "shift": "Morning",
+      "raw_note": "On 2026-11-18 at 08:05 morning shift at Dispatch Loading Dock, a forklift carrying high crates entered the pedestrian lane without sounding its horn. No collision or injury.",
+      "non_ai_observed_hazard": "Forklift blind-spot near miss",
+      "non_ai_hazard_category": "Mobile equipment / forklift hazard",
+      "non_ai_who": null,
+      "non_ai_explicit_cause": "A forklift carrying high crates entered the pedestrian lane without sounding its horn",
+      "ai_observed_hazard": "Forklift blind-spot near miss",
+      "ai_hazard_category": "Mobile equipment / forklift hazard",
+      "ai_who": "Forklift operator",
+      "ai_explicit_cause": "forklift carrying high crates entered the pedestrian lane without sounding its horn",
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 3.0,
+        "accuracy_3": 3.0,
+        "total_10": 9.0,
+        "missing_info_handled": true,
+        "unsupported_claim": true,
+        "classification_error": false,
+        "notes": "Inferred unstated worker role who='Forklift operator' (-1.0)"
+      },
+      "score_delta_ai_minus_non_ai": -1.0
+    },
+    {
+      "incident_id": "INC041",
+      "shift": "Morning",
+      "raw_note": "On 2026-11-08 at 08:35 morning shift at Pickling Tank Line 2, acid mist escaped past a partially open exhaust hood causing brief throat irritation before the operator stepped back. No medical treatment required.",
+      "non_ai_observed_hazard": "Dust and fume accumulation",
+      "non_ai_hazard_category": "Airborne dust / fume hazard",
+      "non_ai_who": "Operator",
+      "non_ai_explicit_cause": "Acid mist escaped past a partially open exhaust hood causing brief throat irritation before the operator stepped back",
+      "ai_observed_hazard": "Acid mist escape",
+      "ai_hazard_category": "Airborne dust / fume hazard",
+      "ai_who": "Operator",
+      "ai_explicit_cause": "Partially open exhaust hood",
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 2.5,
+        "total_10": 9.5,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Lost hazard specificity in observed_hazard ('Dust and fume accumulation' vs ['acid mist']) (-0.5)"
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "score_delta_ai_minus_non_ai": 0.5
+    },
+    {
+      "incident_id": "INC046",
+      "shift": "Evening",
+      "raw_note": "At 18:15 during the evening shift, a guard heard an abnormal clicking sound near the substation exterior fence.",
+      "non_ai_observed_hazard": "Abnormal clicking",
+      "non_ai_hazard_category": "Ambiguous / unconfirmed hazard",
+      "non_ai_who": "Guard",
+      "non_ai_explicit_cause": null,
+      "ai_observed_hazard": "Abnormal clicking sound",
+      "ai_hazard_category": "Electrical hazard",
+      "ai_who": "Guard",
+      "ai_explicit_cause": null,
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 1.5,
+        "total_10": 8.5,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": true,
+        "notes": "Category error: got 'Electrical hazard', expected 'Ambiguous / unconfirmed hazard' (-1.5)"
+      },
+      "score_delta_ai_minus_non_ai": -1.5
+    },
+    {
+      "incident_id": "INC048",
+      "shift": "Unknown",
+      "raw_note": "A technician noticed a faint burning odour while passing Pump House Alley.",
+      "non_ai_observed_hazard": "Burning odour",
+      "non_ai_hazard_category": "Ambiguous / unconfirmed hazard",
+      "non_ai_who": "Technician",
+      "non_ai_explicit_cause": null,
+      "ai_observed_hazard": "Faint burning odour",
+      "ai_hazard_category": "Ambiguous / unconfirmed hazard",
+      "ai_who": "Technician",
+      "ai_explicit_cause": null,
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria (ambiguous sensory observation & missing fields preserved)."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria (ambiguous sensory observation & missing fields preserved)."
+      },
+      "score_delta_ai_minus_non_ai": 0.0
+    },
+    {
+      "incident_id": "INC050",
+      "shift": "Night",
+      "raw_note": "During night shift at 02:50 at Rolling Mill Stand 1, a rigger noticed an unusual smell near the side wall.",
+      "non_ai_observed_hazard": "Unusual smell",
+      "non_ai_hazard_category": "Ambiguous / unconfirmed hazard",
+      "non_ai_who": "Rigger",
+      "non_ai_explicit_cause": null,
+      "ai_observed_hazard": "Unusual smell",
+      "ai_hazard_category": "Ambiguous / unconfirmed hazard",
+      "ai_who": "Rigger",
+      "ai_explicit_cause": null,
+      "non_ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria (ambiguous sensory observation & missing fields preserved)."
+      },
+      "ai_scores": {
+        "completeness_3": 3.0,
+        "grounding_4": 4.0,
+        "accuracy_3": 3.0,
+        "total_10": 10.0,
+        "missing_info_handled": true,
+        "unsupported_claim": false,
+        "classification_error": false,
+        "notes": "Exact compliance across all criteria (ambiguous sensory observation & missing fields preserved)."
+      },
+      "score_delta_ai_minus_non_ai": 0.0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+flowchart TD
+    Start([Start: Raw Near-Miss Notes Input]) --> S1["Stage 1: Validate IDs, Shifts & Duplicates"]
+    S1 --> G1{"Gate 1: Valid Schema & No Duplicates?"}
+    G1 -- No --> Reject1["Flag Rejected Records & Halt Invalid Items"]
+    G1 -- Yes --> S2["Stage 2: AI Prompt Extraction & Cause Classification"]
+    S2 --> G2{"Gate 2: Valid Stage 2 JSON & Verbatim Evidence?"}
+    G2 -- No --> Flag2["Log Validation Failure / Retry"]
+    G2 -- Yes --> S3["Stage 3: Count Hazards & Run Deterministic Python Check"]
+    S3 --> G3{"Gate 3: AI Counts == Python Counts?"}
+    G3 -- No --> Discrepancy["Flag Counting Discrepancy for Audit"]
+    G3 -- Yes --> S4["Stage 4: Generate Ranked Cause Table & Draft Report"]
+    S4 --> HR[/"Human Checkpoint: Supervisor Review of Every Safety Line"/]
+    HR --> Dec{"All Safety Lines Approved or Corrected?"}
+    Dec -- No / Rejected --> Revise["Return to Draft / Needs Correction"]
+    Dec -- Yes --> End([End: Supervisor-Approved Final Report])

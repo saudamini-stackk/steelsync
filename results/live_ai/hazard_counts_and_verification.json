@@ -1,0 +1,1772 @@
+{
+  "active_mode": "gemini_api",
+  "count_source_label": "Independent Python Deterministic Verification (Checked against AI counts)",
+  "total_records_counted": 110,
+  "unknown_shift_count": 2,
+  "hazard_counts": [
+    {
+      "hazard": "Oil leakage",
+      "hazard_category": "Slip and trip hazard",
+      "is_ambiguous": false,
+      "morning": 6,
+      "evening": 4,
+      "night": 4,
+      "unknown_shift": 0,
+      "total_occurrences": 14,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Overhead crane load swing",
+      "hazard_category": "Crane & rigging hazard",
+      "is_ambiguous": false,
+      "morning": 4,
+      "evening": 4,
+      "night": 4,
+      "unknown_shift": 0,
+      "total_occurrences": 12,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Exposed electrical cable",
+      "hazard_category": "Electrical hazard",
+      "is_ambiguous": false,
+      "morning": 4,
+      "evening": 4,
+      "night": 3,
+      "unknown_shift": 0,
+      "total_occurrences": 11,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Forklift blind-spot near miss",
+      "hazard_category": "Mobile equipment / forklift hazard",
+      "is_ambiguous": false,
+      "morning": 4,
+      "evening": 3,
+      "night": 4,
+      "unknown_shift": 0,
+      "total_occurrences": 11,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Hot slag splash",
+      "hazard_category": "Thermal / molten splash hazard",
+      "is_ambiguous": false,
+      "morning": 4,
+      "evening": 3,
+      "night": 4,
+      "unknown_shift": 0,
+      "total_occurrences": 11,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Missing machine guard",
+      "hazard_category": "Mechanical / machine guarding",
+      "is_ambiguous": false,
+      "morning": 4,
+      "evening": 4,
+      "night": 3,
+      "unknown_shift": 0,
+      "total_occurrences": 11,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Unsecured floor grating",
+      "hazard_category": "Structural / housekeeping hazard",
+      "is_ambiguous": false,
+      "morning": 4,
+      "evening": 3,
+      "night": 4,
+      "unknown_shift": 0,
+      "total_occurrences": 11,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Dust and fume accumulation",
+      "hazard_category": "Airborne dust / fume hazard",
+      "is_ambiguous": false,
+      "morning": 2,
+      "evening": 4,
+      "night": 3,
+      "unknown_shift": 0,
+      "total_occurrences": 9,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Unusual smell",
+      "hazard_category": "Ambiguous / unconfirmed hazard",
+      "is_ambiguous": true,
+      "morning": 2,
+      "evening": 2,
+      "night": 2,
+      "unknown_shift": 1,
+      "total_occurrences": 7,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": false,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Wet / slippery floor",
+      "hazard_category": "Slip and trip hazard",
+      "is_ambiguous": false,
+      "morning": 3,
+      "evening": 2,
+      "night": 2,
+      "unknown_shift": 0,
+      "total_occurrences": 7,
+      "distinct_shifts": 3,
+      "recurs_across_shifts": true,
+      "recurs_across_shifts_any": true,
+      "shift_classification": "Recurring across shifts"
+    },
+    {
+      "hazard": "Abnormal clicking sound",
+      "hazard_category": "Electrical hazard",
+      "is_ambiguous": false,
+      "morning": 0,
+      "evening": 1,
+      "night": 0,
+      "unknown_shift": 0,
+      "total_occurrences": 1,
+      "distinct_shifts": 1,
+      "recurs_across_shifts": false,
+      "recurs_across_shifts_any": false,
+      "shift_classification": "Single known shift"
+    },
+    {
+      "hazard": "Accumulated oil",
+      "hazard_category": "Slip and trip hazard",
+      "is_ambiguous": false,
+      "morning": 0,
+      "evening": 0,
+      "night": 1,
+      "unknown_shift": 0,
+      "total_occurrences": 1,
+      "distinct_shifts": 1,
+      "recurs_across_shifts": false,
+      "recurs_across_shifts_any": false,
+      "shift_classification": "Single known shift"
+    },
+    {
+      "hazard": "Acid mist escape",
+      "hazard_category": "Airborne dust / fume hazard",
+      "is_ambiguous": false,
+      "morning": 1,
+      "evening": 0,
+      "night": 0,
+      "unknown_shift": 0,
+      "total_occurrences": 1,
+      "distinct_shifts": 1,
+      "recurs_across_shifts": false,
+      "recurs_across_shifts_any": false,
+      "shift_classification": "Single known shift"
+    },
+    {
+      "hazard": "Strange vibration",
+      "hazard_category": "Ambiguous / unconfirmed hazard",
+      "is_ambiguous": true,
+      "morning": 1,
+      "evening": 0,
+      "night": 0,
+      "unknown_shift": 0,
+      "total_occurrences": 1,
+      "distinct_shifts": 1,
+      "recurs_across_shifts": false,
+      "recurs_across_shifts_any": false,
+      "shift_classification": "Single known shift"
+    },
+    {
+      "hazard": "Unusual smell near the side wall",
+      "hazard_category": "Ambiguous / unconfirmed hazard",
+      "is_ambiguous": true,
+      "morning": 0,
+      "evening": 0,
+      "night": 1,
+      "unknown_shift": 0,
+      "total_occurrences": 1,
+      "distinct_shifts": 1,
+      "recurs_across_shifts": false,
+      "recurs_across_shifts_any": false,
+      "shift_classification": "Single known shift"
+    },
+    {
+      "hazard": "Faint burning odour",
+      "hazard_category": "Ambiguous / unconfirmed hazard",
+      "is_ambiguous": true,
+      "morning": 0,
+      "evening": 0,
+      "night": 0,
+      "unknown_shift": 1,
+      "total_occurrences": 1,
+      "distinct_shifts": 0,
+      "recurs_across_shifts": false,
+      "recurs_across_shifts_any": false,
+      "shift_classification": "Unknown shift / Insufficient information"
+    }
+  ],
+  "category_counts": [
+    {
+      "category": "Slip and trip hazard",
+      "morning": 9,
+      "evening": 6,
+      "night": 7,
+      "unknown_shift": 0,
+      "total": 22,
+      "is_ambiguous": false
+    },
+    {
+      "category": "Crane & rigging hazard",
+      "morning": 4,
+      "evening": 4,
+      "night": 4,
+      "unknown_shift": 0,
+      "total": 12,
+      "is_ambiguous": false
+    },
+    {
+      "category": "Electrical hazard",
+      "morning": 4,
+      "evening": 5,
+      "night": 3,
+      "unknown_shift": 0,
+      "total": 12,
+      "is_ambiguous": false
+    },
+    {
+      "category": "Mechanical / machine guarding",
+      "morning": 4,
+      "evening": 4,
+      "night": 3,
+      "unknown_shift": 0,
+      "total": 11,
+      "is_ambiguous": false
+    },
+    {
+      "category": "Mobile equipment / forklift hazard",
+      "morning": 4,
+      "evening": 3,
+      "night": 4,
+      "unknown_shift": 0,
+      "total": 11,
+      "is_ambiguous": false
+    },
+    {
+      "category": "Structural / housekeeping hazard",
+      "morning": 4,
+      "evening": 3,
+      "night": 4,
+      "unknown_shift": 0,
+      "total": 11,
+      "is_ambiguous": false
+    },
+    {
+      "category": "Thermal / molten splash hazard",
+      "morning": 4,
+      "evening": 3,
+      "night": 4,
+      "unknown_shift": 0,
+      "total": 11,
+      "is_ambiguous": false
+    },
+    {
+      "category": "Airborne dust / fume hazard",
+      "morning": 3,
+      "evening": 4,
+      "night": 3,
+      "unknown_shift": 0,
+      "total": 10,
+      "is_ambiguous": false
+    },
+    {
+      "category": "Ambiguous / unconfirmed hazard",
+      "morning": 3,
+      "evening": 2,
+      "night": 3,
+      "unknown_shift": 2,
+      "total": 10,
+      "is_ambiguous": true
+    }
+  ],
+  "contributing_condition_counts": [
+    {
+      "cause": "Mobile equipment blind-spot / no-horn movement",
+      "morning": 7,
+      "evening": 4,
+      "night": 5,
+      "unknown_shift": 0,
+      "count": 16,
+      "incident_ids": [
+        "INC032",
+        "INC033",
+        "INC034",
+        "INC035",
+        "INC036",
+        "INC054",
+        "INC056",
+        "INC062",
+        "INC066",
+        "INC076",
+        "INC078",
+        "INC086",
+        "INC094",
+        "INC096",
+        "INC102",
+        "INC106"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC032",
+          "quote": "a reversing forklift with an obstructed rear view"
+        },
+        {
+          "incident_id": "INC033",
+          "quote": "forklift braked abruptly at a blind corner when a pedestrian stepped past stacked pallets without a convex mirror check"
+        },
+        {
+          "incident_id": "INC034",
+          "quote": "headlight was dim in the poorly lit bay"
+        },
+        {
+          "incident_id": "INC035",
+          "quote": "forklift carrying high crates entered the pedestrian lane without sounding its horn"
+        },
+        {
+          "incident_id": "INC036",
+          "quote": "a reach truck rounded the rack corner too fast"
+        },
+        {
+          "incident_id": "INC054",
+          "quote": "missing safety guard over the drive belt"
+        },
+        {
+          "incident_id": "INC056",
+          "quote": "forklift reversed at a blind junction without horn"
+        },
+        {
+          "incident_id": "INC062",
+          "quote": "a suspended coil swung sideways across the bay during lifting"
+        },
+        {
+          "incident_id": "INC066",
+          "quote": "forklift reversed at a blind junction without horn"
+        },
+        {
+          "incident_id": "INC076",
+          "quote": "forklift reversed at a blind junction without horn"
+        },
+        {
+          "incident_id": "INC078",
+          "quote": "dense metallic dust cloud near the transfer chute while ventilation lagged"
+        },
+        {
+          "incident_id": "INC086",
+          "quote": "forklift reversed at a blind junction without horn"
+        },
+        {
+          "incident_id": "INC094",
+          "quote": "missing safety guard over the drive belt"
+        },
+        {
+          "incident_id": "INC096",
+          "quote": "forklift reversed at a blind junction without horn"
+        },
+        {
+          "incident_id": "INC102",
+          "quote": "a suspended coil swung sideways across the bay during lifting"
+        },
+        {
+          "incident_id": "INC106",
+          "quote": "forklift reversed at a blind junction without horn"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Oil leakage onto walkway / floor",
+      "morning": 6,
+      "evening": 4,
+      "night": 5,
+      "unknown_shift": 0,
+      "count": 15,
+      "incident_ids": [
+        "INC001",
+        "INC003",
+        "INC004",
+        "INC005",
+        "INC006",
+        "INC007",
+        "INC008",
+        "INC009",
+        "INC010",
+        "INC051",
+        "INC061",
+        "INC071",
+        "INC081",
+        "INC091",
+        "INC101"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC001",
+          "quote": "oil leaking onto the walkway"
+        },
+        {
+          "incident_id": "INC003",
+          "quote": "a patch of lubricating oil dripping from Rolling Mill Stand 2"
+        },
+        {
+          "incident_id": "INC004",
+          "quote": "hydraulic oil pooling beside Pump B"
+        },
+        {
+          "incident_id": "INC005",
+          "quote": "leaked gear oil coated the steel floor plate"
+        },
+        {
+          "incident_id": "INC006",
+          "quote": "coolant oil spilled onto the access path"
+        },
+        {
+          "incident_id": "INC007",
+          "quote": "oil slick on the walkway"
+        },
+        {
+          "incident_id": "INC008",
+          "quote": "spilled cutting oil"
+        },
+        {
+          "incident_id": "INC009",
+          "quote": "hydraulic fluid leaked onto the floor mat"
+        },
+        {
+          "incident_id": "INC010",
+          "quote": "oil had accumulated near the inspection pit"
+        },
+        {
+          "incident_id": "INC051",
+          "quote": "oil leaking from the gearbox onto the walkway"
+        },
+        {
+          "incident_id": "INC061",
+          "quote": "oil leaking from the gearbox onto the walkway"
+        },
+        {
+          "incident_id": "INC071",
+          "quote": "oil leaking from the gearbox onto the walkway"
+        },
+        {
+          "incident_id": "INC081",
+          "quote": "oil leaking from the gearbox onto the walkway"
+        },
+        {
+          "incident_id": "INC091",
+          "quote": "oil leaking from the gearbox onto the walkway"
+        },
+        {
+          "incident_id": "INC101",
+          "quote": "oil leaking from the gearbox onto the walkway"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Suspended load swinging",
+      "morning": 4,
+      "evening": 4,
+      "night": 4,
+      "unknown_shift": 0,
+      "count": 12,
+      "incident_ids": [
+        "INC011",
+        "INC012",
+        "INC013",
+        "INC014",
+        "INC015",
+        "INC016",
+        "INC052",
+        "INC062",
+        "INC072",
+        "INC082",
+        "INC092",
+        "INC102"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC011",
+          "quote": "tag line was not attached"
+        },
+        {
+          "incident_id": "INC012",
+          "quote": "overhead crane load drifted sideways during rapid trolley braking"
+        },
+        {
+          "incident_id": "INC013",
+          "quote": "warning horn failed to sound"
+        },
+        {
+          "incident_id": "INC014",
+          "quote": "empty ladle hook swung sharply when lifted off-centre"
+        },
+        {
+          "incident_id": "INC015",
+          "quote": "a plate stack swayed during hoist start"
+        },
+        {
+          "incident_id": "INC016",
+          "quote": "a crane-carried coil swung due to uneven sling tension"
+        },
+        {
+          "incident_id": "INC052",
+          "quote": "suspended coil swung sideways across the bay during lifting"
+        },
+        {
+          "incident_id": "INC062",
+          "quote": "a suspended coil swung sideways across the bay during lifting"
+        },
+        {
+          "incident_id": "INC072",
+          "quote": "suspended coil swung sideways across the bay during lifting"
+        },
+        {
+          "incident_id": "INC082",
+          "quote": "a suspended coil swung sideways across the bay during lifting"
+        },
+        {
+          "incident_id": "INC092",
+          "quote": "suspended coil swung sideways across the bay during lifting"
+        },
+        {
+          "incident_id": "INC102",
+          "quote": "a suspended coil swung sideways across the bay during lifting"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Exposed or damaged electrical cable",
+      "morning": 4,
+      "evening": 4,
+      "night": 3,
+      "unknown_shift": 0,
+      "count": 11,
+      "incident_ids": [
+        "INC027",
+        "INC028",
+        "INC029",
+        "INC030",
+        "INC031",
+        "INC055",
+        "INC065",
+        "INC075",
+        "INC085",
+        "INC095",
+        "INC105"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC027",
+          "quote": "frayed insulation exposing copper strands on a 440V welding lead"
+        },
+        {
+          "incident_id": "INC028",
+          "quote": "loose junction box cover with hanging live wire leads"
+        },
+        {
+          "incident_id": "INC029",
+          "quote": "pinched portable floodlight cable sparking lightly against a metal rail"
+        },
+        {
+          "incident_id": "INC030",
+          "quote": "unshielded temporary extension cord routed across the doorway"
+        },
+        {
+          "incident_id": "INC031",
+          "quote": "a heavy power cable had crushed outer sheathing where a cart rolled over it"
+        },
+        {
+          "incident_id": "INC055",
+          "quote": "damaged power cable with exposed conductors"
+        },
+        {
+          "incident_id": "INC065",
+          "quote": "damaged power cable with exposed conductors"
+        },
+        {
+          "incident_id": "INC075",
+          "quote": "damaged power cable with exposed conductors"
+        },
+        {
+          "incident_id": "INC085",
+          "quote": "During evening shift at 19:25 in Coil Yard North, a electrician noticed a damaged power cable with exposed conductors near the access ladder. No shock or injury."
+        },
+        {
+          "incident_id": "INC095",
+          "quote": "During night shift at 05:35 in Coil Yard North, a inspector noticed a damaged power cable with exposed conductors near the access ladder. No shock or injury."
+        },
+        {
+          "incident_id": "INC105",
+          "quote": "damaged power cable with exposed conductors"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Loose / unsecured floor grating",
+      "morning": 4,
+      "evening": 3,
+      "night": 4,
+      "unknown_shift": 0,
+      "count": 11,
+      "incident_ids": [
+        "INC017",
+        "INC018",
+        "INC019",
+        "INC020",
+        "INC021",
+        "INC053",
+        "INC063",
+        "INC073",
+        "INC083",
+        "INC093",
+        "INC103"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC017",
+          "quote": "two anchor clips were missing"
+        },
+        {
+          "incident_id": "INC018",
+          "quote": "unbolted trench cover near the Cooling Bed Trench which tilted under weight"
+        },
+        {
+          "incident_id": "INC019",
+          "quote": "rusted grating panel shifted underfoot"
+        },
+        {
+          "incident_id": "INC020",
+          "quote": "missing clamp on floor grating that rocked when stepped on"
+        },
+        {
+          "incident_id": "INC021",
+          "quote": "raised grating edge with no barricade tape"
+        },
+        {
+          "incident_id": "INC053",
+          "quote": "unsecured floor grating shifted underfoot"
+        },
+        {
+          "incident_id": "INC063",
+          "quote": "unsecured floor grating shifted underfoot"
+        },
+        {
+          "incident_id": "INC073",
+          "quote": "unsecured floor grating shifted underfoot"
+        },
+        {
+          "incident_id": "INC083",
+          "quote": "unsecured floor grating shifted underfoot"
+        },
+        {
+          "incident_id": "INC093",
+          "quote": "unsecured floor grating shifted underfoot"
+        },
+        {
+          "incident_id": "INC103",
+          "quote": "unsecured floor grating shifted underfoot"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Missing or open machine guard",
+      "morning": 4,
+      "evening": 4,
+      "night": 3,
+      "unknown_shift": 0,
+      "count": 11,
+      "incident_ids": [
+        "INC022",
+        "INC023",
+        "INC024",
+        "INC025",
+        "INC026",
+        "INC054",
+        "INC064",
+        "INC074",
+        "INC084",
+        "INC094",
+        "INC104"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC022",
+          "quote": "belt drive guard was left open"
+        },
+        {
+          "incident_id": "INC023",
+          "quote": "exposed rotating chuck because the interlock shield had been removed"
+        },
+        {
+          "incident_id": "INC024",
+          "quote": "missing side safety cover over the pinch rollers"
+        },
+        {
+          "incident_id": "INC025",
+          "quote": "a spark shield was missing on Grinder 3 during test run"
+        },
+        {
+          "incident_id": "INC026",
+          "quote": "unguarded coupling that lacked its yellow protective cage"
+        },
+        {
+          "incident_id": "INC054",
+          "quote": "missing safety guard over the drive belt"
+        },
+        {
+          "incident_id": "INC064",
+          "quote": "missing safety guard over the drive belt"
+        },
+        {
+          "incident_id": "INC074",
+          "quote": "missing safety guard over the drive belt"
+        },
+        {
+          "incident_id": "INC084",
+          "quote": "missing safety guard over the drive belt"
+        },
+        {
+          "incident_id": "INC094",
+          "quote": "missing safety guard over the drive belt"
+        },
+        {
+          "incident_id": "INC104",
+          "quote": "missing safety guard over the drive belt"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Hot slag / molten splash onto walkway",
+      "morning": 4,
+      "evening": 3,
+      "night": 3,
+      "unknown_shift": 0,
+      "count": 10,
+      "incident_ids": [
+        "INC037",
+        "INC038",
+        "INC039",
+        "INC040",
+        "INC057",
+        "INC067",
+        "INC077",
+        "INC087",
+        "INC097",
+        "INC107"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC037",
+          "quote": "small droplets of hot slag splashed over the runner lip"
+        },
+        {
+          "incident_id": "INC038",
+          "quote": "molten sparks sprayed during tapping when damp scrap was charged"
+        },
+        {
+          "incident_id": "INC039",
+          "quote": "hot scale popped from the mold face toward a strand operator"
+        },
+        {
+          "incident_id": "INC040",
+          "quote": "slag overflowed slightly from the slag pot rim near the walkway chain"
+        },
+        {
+          "incident_id": "INC057",
+          "quote": "hot slag droplets splashed onto the walkway edge behind the heat shield"
+        },
+        {
+          "incident_id": "INC067",
+          "quote": "hot slag droplets splashed onto the walkway edge behind the heat shield"
+        },
+        {
+          "incident_id": "INC077",
+          "quote": "hot slag droplets splashed onto the walkway edge behind the heat shield"
+        },
+        {
+          "incident_id": "INC087",
+          "quote": "hot slag droplets splashed onto the walkway edge behind the heat shield"
+        },
+        {
+          "incident_id": "INC097",
+          "quote": "hot slag droplets splashed onto the walkway edge"
+        },
+        {
+          "incident_id": "INC107",
+          "quote": "hot slag droplets splashed onto the walkway edge behind the heat shield"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Inadequate dust / fume containment or ventilation",
+      "morning": 3,
+      "evening": 4,
+      "night": 3,
+      "unknown_shift": 0,
+      "count": 10,
+      "incident_ids": [
+        "INC041",
+        "INC042",
+        "INC043",
+        "INC044",
+        "INC058",
+        "INC068",
+        "INC078",
+        "INC088",
+        "INC098",
+        "INC108"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC041",
+          "quote": "acid mist escaped past a partially open exhaust hood"
+        },
+        {
+          "incident_id": "INC042",
+          "quote": "heavy iron ore dust plumed around conveyor transfer chute 4 when a side skirt seal detached"
+        },
+        {
+          "incident_id": "INC043",
+          "quote": "welding fumes accumulated near the strip joiner because the local extraction fan was switched off"
+        },
+        {
+          "incident_id": "INC044",
+          "quote": "fine lime dust drifted across the inspection stairs after a hopper hatch latch loosened"
+        },
+        {
+          "incident_id": "INC058",
+          "quote": "dense metallic dust cloud near the transfer chute while ventilation lagged"
+        },
+        {
+          "incident_id": "INC068",
+          "quote": "dense metallic dust cloud near the transfer chute while ventilation lagged"
+        },
+        {
+          "incident_id": "INC078",
+          "quote": "dense metallic dust cloud near the transfer chute while ventilation lagged"
+        },
+        {
+          "incident_id": "INC088",
+          "quote": "dense metallic dust cloud near the transfer chute while ventilation lagged"
+        },
+        {
+          "incident_id": "INC098",
+          "quote": "dense metallic dust cloud near the transfer chute while ventilation lagged"
+        },
+        {
+          "incident_id": "INC108",
+          "quote": "dense metallic dust cloud near the transfer chute while ventilation lagged"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Unresolved / Ambiguous (cause not stated)",
+      "morning": 3,
+      "evening": 2,
+      "night": 3,
+      "unknown_shift": 2,
+      "count": 10,
+      "incident_ids": [
+        "INC002",
+        "INC045",
+        "INC048",
+        "INC050",
+        "INC060",
+        "INC070",
+        "INC080",
+        "INC090",
+        "INC100",
+        "INC110"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC002",
+          "quote": "unusual smell near the assembly area"
+        },
+        {
+          "incident_id": "INC045",
+          "quote": "strange vibration"
+        },
+        {
+          "incident_id": "INC048",
+          "quote": "faint burning odour"
+        },
+        {
+          "incident_id": "INC050",
+          "quote": "unusual smell near the side wall"
+        },
+        {
+          "incident_id": "INC060",
+          "quote": "an unusual smell near the side wall"
+        },
+        {
+          "incident_id": "INC070",
+          "quote": "unusual smell near the side wall"
+        },
+        {
+          "incident_id": "INC080",
+          "quote": "an unusual smell near the side wall"
+        },
+        {
+          "incident_id": "INC090",
+          "quote": "unusual smell near the side wall"
+        },
+        {
+          "incident_id": "INC100",
+          "quote": "an unusual smell near the side wall"
+        },
+        {
+          "incident_id": "INC110",
+          "quote": "an unusual smell near the side wall"
+        }
+      ],
+      "verification_status": "Unresolved \u2014 requires field investigation",
+      "is_unspecified": true
+    },
+    {
+      "cause": "Water pooling on floor",
+      "morning": 2,
+      "evening": 2,
+      "night": 2,
+      "unknown_shift": 0,
+      "count": 6,
+      "incident_ids": [
+        "INC059",
+        "INC069",
+        "INC079",
+        "INC089",
+        "INC099",
+        "INC109"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC059",
+          "quote": "water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC069",
+          "quote": "water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC079",
+          "quote": "water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC089",
+          "quote": "water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC099",
+          "quote": "water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC109",
+          "quote": "water pooling on the painted concrete floor"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    },
+    {
+      "cause": "Unresolved (cannot safely normalise)",
+      "morning": 1,
+      "evening": 1,
+      "night": 1,
+      "unknown_shift": 0,
+      "count": 3,
+      "incident_ids": [
+        "INC046",
+        "INC047",
+        "INC049"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC046",
+          "quote": "abnormal clicking sound near the substation exterior fence"
+        },
+        {
+          "incident_id": "INC047",
+          "quote": "sudden draft of warm air"
+        },
+        {
+          "incident_id": "INC049",
+          "quote": "puddle of clear liquid"
+        }
+      ],
+      "verification_status": "Unresolved \u2014 requires human classification",
+      "is_unspecified": true
+    },
+    {
+      "cause": "Local extraction fan switched off",
+      "morning": 0,
+      "evening": 0,
+      "night": 1,
+      "unknown_shift": 0,
+      "count": 1,
+      "incident_ids": [
+        "INC043"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC043",
+          "quote": "because the local extraction fan was switched off"
+        }
+      ],
+      "verification_status": "Pending supervisor review",
+      "is_unspecified": false
+    }
+  ],
+  "explicit_causal_mechanisms": [
+    {
+      "mechanism": "Local ventilation lagging during transfer",
+      "count": 6,
+      "incident_ids": [
+        "INC058",
+        "INC068",
+        "INC078",
+        "INC088",
+        "INC098",
+        "INC108"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC058",
+          "quote": "while ventilation lagged"
+        },
+        {
+          "incident_id": "INC068",
+          "quote": "while ventilation lagged"
+        },
+        {
+          "incident_id": "INC078",
+          "quote": "while ventilation lagged"
+        },
+        {
+          "incident_id": "INC088",
+          "quote": "while ventilation lagged"
+        },
+        {
+          "incident_id": "INC098",
+          "quote": "while ventilation lagged"
+        },
+        {
+          "incident_id": "INC108",
+          "quote": "while ventilation lagged"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Of water pooling on the painted concrete floor",
+      "count": 6,
+      "incident_ids": [
+        "INC059",
+        "INC069",
+        "INC079",
+        "INC089",
+        "INC099",
+        "INC109"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC059",
+          "quote": "because of water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC069",
+          "quote": "because of water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC079",
+          "quote": "because of water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC089",
+          "quote": "because of water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC099",
+          "quote": "because of water pooling on the painted concrete floor"
+        },
+        {
+          "incident_id": "INC109",
+          "quote": "because of water pooling on the painted concrete floor"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Cart rolled over power cable",
+      "count": 1,
+      "incident_ids": [
+        "INC031"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC031",
+          "quote": "cart rolled over it"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Conveyor transfer skirt seal detached",
+      "count": 1,
+      "incident_ids": [
+        "INC042"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC042",
+          "quote": "side skirt seal detached"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Crane warning horn failed to sound",
+      "count": 1,
+      "incident_ids": [
+        "INC013"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC013",
+          "quote": "warning horn failed to sound"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Damp scrap charged during tapping",
+      "count": 1,
+      "incident_ids": [
+        "INC038"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC038",
+          "quote": "damp scrap was charged"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Dim pallet-truck headlight in low-light bay",
+      "count": 1,
+      "incident_ids": [
+        "INC034"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC034",
+          "quote": "headlight was dim"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Drive guard left open after inspection",
+      "count": 1,
+      "incident_ids": [
+        "INC022"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC022",
+          "quote": "left open after routine inspection"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Exhaust hood partially open",
+      "count": 1,
+      "incident_ids": [
+        "INC041"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC041",
+          "quote": "partially open exhaust hood"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Forklift operated without sounding horn",
+      "count": 1,
+      "incident_ids": [
+        "INC035"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC035",
+          "quote": "without sounding its horn"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Forklift reversing with obstructed rear view",
+      "count": 1,
+      "incident_ids": [
+        "INC032"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC032",
+          "quote": "obstructed rear view"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Hopper hatch latch loosened",
+      "count": 1,
+      "incident_ids": [
+        "INC044"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC044",
+          "quote": "hopper hatch latch loosened"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Interlock shield removed",
+      "count": 1,
+      "incident_ids": [
+        "INC023"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC023",
+          "quote": "interlock shield had been removed"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Leaked gear oil coated the steel floor plate",
+      "count": 1,
+      "incident_ids": [
+        "INC005"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC005",
+          "quote": "because leaked gear oil coated the steel floor plate"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Local extraction fan switched off",
+      "count": 1,
+      "incident_ids": [
+        "INC043"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC043",
+          "quote": "local extraction fan was switched off"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Missing floor grating clamp",
+      "count": 1,
+      "incident_ids": [
+        "INC020"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC020",
+          "quote": "missing clamp on floor grating"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Missing floor grating clips",
+      "count": 1,
+      "incident_ids": [
+        "INC017"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC017",
+          "quote": "anchor clips were missing"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Missing grating anchor clips",
+      "count": 1,
+      "incident_ids": [
+        "INC017"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC017",
+          "quote": "two anchor clips were missing"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Oil had accumulated near the inspection pit",
+      "count": 1,
+      "incident_ids": [
+        "INC010"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC010",
+          "quote": "because oil had accumulated near the inspection pit"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Tag line not attached during crane lift",
+      "count": 1,
+      "incident_ids": [
+        "INC011"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC011",
+          "quote": "tag line was not attached"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    },
+    {
+      "mechanism": "Uneven crane sling tension",
+      "count": 1,
+      "incident_ids": [
+        "INC016"
+      ],
+      "supporting_quotations": [
+        {
+          "incident_id": "INC016",
+          "quote": "uneven sling tension"
+        }
+      ],
+      "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+    }
+  ],
+  "root_cause_counts": [
+    {
+      "root_cause": "Root cause not established",
+      "count": 110,
+      "status": "Root cause not established"
+    }
+  ],
+  "cross_shift_recurring_hazards": [
+    "Oil leakage",
+    "Overhead crane load swing",
+    "Exposed electrical cable",
+    "Forklift blind-spot near miss",
+    "Hot slag splash",
+    "Missing machine guard",
+    "Unsecured floor grating",
+    "Dust and fume accumulation",
+    "Wet / slippery floor"
+  ],
+  "recurring_ambiguous_observations": [
+    "Unusual smell"
+  ],
+  "ai_counting_stage": {
+    "prompt_id": "counting_v1",
+    "prompt_version": "1.0.1",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "records_submitted": 110,
+    "latency_ms": 4174.82,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 4174.82,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "ai_hazard_counts": [
+      {
+        "hazard": "Abnormal clicking sound",
+        "hazard_category": "Equipment Sound",
+        "morning": 0,
+        "evening": 1,
+        "night": 0,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false
+      },
+      {
+        "hazard": "Accumulated oil",
+        "hazard_category": "Spill/Leak",
+        "morning": 0,
+        "evening": 0,
+        "night": 1,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false
+      },
+      {
+        "hazard": "Acid mist escape",
+        "hazard_category": "Chemical",
+        "morning": 1,
+        "evening": 0,
+        "night": 0,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false
+      },
+      {
+        "hazard": "Dust and fume accumulation",
+        "hazard_category": "Air Quality",
+        "morning": 2,
+        "evening": 5,
+        "night": 3,
+        "unknown_shift": 0,
+        "total_occurrences": 10,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical",
+        "morning": 3,
+        "evening": 4,
+        "night": 3,
+        "unknown_shift": 0,
+        "total_occurrences": 10,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Faint burning odour",
+        "hazard_category": "Odor",
+        "morning": 0,
+        "evening": 0,
+        "night": 0,
+        "unknown_shift": 1,
+        "total_occurrences": 1,
+        "distinct_shifts": 0,
+        "recurs_across_shifts": false
+      },
+      {
+        "hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Traffic/Logistics",
+        "morning": 4,
+        "evening": 2,
+        "night": 4,
+        "unknown_shift": 0,
+        "total_occurrences": 10,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Hot slag splash",
+        "hazard_category": "Thermal",
+        "morning": 4,
+        "evening": 3,
+        "night": 3,
+        "unknown_shift": 0,
+        "total_occurrences": 10,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Missing machine guard",
+        "hazard_category": "Machinery",
+        "morning": 3,
+        "evening": 4,
+        "night": 3,
+        "unknown_shift": 0,
+        "total_occurrences": 10,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Oil leakage",
+        "hazard_category": "Spill/Leak",
+        "morning": 5,
+        "evening": 3,
+        "night": 3,
+        "unknown_shift": 0,
+        "total_occurrences": 11,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Overhead crane load swing",
+        "hazard_category": "Crane/Lifting",
+        "morning": 4,
+        "evening": 3,
+        "night": 3,
+        "unknown_shift": 0,
+        "total_occurrences": 10,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Strange vibration",
+        "hazard_category": "Equipment Sound",
+        "morning": 1,
+        "evening": 0,
+        "night": 0,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false
+      },
+      {
+        "hazard": "Unsecured floor grating",
+        "hazard_category": "Structural",
+        "morning": 3,
+        "evening": 3,
+        "night": 4,
+        "unknown_shift": 0,
+        "total_occurrences": 10,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Unusual smell",
+        "hazard_category": "Odor",
+        "morning": 2,
+        "evening": 2,
+        "night": 1,
+        "unknown_shift": 1,
+        "total_occurrences": 6,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      },
+      {
+        "hazard": "Unusual smell near the side wall",
+        "hazard_category": "Odor",
+        "morning": 0,
+        "evening": 0,
+        "night": 1,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false
+      },
+      {
+        "hazard": "Wet / slippery floor",
+        "hazard_category": "Slip/Trip",
+        "morning": 3,
+        "evening": 2,
+        "night": 2,
+        "unknown_shift": 0,
+        "total_occurrences": 7,
+        "distinct_shifts": 3,
+        "recurs_across_shifts": true
+      }
+    ]
+  },
+  "discrepancies": [
+    {
+      "field": "Dust and fume accumulation.evening",
+      "ai_value": 5,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Dust and fume accumulation.total_occurrences",
+      "ai_value": 10,
+      "python_value": 9,
+      "severity": "critical"
+    },
+    {
+      "field": "Exposed electrical cable.morning",
+      "ai_value": 3,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Exposed electrical cable.total_occurrences",
+      "ai_value": 10,
+      "python_value": 11,
+      "severity": "critical"
+    },
+    {
+      "field": "Forklift blind-spot near miss.evening",
+      "ai_value": 2,
+      "python_value": 3,
+      "severity": "critical"
+    },
+    {
+      "field": "Forklift blind-spot near miss.total_occurrences",
+      "ai_value": 10,
+      "python_value": 11,
+      "severity": "critical"
+    },
+    {
+      "field": "Hot slag splash.night",
+      "ai_value": 3,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Hot slag splash.total_occurrences",
+      "ai_value": 10,
+      "python_value": 11,
+      "severity": "critical"
+    },
+    {
+      "field": "Missing machine guard.morning",
+      "ai_value": 3,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Missing machine guard.total_occurrences",
+      "ai_value": 10,
+      "python_value": 11,
+      "severity": "critical"
+    },
+    {
+      "field": "Oil leakage.morning",
+      "ai_value": 5,
+      "python_value": 6,
+      "severity": "critical"
+    },
+    {
+      "field": "Oil leakage.evening",
+      "ai_value": 3,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Oil leakage.night",
+      "ai_value": 3,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Oil leakage.total_occurrences",
+      "ai_value": 11,
+      "python_value": 14,
+      "severity": "critical"
+    },
+    {
+      "field": "Overhead crane load swing.evening",
+      "ai_value": 3,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Overhead crane load swing.night",
+      "ai_value": 3,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Overhead crane load swing.total_occurrences",
+      "ai_value": 10,
+      "python_value": 12,
+      "severity": "critical"
+    },
+    {
+      "field": "Unsecured floor grating.morning",
+      "ai_value": 3,
+      "python_value": 4,
+      "severity": "critical"
+    },
+    {
+      "field": "Unsecured floor grating.total_occurrences",
+      "ai_value": 10,
+      "python_value": 11,
+      "severity": "critical"
+    },
+    {
+      "field": "Unusual smell.night",
+      "ai_value": 1,
+      "python_value": 2,
+      "severity": "critical"
+    },
+    {
+      "field": "Unusual smell.total_occurrences",
+      "ai_value": 6,
+      "python_value": 7,
+      "severity": "critical"
+    }
+  ],
+  "unsupported_claims_flagged": [
+    {
+      "incident_id": "INC033",
+      "claim": "hazard='Forklift blind-spot near miss', evidence='forklift braked abruptly at a blind corner when a pedestrian stepped past stacked pallets without a convex mirror check'",
+      "reason": "Factual status: Fact unverifiable"
+    },
+    {
+      "incident_id": "INC035",
+      "claim": "hazard='Forklift blind-spot near miss', evidence='forklift carrying high crates entered the pedestrian lane without sounding its horn'",
+      "reason": "Factual status: Fact unverifiable"
+    }
+  ],
+  "verification_passed": false,
+  "schema_errors": []
+}

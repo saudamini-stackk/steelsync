@@ -1,0 +1,567 @@
+{
+  "summary": {
+    "execution_id": "EVAL-REL-D3E3C874",
+    "executed": true,
+    "status": "Completed",
+    "aborted_reason": null,
+    "incident_id": "INC001",
+    "prompt_id": "extraction_v3",
+    "prompt_revision": "3.0.3",
+    "prompt_hash": "c0817d34bd7c",
+    "model_name": "gemini-3.5-flash-lite",
+    "temperature": 0.0,
+    "planned_runs": 10,
+    "total_runs": 10,
+    "unique_canonical_hashes": 2,
+    "modal_canonical_hash": "e92fa68c3639",
+    "modal_count": 5,
+    "strict_identical_all_runs": false,
+    "consistency_formula": "Consistency (%) = (Count of Runs Matching Modal Canonical Output Hash / Total Executed Runs) * 100 across shift, hazard_category, observed_hazard, explicitly_stated_cause, possible_root_cause, and injury_reported.",
+    "correctness_formula": "Correctness (%) = (Runs Scored 'Correct' against Ground Truth / Total Executed Runs) * 100.",
+    "consistency_pct": 50.0,
+    "correctness_pct": 100.0,
+    "schema_validity_pct": 100.0,
+    "avg_latency_ms": 2019.8,
+    "median_latency_ms": 1487.3,
+    "run_at": "2026-12-10T11:13:34Z"
+  },
+  "runs": [
+    {
+      "run_number": 1,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 1603.24,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e92fa68c3639",
+      "signature": "{\"explicitly_stated_cause\": \"oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": false,
+          "error_code": "RATE_LIMIT",
+          "http_status": 429,
+          "latency_ms": 237.69,
+          "retry_delay_s": 15.0,
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 16.012558685s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '16s'}]}}"
+        },
+        {
+          "attempt": 2,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 1603.24,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 2,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"Oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "Oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 1571.28,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e54bc3d6a00b",
+      "signature": "{\"explicitly_stated_cause\": \"Oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": false,
+          "error_code": "SERVICE_UNAVAILABLE",
+          "http_status": 503,
+          "latency_ms": 2498.3,
+          "retry_delay_s": 2.17,
+          "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "attempt": 2,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 1571.28,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 3,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"Operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"Oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "Operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "Oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 1342.29,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e54bc3d6a00b",
+      "signature": "{\"explicitly_stated_cause\": \"Oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 1342.29,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 4,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"Oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "Oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 6080.09,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e54bc3d6a00b",
+      "signature": "{\"explicitly_stated_cause\": \"Oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 6080.09,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 5,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source or cause of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source or cause of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 2190.14,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e92fa68c3639",
+      "signature": "{\"explicitly_stated_cause\": \"oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 2190.14,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 6,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 1360.51,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e92fa68c3639",
+      "signature": "{\"explicitly_stated_cause\": \"oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 1360.51,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 7,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source or cause of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source or cause of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 2120.66,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e92fa68c3639",
+      "signature": "{\"explicitly_stated_cause\": \"oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 2120.66,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 8,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 1403.32,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e92fa68c3639",
+      "signature": "{\"explicitly_stated_cause\": \"oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 1403.32,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 9,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"Oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "An operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "Oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 1274.92,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e54bc3d6a00b",
+      "signature": "{\"explicitly_stated_cause\": \"Oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 1274.92,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    },
+    {
+      "run_number": 10,
+      "actual_input": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported.",
+      "raw_response": "{\n  \"incident_id\": \"INC001\",\n  \"who\": \"Operator\",\n  \"shift\": \"Morning\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Machine 4\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"Operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway\",\n  \"observed_hazard\": \"Oil leaking onto the walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"Oil leaking onto the walkway\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"oil leaking onto the walkway\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Source of oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}",
+      "actual_output": {
+        "incident_id": "INC001",
+        "who": "Operator",
+        "shift": "Morning",
+        "date": null,
+        "time": null,
+        "location": "Near Machine 4",
+        "incident_type": "Near miss",
+        "description": "Operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway",
+        "observed_hazard": "Oil leaking onto the walkway",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "Oil leaking onto the walkway",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "oil leaking onto the walkway",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Source of oil leak"
+        ],
+        "verification_status": "Pending supervisor review"
+      },
+      "model_name": "gemini-3.5-flash-lite",
+      "prompt_id": "extraction_v3",
+      "prompt_revision": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "latency_ms": 1251.57,
+      "schema_valid": true,
+      "score": "Correct",
+      "factual_status": "Pending human verification",
+      "evidence_matched": true,
+      "canonical_output_hash": "e54bc3d6a00b",
+      "signature": "{\"explicitly_stated_cause\": \"Oil leaking onto the walkway\", \"hazard_category\": \"Slip and trip hazard\", \"injury_reported\": false, \"observed_hazard\": \"Oil leaking onto the walkway\", \"possible_root_cause\": null, \"shift\": \"Morning\"}",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": false,
+          "error_code": "SERVICE_UNAVAILABLE",
+          "http_status": 503,
+          "latency_ms": 3076.82,
+          "retry_delay_s": 2.75,
+          "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "attempt": 2,
+          "ok": true,
+          "error_code": null,
+          "http_status": 200,
+          "latency_ms": 1251.57,
+          "retry_delay_s": null,
+          "error": null
+        }
+      ],
+      "error_code": null,
+      "error": null
+    }
+  ]
+}

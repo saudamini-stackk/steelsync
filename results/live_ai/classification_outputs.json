@@ -1,0 +1,990 @@
+[
+  {
+    "batch": 1,
+    "run_id": "RUN-ED977110",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": false,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 595.87,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "error_code": "SERVICE_UNAVAILABLE",
+        "http_status": 503,
+        "latency_ms": 1027.82,
+        "retry_delay_s": 2.7,
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "error_code": "SERVICE_UNAVAILABLE",
+        "http_status": 503,
+        "latency_ms": 934.58,
+        "retry_delay_s": 4.64,
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "attempt": 3,
+        "ok": false,
+        "error_code": "RATE_LIMIT",
+        "http_status": 429,
+        "latency_ms": 595.87,
+        "retry_delay_s": null,
+        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 56.820386336s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '56s'}]}}"
+      }
+    ],
+    "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 56.820386336s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '56s'}]}}",
+    "classified_sample": null
+  },
+  {
+    "batch": 2,
+    "run_id": "RUN-C0CE1908",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 3023.16,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 3023.16,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC011",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Tag line not attached",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC012",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Rapid trolley braking",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC013",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Warning horn failed to sound",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC014",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Lifted off-centre",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC015",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Hoist start",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC016",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Uneven sling tension",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC017",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Missing anchor clips",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC018",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Unbolted trench cover",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC019",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Rusted grating panel shifted underfoot",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC020",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Missing clamp on floor grating",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC021",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Raised grating edge with no barricade tape",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC022",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Belt drive guard left open during routine inspection",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC023",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Interlock shield had been removed",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC024",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Missing side safety cover over the pinch rollers",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC025",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Spark shield was missing on Grinder 3 during test run",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 3,
+    "run_id": "RUN-F2143E8E",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 3299.01,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "error_code": "SERVICE_UNAVAILABLE",
+        "http_status": 503,
+        "latency_ms": 3505.23,
+        "retry_delay_s": 2.49,
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 3299.01,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC026",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Unguarded rotating equipment",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC027",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": "Damaged cable insulation",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC028",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": "Unsecured electrical enclosure and exposed wiring",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC029",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": "Damaged or pinched temporary cable",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC030",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": "Improperly routed temporary extension cord",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC031",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": "Crushed cable sheathing from mobile equipment traffic",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC032",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Obstructed rear visibility during reversing",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC033",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Pedestrian visibility obstruction at blind corner",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC034",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Poor lighting and dim headlights in operating bay",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC035",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Failure to sound horn when entering pedestrian lane with obstructed view",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC036",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Excessive speed around blind rack corners",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC037",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": "Molten metal or slag projection",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC038",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": "Moisture reaction during charging/tapping",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 4,
+    "run_id": "RUN-0F30CAFB",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 1844.32,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 1844.32,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC039",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": "Thermal projection from mold",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC040",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": "Slag pot rim overflow",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC041",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Exhaust hood partially open",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC042",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Side skirt seal detached",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC043",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Extraction fan switched off",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC044",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Hopper hatch latch loosened",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC045",
+        "normalized_hazard": "Unverified sensory observation",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": "Unspecified vibration",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC046",
+        "normalized_hazard": "Unverified sensory observation",
+        "hazard_category": "Electrical hazard",
+        "cause_group": "Abnormal clicking sound",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC047",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": "Thermal draft emission",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC048",
+        "normalized_hazard": "Unverified sensory observation",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": "Faint burning odour",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 5,
+    "run_id": "RUN-5EB583AD",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 4725.16,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 4725.16,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC049",
+        "normalized_hazard": "Wet / slippery floor",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Unknown liquid puddle",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC050",
+        "normalized_hazard": "Unconfirmed hazard",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": "Unresolved sensory observation",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC051",
+        "normalized_hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Gearbox oil leak onto walkway",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC052",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Unstable suspended load",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC053",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Unsecured floor grating shift",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC054",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Drive belt unguarded",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC055",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": "Damaged power cable insulation",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC056",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Forklift reversing without warning at junction",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC057",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": "Hot slag droplet dispersion",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC058",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Inadequate ventilation",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 6,
+    "run_id": "RUN-3161F69B",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 9792.27,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "error_code": "SERVICE_UNAVAILABLE",
+        "http_status": 503,
+        "latency_ms": 5116.54,
+        "retry_delay_s": 2.7,
+        "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 9792.27,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC059",
+        "normalized_hazard": "Wet / slippery floor",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Water pooling on the painted concrete floor",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC060",
+        "normalized_hazard": "Unconfirmed odor",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC061",
+        "normalized_hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Oil leaking from the gearbox onto the walkway",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC062",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Suspended coil swung sideways across the bay during lifting",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC063",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Unsecured floor grating shifted underfoot",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC064",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Missing safety guard over the drive belt",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC065",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC066",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Forklift reversed at a blind junction without horn",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC067",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC068",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Ventilation lagged",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 7,
+    "run_id": "RUN-736A22B8",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 2006.96,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 2006.96,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC069",
+        "normalized_hazard": "Wet / slippery floor",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Water pooling on the floor",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC070",
+        "normalized_hazard": "Ambiguous / unconfirmed hazard",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC071",
+        "normalized_hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Fluid / oil leak on walkway",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC072",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC073",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Structural grating instability",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC074",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Missing drive belt safety guard",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC075",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC076",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Forklift operation without audible warning",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC077",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC078",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Ventilation lag",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 8,
+    "run_id": "RUN-D9626A6F",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 1788.11,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 1788.11,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC079",
+        "normalized_hazard": "Wet / slippery floor",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Water pooling on the painted concrete floor",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC080",
+        "normalized_hazard": "Unconfirmed odor",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC081",
+        "normalized_hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Fluid / oil leak on walkway",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC082",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Suspended coil swung sideways across the bay during lifting",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC083",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Unsecured floor grating shifted underfoot",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC084",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Missing safety guard over the drive belt",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC085",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC086",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Forklift reversed at a blind junction without horn",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC087",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC088",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Ventilation lagged",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 9,
+    "run_id": "RUN-B0B4AE63",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 4737.97,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 4737.97,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC089",
+        "normalized_hazard": "Wet / slippery floor",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Water pooling on floor",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC090",
+        "normalized_hazard": "Unusual smell",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC091",
+        "normalized_hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Fluid / oil leak on walkway",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC092",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC093",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Floor grating shifted underfoot",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC094",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC095",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC096",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Forklift reversed at a blind junction without horn",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC097",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC098",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Ventilation lagged",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 10,
+    "run_id": "RUN-1B586A90",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 1796.03,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 1796.03,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC099",
+        "normalized_hazard": "Wet / slippery floor",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Water pooling on floor",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC100",
+        "normalized_hazard": "Unconfirmed odor",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": "Unspecified anomaly",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC101",
+        "normalized_hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Fluid / oil leak on walkway",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC102",
+        "normalized_hazard": "Overhead crane load swing",
+        "hazard_category": "Crane & rigging hazard",
+        "cause_group": "Uncontrolled load swing during lifting",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC103",
+        "normalized_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "cause_group": "Unsecured flooring shifting underfoot",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC104",
+        "normalized_hazard": "Missing machine guard",
+        "hazard_category": "Mechanical / machine guarding",
+        "cause_group": "Missing safety guard over drive mechanism",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC105",
+        "normalized_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "cause_group": "Damaged power cable insulation",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC106",
+        "normalized_hazard": "Forklift blind-spot near miss",
+        "hazard_category": "Mobile equipment / forklift hazard",
+        "cause_group": "Reversing at blind junction without warning horn",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC107",
+        "normalized_hazard": "Hot slag splash",
+        "hazard_category": "Thermal / molten splash hazard",
+        "cause_group": "Hot slag droplets splashing near walkway",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC108",
+        "normalized_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "cause_group": "Ventilation lagged",
+        "evidence_verified": true
+      }
+    ]
+  },
+  {
+    "batch": 11,
+    "run_id": "RUN-BB8CD1D3",
+    "prompt_id": "classification_v1",
+    "prompt_version": "1.0.2",
+    "executed": true,
+    "model_used": "gemini-3.5-flash-lite",
+    "latency_ms": 1089.59,
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "error_code": null,
+        "http_status": 200,
+        "latency_ms": 1089.59,
+        "retry_delay_s": null,
+        "error": null
+      }
+    ],
+    "error": null,
+    "classified_sample": [
+      {
+        "incident_id": "INC109",
+        "normalized_hazard": "Wet / slippery floor",
+        "hazard_category": "Slip and trip hazard",
+        "cause_group": "Water pooling on the painted concrete floor",
+        "evidence_verified": true
+      },
+      {
+        "incident_id": "INC110",
+        "normalized_hazard": "Unusual smell",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "cause_group": null,
+        "evidence_verified": true
+      }
+    ]
+  }
+]

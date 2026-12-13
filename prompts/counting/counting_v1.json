@@ -1,0 +1,71 @@
+{
+  "prompt_id": "counting_v1",
+  "category": "counting",
+  "name": "Cross-Shift Occurrence Counting — V1",
+  "experimental_version": "V1",
+  "version": "1.0.1",
+  "is_main_prompt": false,
+  "placeholders": [
+    "[CLASSIFIED_RECORDS_JSON]",
+    "[COUNTING_SCHEMA]"
+  ],
+  "blocks": {
+    "role": "You are a quantitative plant safety analyst at SteelSync.",
+    "context": "Management asks: 'Which hazards repeat across shifts?' Accurate Morning, Evening, Night, and Unknown shift counts are needed and will be independently checked by deterministic Python code.",
+    "task": "Aggregate [CLASSIFIED_RECORDS_JSON] by normalized hazard and shift (Morning, Evening, Night, Unknown), compute total_occurrences and distinct_shifts across known named shifts only, and set recurs_across_shifts to true when distinct_shifts >= 2.",
+    "constraints": [
+      "Count only records actually present in [CLASSIFIED_RECORDS_JSON].",
+      "Negative Constraint: Never estimate, extrapolate, round, or invent counts for shifts with zero observations; report 0 explicitly, never count Unknown shifts toward known distinct_shifts, and never alter record totals.",
+      "Ensure sum(morning + evening + night + unknown_shift) equals total_occurrences for every hazard."
+    ],
+    "examples": [
+      {
+        "input": {
+          "records": [
+            { "incident_id": "DEV_EX_CNT_01", "hazard": "Loose floor tiles", "shift": "Morning" },
+            { "incident_id": "DEV_EX_CNT_02", "hazard": "Loose floor tiles", "shift": "Night" }
+          ]
+        },
+        "output": {
+          "hazard": "Loose floor tiles",
+          "morning": 1,
+          "evening": 0,
+          "night": 1,
+          "unknown_shift": 0,
+          "total_occurrences": 2,
+          "distinct_shifts": 2,
+          "recurs_across_shifts": true
+        }
+      }
+    ],
+    "format": "Return valid JSON conforming to [COUNTING_SCHEMA] without markdown fences."
+  },
+  "sample_input": {
+    "records": [
+      { "incident_id": "DEV_EX_CNT_01", "hazard": "Loose floor tiles", "shift": "Morning" },
+      { "incident_id": "DEV_EX_CNT_02", "hazard": "Loose floor tiles", "shift": "Night" }
+    ]
+  },
+  "sample_output": {
+    "hazard": "Loose floor tiles",
+    "morning": 1,
+    "evening": 0,
+    "night": 1,
+    "unknown_shift": 0,
+    "total_occurrences": 2,
+    "distinct_shifts": 2,
+    "recurs_across_shifts": true
+  },
+  "version_history": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-09",
+      "change_summary": "Initial 6-block cross-shift counting prompt paired with deterministic Python verification."
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-12-09",
+      "change_summary": "Leakage audit fix: replaced INC001/INC009 examples with independent DEV_EX_CNT_01/02 and clarified Unknown shift exclusion."
+    }
+  ]
+}

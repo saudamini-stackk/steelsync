@@ -1,0 +1,11 @@
+run_number,model_name,prompt_id,schema_valid,score,canonical_output_hash,latency_ms,error_code
+1,gemini-3.5-flash-lite,extraction_v3,True,Correct,e92fa68c3639,1603.24,
+2,gemini-3.5-flash-lite,extraction_v3,True,Correct,e54bc3d6a00b,1571.28,
+3,gemini-3.5-flash-lite,extraction_v3,True,Correct,e54bc3d6a00b,1342.29,
+4,gemini-3.5-flash-lite,extraction_v3,True,Correct,e54bc3d6a00b,6080.09,
+5,gemini-3.5-flash-lite,extraction_v3,True,Correct,e92fa68c3639,2190.14,
+6,gemini-3.5-flash-lite,extraction_v3,True,Correct,e92fa68c3639,1360.51,
+7,gemini-3.5-flash-lite,extraction_v3,True,Correct,e92fa68c3639,2120.66,
+8,gemini-3.5-flash-lite,extraction_v3,True,Correct,e92fa68c3639,1403.32,
+9,gemini-3.5-flash-lite,extraction_v3,True,Correct,e54bc3d6a00b,1274.92,
+10,gemini-3.5-flash-lite,extraction_v3,True,Correct,e54bc3d6a00b,1251.57,

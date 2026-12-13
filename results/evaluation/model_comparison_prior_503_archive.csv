@@ -1,0 +1,3 @@
+tier,model_name,status,completed_cases,strict_accuracy_pct,acceptable_accuracy_pct,missing_info_accuracy_pct,json_compliance_pct,avg_latency_ms,median_latency_ms
+Fast,gemini-3.5-flash-lite,Completed,35,60.0,100.0,100.0,100.0,1696.28,1465.04
+Higher-Capability Comparison,gemini-3.8-flash,Failed,0,,,,,,

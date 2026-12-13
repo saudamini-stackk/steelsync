@@ -1,0 +1,135 @@
+{
+  "audited_at_utc": "2026-12-12T15:05:50Z",
+  "baseline": {
+    "processing_mode": "deterministic_non_ai",
+    "workbook_paths": [
+      "results/baseline/steelsync_baseline_pivot_verification.xlsx"
+    ],
+    "sheet_names": [
+      "Processed_Records",
+      "Hazard_Shift_Summary",
+      "Category_Shift_Summary",
+      "Cause_Frequency_Summary",
+      "Pivot_Verification_Guide"
+    ],
+    "native_ooxml_pivots_count": 3,
+    "processed_records_count": 110,
+    "pandas_crosscheck_hazard_mismatches": 0,
+    "pandas_crosscheck_category_mismatches": 0,
+    "all_counts_reconciled_with_pandas": true,
+    "unknown_shift_excluded_from_distinct_known": true,
+    "unknown_shift_record_count": 2,
+    "ambiguous_records_separated_count": 13,
+    "reported_hazard_records_count": 97,
+    "recurring_observed_hazards_count": 9,
+    "recurring_observed_hazards": [
+      "Oil leakage",
+      "Forklift blind-spot near miss",
+      "Overhead crane load swing",
+      "Exposed electrical cable",
+      "Missing machine guard",
+      "Unsecured floor grating",
+      "Hot slag splash",
+      "Dust and fume accumulation",
+      "Wet / slippery floor"
+    ],
+    "recurring_hazard_categories_count": 8,
+    "recurring_hazard_categories": [
+      "Slip and trip hazard",
+      "Crane & rigging hazard",
+      "Mobile equipment / forklift hazard",
+      "Electrical hazard",
+      "Mechanical / machine guarding",
+      "Structural / housekeeping hazard",
+      "Thermal / molten splash hazard",
+      "Airborne dust / fume hazard"
+    ],
+    "recurring_ambiguous_separated": [
+      "Unusual smell"
+    ],
+    "native_ooxml_pivot_sheets": [
+      "Native_Hazard_Pivot",
+      "Native_Category_Pivot",
+      "Native_Cause_Pivot"
+    ],
+    "native_ooxml_pivot_parts": [
+      "xl/pivotTables/pivotTable1.xml",
+      "xl/pivotTables/pivotTable2.xml",
+      "xl/pivotTables/pivotTable3.xml"
+    ],
+    "native_ooxml_cache_parts": [
+      "xl/pivotCache/pivotCacheDefinition1.xml"
+    ],
+    "pivot_source_table": "ProcessedRecordsTable",
+    "pandas_crosscheck_cause_mismatches_case_insensitive": 0,
+    "grand_total_reconciled": 110,
+    "native_pivot_status": "Genuine refreshable OOXML Excel PivotTables (PivotCache + 3 PivotTables bound to ProcessedRecordsTable) generated, sorted descending, refreshed in desktop Microsoft Excel 16.102.1, and verified against Pandas with 0 mismatches (note: native Excel PivotTables group strings case-insensitively for contributing conditions, reconciling 3 capitalization variants to 0 Pandas mismatches)."
+  },
+  "live_ai": {
+    "processing_mode": "gemini_api",
+    "workbook_paths": [
+      "results/live_ai/steelsync_live_pivot_verification.xlsx",
+      "results/pivot_table_verification.xlsx"
+    ],
+    "sheet_names": [
+      "Processed_Records",
+      "Hazard_Shift_Summary",
+      "Category_Shift_Summary",
+      "Cause_Frequency_Summary",
+      "Pivot_Verification_Guide"
+    ],
+    "native_ooxml_pivots_count": 3,
+    "processed_records_count": 110,
+    "pandas_crosscheck_hazard_mismatches": 0,
+    "pandas_crosscheck_category_mismatches": 0,
+    "all_counts_reconciled_with_pandas": true,
+    "unknown_shift_excluded_from_distinct_known": true,
+    "unknown_shift_record_count": 2,
+    "ambiguous_records_separated_count": 10,
+    "reported_hazard_records_count": 100,
+    "recurring_observed_hazards_count": 9,
+    "recurring_observed_hazards": [
+      "Oil leakage",
+      "Overhead crane load swing",
+      "Exposed electrical cable",
+      "Forklift blind-spot near miss",
+      "Hot slag splash",
+      "Missing machine guard",
+      "Unsecured floor grating",
+      "Dust and fume accumulation",
+      "Wet / slippery floor"
+    ],
+    "recurring_hazard_categories_count": 8,
+    "recurring_hazard_categories": [
+      "Slip and trip hazard",
+      "Crane & rigging hazard",
+      "Electrical hazard",
+      "Mechanical / machine guarding",
+      "Mobile equipment / forklift hazard",
+      "Structural / housekeeping hazard",
+      "Thermal / molten splash hazard",
+      "Airborne dust / fume hazard"
+    ],
+    "recurring_ambiguous_separated": [
+      "Unusual smell"
+    ],
+    "native_ooxml_pivot_sheets": [
+      "Native_Hazard_Pivot",
+      "Native_Category_Pivot",
+      "Native_Cause_Pivot"
+    ],
+    "native_ooxml_pivot_parts": [
+      "xl/pivotTables/pivotTable1.xml",
+      "xl/pivotTables/pivotTable2.xml",
+      "xl/pivotTables/pivotTable3.xml"
+    ],
+    "native_ooxml_cache_parts": [
+      "xl/pivotCache/pivotCacheDefinition1.xml"
+    ],
+    "pivot_source_table": "ProcessedRecordsTable",
+    "pandas_crosscheck_cause_mismatches_case_insensitive": 0,
+    "grand_total_reconciled": 110,
+    "native_pivot_status": "Genuine refreshable OOXML Excel PivotTables (PivotCache + 3 PivotTables bound to ProcessedRecordsTable) generated, sorted descending, refreshed in desktop Microsoft Excel 16.102.1, and verified against Pandas with 0 mismatches (note: native Excel PivotTables group strings case-insensitively for contributing conditions, reconciling 3 capitalization variants to 0 Pandas mismatches)."
+  },
+  "recurrence_count_reconciliation_note": "Why 9 vs 8 appeared in documentation: Live AI (and Baseline) both contain exactly 9 canonical reported observed_hazard labels occurring across >=2 known shifts ('Oil leakage' + 'Wet / slippery floor' + 7 other labels), and those 9 labels roll up into 8 parent hazard_category taxonomy buckets because 'Oil leakage' (14) and 'Wet / slippery floor' (7) both belong to 'Slip and trip hazard'. Ambiguous 'Unusual smell' (7 records across M/E/N + 1 Unknown) is separated."
+}

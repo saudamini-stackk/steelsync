@@ -1,0 +1,22 @@
+{
+  "probe_id": "DEV_PROBE_01",
+  "model_name": "gemini-3.8-flash",
+  "prompt_id": "extraction_v3",
+  "prompt_revision": "3.0.3",
+  "checked_at": "2026-12-10T11:37:47Z",
+  "ok": true,
+  "error_code": null,
+  "error": null,
+  "latency_ms": 14524.43,
+  "attempts": [
+    {
+      "attempt": 1,
+      "ok": true,
+      "error_code": null,
+      "http_status": 200,
+      "latency_ms": 14524.43,
+      "retry_delay_s": null,
+      "error": null
+    }
+  ]
+}

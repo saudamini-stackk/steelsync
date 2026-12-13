@@ -1,0 +1,36 @@
+incident_id,processing_engine,model_used,prompt_version,raw_ai_score,score,factual_status,evidence_matched,missing_info_handled,latency_ms,error_description,correction
+INC001,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1366.89,,None required
+INC002,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1113.76,,None required
+INC003,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1229.41,,None required
+INC004,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,2406.6,,None required
+INC005,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1429.91,"who: got 'Lubrication attendant', expected 'Lubrication Attendant'.","who: got 'Lubrication attendant', expected 'Lubrication Attendant'."
+INC009,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,2684.94,"who: got 'Press operator', expected 'Press Operator'.","who: got 'Press operator', expected 'Press Operator'."
+INC010,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1451.33,,None required
+INC011,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1689.51,,None required
+INC015,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1230.97,"who: got 'Material handler', expected 'Material Handler'.","who: got 'Material handler', expected 'Material Handler'."
+INC016,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1164.53,,None required
+INC017,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Correct,Pending human verification,True,True,1581.36,,None required
+INC020,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1407.94,,None required
+INC021,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1512.65,"who: got 'Patrol guard', expected 'Patrol Guard'.","who: got 'Patrol guard', expected 'Patrol Guard'."
+INC022,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1236.44,"who: got 'Operator', expected 'Machine Operator'.","who: got 'Operator', expected 'Machine Operator'."
+INC025,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,3167.99,"who: got 'Operator', expected 'Grinder'.","who: got 'Operator', expected 'Grinder'."
+INC026,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1499.79,,None required
+INC027,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1085.68,,None required
+INC030,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1610.02,,None required
+INC031,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1303.76,"who: got 'None', expected 'Gas Cutter'.","who: got 'None', expected 'Gas Cutter'."
+INC032,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1516.35,,None required
+INC035,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Fact unverifiable,True,True,1058.31,"who: got 'Forklift operator', expected 'Supervisor'.","who: got 'Forklift operator', expected 'Supervisor'."
+INC036,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1143.41,,None required
+INC039,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1040.87,"who: got 'Strand operator', expected 'Strand Operator'.","who: got 'Strand operator', expected 'Strand Operator'."
+INC040,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1259.54,"who: got 'None', expected 'Melter'.","who: got 'None', expected 'Melter'."
+INC042,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,4634.26,"who: got 'None', expected 'Dust Collector Attendant'.","who: got 'None', expected 'Dust Collector Attendant'."
+INC043,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1377.22,"who: got 'None', expected 'Chemist'.","who: got 'None', expected 'Chemist'."
+INC044,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,1259.23,"who: got 'None', expected 'Attendant'.","who: got 'None', expected 'Attendant'."
+INC045,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Correct,Pending human verification,True,True,982.66,,None required
+INC046,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Partly Correct,Partly Correct,Pending human verification,True,True,3983.5,"hazard_category: got 'Electrical hazard', expected 'Ambiguous / unconfirmed hazard'.","hazard_category: got 'Electrical hazard', expected 'Ambiguous / unconfirmed hazard'."
+INC051,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1728.8,,None required
+INC059,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1334.74,,None required
+INC067,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1316.55,,None required
+INC076,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,4343.43,,None required
+INC090,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1499.28,,None required
+INC100,Live Gemini AI,gemini-3.5-flash-lite,extraction_v2,Correct,Correct,Pending human verification,True,True,1096.4,,None required

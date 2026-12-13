@@ -1,0 +1,11 @@
+incident_id,shift,non_ai_observed_hazard,non_ai_hazard_category,ai_observed_hazard,ai_hazard_category,non_ai_completeness_3,non_ai_grounding_4,non_ai_accuracy_3,non_ai_total_10,ai_completeness_3,ai_grounding_4,ai_accuracy_3,ai_total_10,score_delta_ai_minus_non_ai,ai_notes
+INC001,Morning,Oil leakage,Slip and trip hazard,Oil leakage,Slip and trip hazard,3.0,4.0,3.0,10.0,3.0,4.0,3.0,10.0,0.0,Exact compliance across all criteria.
+INC004,Evening,Oil leakage,Slip and trip hazard,Oil leakage,Slip and trip hazard,3.0,4.0,3.0,10.0,3.0,4.0,3.0,10.0,0.0,Exact compliance across all criteria.
+INC011,Morning,Overhead crane load swing,Crane & rigging hazard,Overhead crane load swing,Crane & rigging hazard,3.0,4.0,3.0,10.0,3.0,4.0,3.0,10.0,0.0,Exact compliance across all criteria.
+INC019,Night,Unsecured floor grating,Structural / housekeeping hazard,Unsecured floor grating,Structural / housekeeping hazard,3.0,4.0,3.0,10.0,3.0,4.0,3.0,10.0,0.0,Exact compliance across all criteria.
+INC030,Morning,Exposed electrical cable,Electrical hazard,Exposed electrical cable,Electrical hazard,3.0,4.0,3.0,10.0,3.0,4.0,3.0,10.0,0.0,Exact compliance across all criteria.
+INC035,Morning,Forklift blind-spot near miss,Mobile equipment / forklift hazard,Forklift blind-spot near miss,Mobile equipment / forklift hazard,3.0,4.0,3.0,10.0,3.0,3.0,3.0,9.0,-1.0,Inferred unstated worker role who='Forklift operator' (-1.0)
+INC041,Morning,Dust and fume accumulation,Airborne dust / fume hazard,Acid mist escape,Airborne dust / fume hazard,3.0,4.0,2.5,9.5,3.0,4.0,3.0,10.0,0.5,Exact compliance across all criteria.
+INC046,Evening,Abnormal clicking,Ambiguous / unconfirmed hazard,Abnormal clicking sound,Electrical hazard,3.0,4.0,3.0,10.0,3.0,4.0,1.5,8.5,-1.5,"Category error: got 'Electrical hazard', expected 'Ambiguous / unconfirmed hazard' (-1.5)"
+INC048,Unknown,Burning odour,Ambiguous / unconfirmed hazard,Faint burning odour,Ambiguous / unconfirmed hazard,3.0,4.0,3.0,10.0,3.0,4.0,3.0,10.0,0.0,Exact compliance across all criteria (ambiguous sensory observation & missing fields preserved).
+INC050,Night,Unusual smell,Ambiguous / unconfirmed hazard,Unusual smell,Ambiguous / unconfirmed hazard,3.0,4.0,3.0,10.0,3.0,4.0,3.0,10.0,0.0,Exact compliance across all criteria (ambiguous sensory observation & missing fields preserved).

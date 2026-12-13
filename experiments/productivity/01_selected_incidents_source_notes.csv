@@ -1,0 +1,11 @@
+incident_id,date,time,shift,location,raw_note
+INC001,,,Morning,Walkway near Machine 4,"During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported."
+INC004,2026-11-03,16:40,Evening,Hydraulic Pump Room,"At 16:40 on 2026-11-03 in the evening shift, a millwright nearly slipped in the Hydraulic Pump Room due to hydraulic oil pooling beside Pump B. No injury occurred."
+INC011,2026-11-02,09:30,Morning,SMS Crane Bay 2,"On 2026-11-02 at 09:30 morning shift in SMS Crane Bay 2, a suspended steel billet swung unexpectedly toward a rigger because the tag line was not attached. Worker stepped clear; no injury."
+INC019,2026-11-11,00:40,Night,Pickling Line Drain,"On 2026-11-11 at 00:40 night shift, a shift chemist nearly tripped into the Pickling Line Drain when a rusted grating panel shifted underfoot. No injury reported."
+INC030,2026-11-17,11:40,Morning,Substation Annex,"On 2026-11-17 at 11:40 morning shift in Substation Annex, an apprentice nearly stepped onto an unshielded temporary extension cord routed across the doorway. No injury."
+INC035,2026-11-18,08:05,Morning,Dispatch Loading Dock,"On 2026-11-18 at 08:05 morning shift at Dispatch Loading Dock, a forklift carrying high crates entered the pedestrian lane without sounding its horn. No collision or injury."
+INC041,2026-11-08,08:35,Morning,Pickling Tank Line 2,"On 2026-11-08 at 08:35 morning shift at Pickling Tank Line 2, acid mist escaped past a partially open exhaust hood causing brief throat irritation before the operator stepped back. No medical treatment required."
+INC046,,18:15,Evening,Substation Exterior,"At 18:15 during the evening shift, a guard heard an abnormal clicking sound near the substation exterior fence."
+INC048,,,,Pump House Alley,A technician noticed a faint burning odour while passing Pump House Alley.
+INC050,,02:50,Night,Rolling Mill Stand 1,"During night shift at 02:50 at Rolling Mill Stand 1, a rigger noticed an unusual smell near the side wall."

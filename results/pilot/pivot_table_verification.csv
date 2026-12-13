@@ -1,0 +1,6 @@
+hazard,hazard_category,is_ambiguous,morning,evening,night,unknown_shift,total_occurrences,distinct_shifts,recurs_across_shifts,recurs_across_shifts_any,shift_classification
+Dust and fume accumulation,Airborne dust / fume hazard,False,0,1,0,0,1,1,False,False,Single known shift
+Exposed electrical cable,Electrical hazard,False,0,1,0,0,1,1,False,False,Single known shift
+Oil leakage,Slip and trip hazard,False,1,0,0,0,1,1,False,False,Single known shift
+Unsecured steel floor grate,Slip and trip hazard,False,0,0,1,0,1,1,False,False,Single known shift
+Intermittent chemical tang,Airborne dust / fume hazard,False,0,0,0,1,1,0,False,False,Unknown shift / Insufficient information

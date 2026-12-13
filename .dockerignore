@@ -1,0 +1,44 @@
+.git/
+.gitignore
+.env
+*.env.local
+.DS_Store
+.vscode/
+.idea/
+
+# Python virtualenvs & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node modules & local build caches (frontend rebuilt inside Docker Stage 1)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local mutable DBs, backups & frozen archive copies
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.zip
+backups/
+data/backups/
+submission/
+experiments/**/productivity_pilot.db
+results/pilot/*.db
+
+# Additional local secrets and nested environments
+.env.*
+!.env.example
+**/.venv/
+**/venv/
+**/__pycache__/
+**/node_modules/
+**/.pytest_cache/
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite-wal
+**/*.sqlite-shm

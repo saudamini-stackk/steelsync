@@ -1,0 +1,1087 @@
+{
+  "pilot_db_path": "results/pilot/pilot_steelsync.db",
+  "models_configured": {
+    "fast_model": "gemini-3.5-flash-lite",
+    "reasoning_model": "gemini-3.8-flash",
+    "fast_timeout_s": 30.0,
+    "reasoning_timeout_s": 90.0,
+    "batch_delay_s": 0.5
+  },
+  "prompt_metadata": {
+    "extraction_v1": {
+      "version": "1.0.3",
+      "prompt_hash": "8c8973092ed8"
+    },
+    "extraction_v2": {
+      "version": "2.0.3",
+      "prompt_hash": "5011e174efe2"
+    },
+    "extraction_v3": {
+      "version": "3.0.3",
+      "prompt_hash": "c0817d34bd7c"
+    },
+    "classification_v1": {
+      "version": "1.0.2",
+      "prompt_hash": "c347301e85c0"
+    },
+    "counting_v1": {
+      "version": "1.0.1",
+      "prompt_hash": "cbde0055574f"
+    },
+    "report_generation_v1": {
+      "version": "1.0.2",
+      "prompt_hash": "b20d67affafe"
+    }
+  },
+  "stage_logic_separation": {
+    "stage_1_input_validation": "Deterministic software validation (Python + Stage 1 JSON Schema)",
+    "stage_2a_extraction": "Genuine Gemini AI generation (extraction_v3) + Python ID/schema/factual/taxonomy gates",
+    "stage_2b_classification": "Genuine Gemini AI batch normalization (classification_v1) + canonical guardrails",
+    "stage_3_counting_verify": "Independent deterministic Pandas aggregation + genuine Gemini AI counting_v1 cross-check",
+    "stage_4_report_generation": "Genuine Gemini AI statement drafting (report_generation_v1) with verbatim evidence verification + mandatory HITL supervisor gate"
+  },
+  "stage1": {
+    "batch_id": "BATCH-7398A987",
+    "total_received": 5,
+    "valid_count": 5,
+    "invalid_count": 0,
+    "duplicate_ids": [],
+    "validated_records": [
+      {
+        "incident_id": "PILOT_01",
+        "raw_note": "On 2026-12-03 at 09:40 during the morning shift near Coil Storage Rack B, a crane helper noticed gear oil dripping onto the pedestrian walkway. No injury was reported.",
+        "shift": "Morning",
+        "date": "2026-12-03",
+        "time": "09:40",
+        "location": "Coil Storage Rack B",
+        "validation_warnings": []
+      },
+      {
+        "incident_id": "PILOT_02",
+        "raw_note": "A storekeeper noted an intermittent chemical tang lingering inside Tool Crib 4.",
+        "shift": null,
+        "date": null,
+        "time": null,
+        "location": "Tool Crib 4",
+        "validation_warnings": [
+          "Missing date",
+          "Missing exact time",
+          "Missing shift"
+        ]
+      },
+      {
+        "incident_id": "PILOT_03",
+        "raw_note": "During the evening shift near Billet Shear Panel 2, an electrician spotted brittle cable insulation with exposed copper conductors tucked behind a damaged plastic splash guard. No injury occurred.",
+        "shift": "Evening",
+        "date": null,
+        "time": null,
+        "location": "Billet Shear Panel 2",
+        "validation_warnings": [
+          "Missing date",
+          "Missing exact time"
+        ]
+      },
+      {
+        "incident_id": "PILOT_04",
+        "raw_note": "During the night shift along Billet Cooling Bed 5, an unsecured steel floor grate shifted underfoot beside the conveyor rail.",
+        "shift": "Night",
+        "date": null,
+        "time": null,
+        "location": "Billet Cooling Bed 5",
+        "validation_warnings": [
+          "Missing date",
+          "Missing exact time"
+        ]
+      },
+      {
+        "incident_id": "PILOT_05",
+        "raw_note": "On 2026-12-04 at 19:25 during the evening shift at Pickling Vat 1, caustic mist drifted into the aisle because the exhaust scrubber damper remained closed. A trainee stepped back unharmed.",
+        "shift": "Evening",
+        "date": "2026-12-04",
+        "time": "19:25",
+        "location": "Pickling Vat 1",
+        "validation_warnings": []
+      }
+    ],
+    "rejected_records": [],
+    "gate_passed": true,
+    "schema_errors": []
+  },
+  "stage2": {
+    "processing_mode": "gemini_api",
+    "processed_count": 5,
+    "skipped_existing_count": 0,
+    "error_count": 0,
+    "errors": [],
+    "extracted_records": [
+      {
+        "incident_id": "PILOT_01",
+        "who": "Crane helper",
+        "shift": "Morning",
+        "date": "2026-12-03",
+        "time": "09:40",
+        "location": "Near Coil Storage Rack B",
+        "incident_type": "Near miss",
+        "description": "A crane helper noticed gear oil dripping onto the pedestrian walkway near Coil Storage Rack B.",
+        "observed_hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": null,
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "gear oil dripping onto the pedestrian walkway",
+        "missing_information": [
+          "Source of gear oil leak"
+        ],
+        "verification_status": "Pending supervisor review",
+        "_meta": {
+          "prompt_id": "extraction_v3",
+          "prompt_version": "3.0.3",
+          "prompt_hash": "c0817d34bd7c",
+          "source_note_hash": "dd1eefc3bb7c",
+          "model_used": "gemini-3.5-flash-lite",
+          "processing_mode": "gemini_api",
+          "latency_ms": 5578.38,
+          "schema_valid": true,
+          "schema_errors": [],
+          "evidence_grounded": true,
+          "factual_status": "Pending human verification",
+          "factual_flags": [],
+          "normalization_log": {
+            "raw_observed_hazard": "Gear oil dripping onto pedestrian walkway",
+            "canonical_observed_hazard": "Oil leakage",
+            "normalization_applied": true,
+            "method": "canonical_taxonomy_rule",
+            "reason": "Mapped 'Gear oil dripping onto pedestrian walkway' to canonical 'Oil leakage' within category 'Slip and trip hazard'."
+          },
+          "raw_text": "{\n  \"incident_id\": \"PILOT_01\",\n  \"who\": \"Crane helper\",\n  \"shift\": \"Morning\",\n  \"date\": \"2026-12-03\",\n  \"time\": \"09:40\",\n  \"location\": \"Near Coil Storage Rack B\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"A crane helper noticed gear oil dripping onto the pedestrian walkway near Coil Storage Rack B.\",\n  \"observed_hazard\": \"Gear oil dripping onto pedestrian walkway\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": null,\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"gear oil dripping onto the pedestrian walkway\",\n  \"missing_information\": [\n    \"Source of gear oil leak\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}"
+        }
+      },
+      {
+        "incident_id": "PILOT_02",
+        "who": "Storekeeper",
+        "shift": null,
+        "date": null,
+        "time": null,
+        "location": "Tool Crib 4",
+        "incident_type": "Safety observation",
+        "description": "A storekeeper noted an intermittent chemical tang lingering inside Tool Crib 4",
+        "observed_hazard": "Intermittent chemical tang",
+        "hazard_category": "Airborne dust / fume hazard",
+        "explicitly_stated_cause": null,
+        "possible_root_cause": null,
+        "injury_reported": null,
+        "source_evidence": "intermittent chemical tang lingering inside Tool Crib 4",
+        "missing_information": [
+          "Shift",
+          "Date",
+          "Exact time",
+          "Chemical source",
+          "Injury status"
+        ],
+        "verification_status": "Pending supervisor review",
+        "_meta": {
+          "prompt_id": "extraction_v3",
+          "prompt_version": "3.0.3",
+          "prompt_hash": "c0817d34bd7c",
+          "source_note_hash": "5cfc67943bc7",
+          "model_used": "gemini-3.5-flash-lite",
+          "processing_mode": "gemini_api",
+          "latency_ms": 3621.43,
+          "schema_valid": true,
+          "schema_errors": [],
+          "evidence_grounded": true,
+          "factual_status": "Pending human verification",
+          "factual_flags": [],
+          "normalization_log": {
+            "raw_observed_hazard": "Intermittent chemical tang",
+            "canonical_observed_hazard": "Intermittent chemical tang",
+            "normalization_applied": false,
+            "method": "preserved_novel",
+            "reason": "Distinct or novel hazard preserved without forcing into unrelated canonical label."
+          },
+          "raw_text": "{\n  \"incident_id\": \"PILOT_02\",\n  \"who\": \"Storekeeper\",\n  \"shift\": null,\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Tool Crib 4\",\n  \"incident_type\": \"Safety observation\",\n  \"description\": \"A storekeeper noted an intermittent chemical tang lingering inside Tool Crib 4\",\n  \"observed_hazard\": \"Intermittent chemical tang\",\n  \"hazard_category\": \"Airborne dust / fume hazard\",\n  \"explicitly_stated_cause\": null,\n  \"possible_root_cause\": null,\n  \"injury_reported\": null,\n  \"source_evidence\": \"intermittent chemical tang lingering inside Tool Crib 4\",\n  \"missing_information\": [\n    \"Shift\",\n    \"Date\",\n    \"Exact time\",\n    \"Chemical source\",\n    \"Injury status\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}"
+        }
+      },
+      {
+        "incident_id": "PILOT_03",
+        "who": "Electrician",
+        "shift": "Evening",
+        "date": null,
+        "time": null,
+        "location": "Near Billet Shear Panel 2",
+        "incident_type": "Near miss",
+        "description": "An electrician spotted brittle cable insulation with exposed copper conductors tucked behind a damaged plastic splash guard during the evening shift near Billet Shear Panel 2",
+        "observed_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "explicitly_stated_cause": null,
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "brittle cable insulation with exposed copper conductors",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Explicit cause of cable degradation"
+        ],
+        "verification_status": "Pending supervisor review",
+        "_meta": {
+          "prompt_id": "extraction_v3",
+          "prompt_version": "3.0.3",
+          "prompt_hash": "c0817d34bd7c",
+          "source_note_hash": "0437351ada5d",
+          "model_used": "gemini-3.5-flash-lite",
+          "processing_mode": "gemini_api",
+          "latency_ms": 2416.53,
+          "schema_valid": true,
+          "schema_errors": [],
+          "evidence_grounded": true,
+          "factual_status": "Pending human verification",
+          "factual_flags": [],
+          "normalization_log": {
+            "raw_observed_hazard": "Brittle cable insulation with exposed copper conductors",
+            "canonical_observed_hazard": "Exposed electrical cable",
+            "normalization_applied": true,
+            "method": "canonical_taxonomy_rule",
+            "reason": "Mapped 'Brittle cable insulation with exposed copper conductors' to canonical 'Exposed electrical cable' within category 'Electrical hazard'."
+          },
+          "raw_text": "{\n  \"incident_id\": \"PILOT_03\",\n  \"who\": \"Electrician\",\n  \"shift\": \"Evening\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Near Billet Shear Panel 2\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An electrician spotted brittle cable insulation with exposed copper conductors tucked behind a damaged plastic splash guard during the evening shift near Billet Shear Panel 2\",\n  \"observed_hazard\": \"Brittle cable insulation with exposed copper conductors\",\n  \"hazard_category\": \"Electrical hazard\",\n  \"explicitly_stated_cause\": null,\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"brittle cable insulation with exposed copper conductors\",\n  \"missing_information\": [\n    \"Date\",\n    \"Exact time\",\n    \"Explicit cause of cable degradation\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}"
+        }
+      },
+      {
+        "incident_id": "PILOT_04",
+        "who": null,
+        "shift": "Night",
+        "date": null,
+        "time": null,
+        "location": "Billet Cooling Bed 5",
+        "incident_type": "Near miss",
+        "description": "An unsecured steel floor grate shifted underfoot beside the conveyor rail during the night shift along Billet Cooling Bed 5",
+        "observed_hazard": "Unsecured steel floor grate",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "Unsecured steel floor grate shifted underfoot",
+        "possible_root_cause": null,
+        "injury_reported": null,
+        "source_evidence": "an unsecured steel floor grate shifted underfoot",
+        "missing_information": [
+          "Who",
+          "Date",
+          "Exact time",
+          "Injury status"
+        ],
+        "verification_status": "Pending supervisor review",
+        "_meta": {
+          "prompt_id": "extraction_v3",
+          "prompt_version": "3.0.3",
+          "prompt_hash": "c0817d34bd7c",
+          "source_note_hash": "94c14a0a07ce",
+          "model_used": "gemini-3.5-flash-lite",
+          "processing_mode": "gemini_api",
+          "latency_ms": 1216.32,
+          "schema_valid": true,
+          "schema_errors": [],
+          "evidence_grounded": true,
+          "factual_status": "Pending human verification",
+          "factual_flags": [],
+          "normalization_log": {
+            "raw_observed_hazard": "Unsecured steel floor grate",
+            "canonical_observed_hazard": "Unsecured steel floor grate",
+            "normalization_applied": false,
+            "method": "preserved_novel",
+            "reason": "Distinct or novel hazard preserved without forcing into unrelated canonical label."
+          },
+          "raw_text": "{\n  \"incident_id\": \"PILOT_04\",\n  \"who\": null,\n  \"shift\": \"Night\",\n  \"date\": null,\n  \"time\": null,\n  \"location\": \"Billet Cooling Bed 5\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"An unsecured steel floor grate shifted underfoot beside the conveyor rail during the night shift along Billet Cooling Bed 5\",\n  \"observed_hazard\": \"Unsecured steel floor grate\",\n  \"hazard_category\": \"Slip and trip hazard\",\n  \"explicitly_stated_cause\": \"Unsecured steel floor grate shifted underfoot\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": null,\n  \"source_evidence\": \"an unsecured steel floor grate shifted underfoot\",\n  \"missing_information\": [\n    \"Who\",\n    \"Date\",\n    \"Exact time\",\n    \"Injury status\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}"
+        }
+      },
+      {
+        "incident_id": "PILOT_05",
+        "who": "Trainee",
+        "shift": "Evening",
+        "date": "2026-12-04",
+        "time": "19:25",
+        "location": "Pickling Vat 1",
+        "incident_type": "Near miss",
+        "description": "Caustic mist drifted into the aisle from Pickling Vat 1 because the exhaust scrubber damper remained closed, and a trainee stepped back unharmed.",
+        "observed_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "explicitly_stated_cause": "The exhaust scrubber damper remained closed",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "caustic mist drifted into the aisle because the exhaust scrubber damper remained closed",
+        "missing_information": [
+          "Reason why the exhaust scrubber damper remained closed"
+        ],
+        "verification_status": "Pending supervisor review",
+        "_meta": {
+          "prompt_id": "extraction_v3",
+          "prompt_version": "3.0.3",
+          "prompt_hash": "c0817d34bd7c",
+          "source_note_hash": "2b4a04e68488",
+          "model_used": "gemini-3.5-flash-lite",
+          "processing_mode": "gemini_api",
+          "latency_ms": 1167.85,
+          "schema_valid": true,
+          "schema_errors": [],
+          "evidence_grounded": true,
+          "factual_status": "Pending human verification",
+          "factual_flags": [],
+          "normalization_log": {
+            "raw_observed_hazard": "Caustic mist",
+            "canonical_observed_hazard": "Dust and fume accumulation",
+            "normalization_applied": true,
+            "method": "canonical_taxonomy_rule",
+            "reason": "Mapped 'Caustic mist' to canonical 'Dust and fume accumulation' within category 'Airborne dust / fume hazard'."
+          },
+          "raw_text": "{\n  \"incident_id\": \"PILOT_05\",\n  \"who\": \"Trainee\",\n  \"shift\": \"Evening\",\n  \"date\": \"2026-12-04\",\n  \"time\": \"19:25\",\n  \"location\": \"Pickling Vat 1\",\n  \"incident_type\": \"Near miss\",\n  \"description\": \"Caustic mist drifted into the aisle from Pickling Vat 1 because the exhaust scrubber damper remained closed, and a trainee stepped back unharmed.\",\n  \"observed_hazard\": \"Caustic mist\",\n  \"hazard_category\": \"Airborne dust / fume hazard\",\n  \"explicitly_stated_cause\": \"The exhaust scrubber damper remained closed\",\n  \"possible_root_cause\": null,\n  \"injury_reported\": false,\n  \"source_evidence\": \"caustic mist drifted into the aisle because the exhaust scrubber damper remained closed\",\n  \"missing_information\": [\n    \"Reason why the exhaust scrubber damper remained closed\"\n  ],\n  \"verification_status\": \"Pending supervisor review\"\n}"
+        }
+      }
+    ],
+    "classification_stage": {
+      "prompt_id": "classification_v1",
+      "prompt_version": "1.0.2",
+      "executed": true,
+      "model_used": "gemini-3.5-flash-lite",
+      "latency_ms": 8210.38,
+      "error": null,
+      "classified_sample": [
+        {
+          "incident_id": "PILOT_01",
+          "normalized_hazard": "Oil leakage",
+          "hazard_category": "Slip and trip hazard",
+          "cause_group": "Fluid / oil leak on walkway",
+          "evidence_verified": true
+        },
+        {
+          "incident_id": "PILOT_02",
+          "normalized_hazard": "Dust and fume accumulation",
+          "hazard_category": "Airborne dust / fume hazard",
+          "cause_group": "Unspecified chemical odor",
+          "evidence_verified": true
+        },
+        {
+          "incident_id": "PILOT_03",
+          "normalized_hazard": "Exposed electrical cable",
+          "hazard_category": "Electrical hazard",
+          "cause_group": "Brittle cable insulation",
+          "evidence_verified": true
+        },
+        {
+          "incident_id": "PILOT_04",
+          "normalized_hazard": "Unsecured floor grating",
+          "hazard_category": "Slip and trip hazard",
+          "cause_group": "Unsecured steel floor grate shifted underfoot",
+          "evidence_verified": true
+        },
+        {
+          "incident_id": "PILOT_05",
+          "normalized_hazard": "Dust and fume accumulation",
+          "hazard_category": "Airborne dust / fume hazard",
+          "cause_group": "The exhaust scrubber damper remained closed",
+          "evidence_verified": true
+        }
+      ]
+    },
+    "gate_passed": true
+  },
+  "stage3": {
+    "active_mode": "gemini_api",
+    "count_source_label": "Independent Python Deterministic Verification (Checked against AI counts)",
+    "total_records_counted": 5,
+    "unknown_shift_count": 1,
+    "hazard_counts": [
+      {
+        "hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "is_ambiguous": false,
+        "morning": 0,
+        "evening": 1,
+        "night": 0,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false,
+        "recurs_across_shifts_any": false,
+        "shift_classification": "Single known shift"
+      },
+      {
+        "hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "is_ambiguous": false,
+        "morning": 0,
+        "evening": 1,
+        "night": 0,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false,
+        "recurs_across_shifts_any": false,
+        "shift_classification": "Single known shift"
+      },
+      {
+        "hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "is_ambiguous": false,
+        "morning": 1,
+        "evening": 0,
+        "night": 0,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false,
+        "recurs_across_shifts_any": false,
+        "shift_classification": "Single known shift"
+      },
+      {
+        "hazard": "Unsecured steel floor grate",
+        "hazard_category": "Slip and trip hazard",
+        "is_ambiguous": false,
+        "morning": 0,
+        "evening": 0,
+        "night": 1,
+        "unknown_shift": 0,
+        "total_occurrences": 1,
+        "distinct_shifts": 1,
+        "recurs_across_shifts": false,
+        "recurs_across_shifts_any": false,
+        "shift_classification": "Single known shift"
+      },
+      {
+        "hazard": "Intermittent chemical tang",
+        "hazard_category": "Airborne dust / fume hazard",
+        "is_ambiguous": false,
+        "morning": 0,
+        "evening": 0,
+        "night": 0,
+        "unknown_shift": 1,
+        "total_occurrences": 1,
+        "distinct_shifts": 0,
+        "recurs_across_shifts": false,
+        "recurs_across_shifts_any": false,
+        "shift_classification": "Unknown shift / Insufficient information"
+      }
+    ],
+    "category_counts": [
+      {
+        "category": "Airborne dust / fume hazard",
+        "morning": 0,
+        "evening": 1,
+        "night": 0,
+        "unknown_shift": 1,
+        "total": 2,
+        "is_ambiguous": false
+      },
+      {
+        "category": "Slip and trip hazard",
+        "morning": 1,
+        "evening": 0,
+        "night": 1,
+        "unknown_shift": 0,
+        "total": 2,
+        "is_ambiguous": false
+      },
+      {
+        "category": "Electrical hazard",
+        "morning": 0,
+        "evening": 1,
+        "night": 0,
+        "unknown_shift": 0,
+        "total": 1,
+        "is_ambiguous": false
+      }
+    ],
+    "contributing_condition_counts": [
+      {
+        "cause": "Unresolved (cannot safely normalise)",
+        "morning": 0,
+        "evening": 1,
+        "night": 1,
+        "unknown_shift": 1,
+        "count": 3,
+        "incident_ids": [
+          "PILOT_02",
+          "PILOT_04",
+          "PILOT_05"
+        ],
+        "supporting_quotations": [
+          {
+            "incident_id": "PILOT_02",
+            "quote": "intermittent chemical tang lingering inside Tool Crib 4"
+          },
+          {
+            "incident_id": "PILOT_04",
+            "quote": "an unsecured steel floor grate shifted underfoot"
+          },
+          {
+            "incident_id": "PILOT_05",
+            "quote": "caustic mist drifted into the aisle because the exhaust scrubber damper remained closed"
+          }
+        ],
+        "verification_status": "Unresolved \u2014 requires human classification",
+        "is_unspecified": true
+      },
+      {
+        "cause": "Exposed or damaged electrical cable",
+        "morning": 0,
+        "evening": 1,
+        "night": 0,
+        "unknown_shift": 0,
+        "count": 1,
+        "incident_ids": [
+          "PILOT_03"
+        ],
+        "supporting_quotations": [
+          {
+            "incident_id": "PILOT_03",
+            "quote": "brittle cable insulation with exposed copper conductors"
+          }
+        ],
+        "verification_status": "Pending supervisor review",
+        "is_unspecified": false
+      },
+      {
+        "cause": "Oil leakage onto walkway / floor",
+        "morning": 1,
+        "evening": 0,
+        "night": 0,
+        "unknown_shift": 0,
+        "count": 1,
+        "incident_ids": [
+          "PILOT_01"
+        ],
+        "supporting_quotations": [
+          {
+            "incident_id": "PILOT_01",
+            "quote": "gear oil dripping onto the pedestrian walkway"
+          }
+        ],
+        "verification_status": "Pending supervisor review",
+        "is_unspecified": false
+      }
+    ],
+    "explicit_causal_mechanisms": [
+      {
+        "mechanism": "Exhaust scrubber damper remained closed",
+        "count": 1,
+        "incident_ids": [
+          "PILOT_05"
+        ],
+        "supporting_quotations": [
+          {
+            "incident_id": "PILOT_05",
+            "quote": "because the exhaust scrubber damper remained closed"
+          }
+        ],
+        "root_cause_note": "Immediate reported mechanism; deeper underlying root cause not established in source text."
+      }
+    ],
+    "root_cause_counts": [
+      {
+        "root_cause": "Root cause not established",
+        "count": 5,
+        "status": "Root cause not established"
+      }
+    ],
+    "cross_shift_recurring_hazards": [],
+    "recurring_ambiguous_observations": [],
+    "ai_counting_stage": {
+      "prompt_id": "counting_v1",
+      "executed": true,
+      "latency_ms": 5080.83,
+      "error": null,
+      "ai_hazard_counts": [
+        {
+          "hazard": "Oil leakage",
+          "hazard_category": "Fluid Leakage",
+          "morning": 1,
+          "evening": 0,
+          "night": 0,
+          "unknown_shift": 0,
+          "total_occurrences": 1,
+          "distinct_shifts": 1,
+          "recurs_across_shifts": false
+        },
+        {
+          "hazard": "Intermittent chemical tang",
+          "hazard_category": "Air Quality / Chemical",
+          "morning": 0,
+          "evening": 0,
+          "night": 0,
+          "unknown_shift": 1,
+          "total_occurrences": 1,
+          "distinct_shifts": 0,
+          "recurs_across_shifts": false
+        },
+        {
+          "hazard": "Exposed electrical cable",
+          "hazard_category": "Electrical",
+          "morning": 0,
+          "evening": 1,
+          "night": 0,
+          "unknown_shift": 0,
+          "total_occurrences": 1,
+          "distinct_shifts": 1,
+          "recurs_across_shifts": false
+        },
+        {
+          "hazard": "Unsecured steel floor grate",
+          "hazard_category": "Structural / Tripping",
+          "morning": 0,
+          "evening": 0,
+          "night": 1,
+          "unknown_shift": 0,
+          "total_occurrences": 1,
+          "distinct_shifts": 1,
+          "recurs_across_shifts": false
+        },
+        {
+          "hazard": "Dust and fume accumulation",
+          "hazard_category": "Air Quality / Chemical",
+          "morning": 0,
+          "evening": 1,
+          "night": 0,
+          "unknown_shift": 0,
+          "total_occurrences": 1,
+          "distinct_shifts": 1,
+          "recurs_across_shifts": false
+        }
+      ]
+    },
+    "discrepancies": [],
+    "unsupported_claims_flagged": [],
+    "verification_passed": true,
+    "schema_errors": []
+  },
+  "stage4": {
+    "processing_mode": "gemini_api",
+    "generated_count": 5,
+    "reports": [
+      {
+        "incident_id": "PILOT_01",
+        "who": "Crane helper",
+        "date": "2026-12-03",
+        "time": "09:40",
+        "shift": "Morning",
+        "location": "Near Coil Storage Rack B",
+        "incident_description": "A crane helper noticed gear oil dripping onto the pedestrian walkway near Coil Storage Rack B.",
+        "observed_hazard": "Oil leakage",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": null,
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "gear oil dripping onto the pedestrian walkway",
+        "missing_information": [
+          "Source of gear oil leak"
+        ],
+        "safety_statements": [
+          {
+            "statement_id": "PILOT_01-gemini_api-v1-S1",
+            "statement_text": "The incident occurred on 2026-12-03 at 09:40.",
+            "source_evidence": "On 2026-12-03 at 09:40",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_01-gemini_api-v1-S2",
+            "statement_text": "The incident occurred during the morning shift.",
+            "source_evidence": "during the morning shift",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_01-gemini_api-v1-S3",
+            "statement_text": "The incident occurred near Coil Storage Rack B.",
+            "source_evidence": "near Coil Storage Rack B",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_01-gemini_api-v1-S4",
+            "statement_text": "A crane helper noticed gear oil dripping onto the pedestrian walkway.",
+            "source_evidence": "a crane helper noticed gear oil dripping onto the pedestrian walkway",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_01-gemini_api-v1-S5",
+            "statement_text": "No injury was reported.",
+            "source_evidence": "No injury was reported",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          }
+        ],
+        "report_status": "Draft - Pending Supervisor Review",
+        "verification_status": "Pending supervisor review",
+        "processing_mode": "gemini_api",
+        "report_version": 1,
+        "prompt_id": "extraction_v3",
+        "model_used": "gemini-3.5-flash-lite",
+        "schema_errors": []
+      },
+      {
+        "incident_id": "PILOT_02",
+        "who": "Storekeeper",
+        "date": null,
+        "time": null,
+        "shift": null,
+        "location": "Tool Crib 4",
+        "incident_description": "A storekeeper noted an intermittent chemical tang lingering inside Tool Crib 4",
+        "observed_hazard": "Intermittent chemical tang",
+        "hazard_category": "Airborne dust / fume hazard",
+        "explicitly_stated_cause": null,
+        "possible_root_cause": null,
+        "injury_reported": null,
+        "source_evidence": "intermittent chemical tang lingering inside Tool Crib 4",
+        "missing_information": [
+          "Shift",
+          "Date",
+          "Exact time",
+          "Chemical source",
+          "Injury status"
+        ],
+        "safety_statements": [
+          {
+            "statement_id": "PILOT_02-gemini_api-v1-S1",
+            "statement_text": "An intermittent chemical tang was lingering inside Tool Crib 4.",
+            "source_evidence": "intermittent chemical tang lingering inside Tool Crib 4",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_02-gemini_api-v1-S2",
+            "statement_text": "A storekeeper noted the chemical tang.",
+            "source_evidence": "A storekeeper noted",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          }
+        ],
+        "report_status": "Draft - Pending Supervisor Review",
+        "verification_status": "Pending supervisor review",
+        "processing_mode": "gemini_api",
+        "report_version": 1,
+        "prompt_id": "extraction_v3",
+        "model_used": "gemini-3.5-flash-lite",
+        "schema_errors": []
+      },
+      {
+        "incident_id": "PILOT_03",
+        "who": "Electrician",
+        "date": null,
+        "time": null,
+        "shift": "Evening",
+        "location": "Near Billet Shear Panel 2",
+        "incident_description": "An electrician spotted brittle cable insulation with exposed copper conductors tucked behind a damaged plastic splash guard during the evening shift near Billet Shear Panel 2",
+        "observed_hazard": "Exposed electrical cable",
+        "hazard_category": "Electrical hazard",
+        "explicitly_stated_cause": null,
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "brittle cable insulation with exposed copper conductors",
+        "missing_information": [
+          "Date",
+          "Exact time",
+          "Explicit cause of cable degradation"
+        ],
+        "safety_statements": [
+          {
+            "statement_id": "PILOT_03-gemini_api-v1-S1",
+            "statement_text": "The incident occurred during the evening shift.",
+            "source_evidence": "During the evening shift",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_03-gemini_api-v1-S2",
+            "statement_text": "The location of the incident was near Billet Shear Panel 2.",
+            "source_evidence": "near Billet Shear Panel 2",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_03-gemini_api-v1-S3",
+            "statement_text": "An electrician spotted brittle cable insulation with exposed copper conductors tucked behind a damaged plastic splash guard.",
+            "source_evidence": "brittle cable insulation with exposed copper conductors",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_03-gemini_api-v1-S4",
+            "statement_text": "No injury occurred.",
+            "source_evidence": "No injury occurred",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          }
+        ],
+        "report_status": "Draft - Pending Supervisor Review",
+        "verification_status": "Pending supervisor review",
+        "processing_mode": "gemini_api",
+        "report_version": 1,
+        "prompt_id": "extraction_v3",
+        "model_used": "gemini-3.5-flash-lite",
+        "schema_errors": []
+      },
+      {
+        "incident_id": "PILOT_04",
+        "who": null,
+        "date": null,
+        "time": null,
+        "shift": "Night",
+        "location": "Billet Cooling Bed 5",
+        "incident_description": "An unsecured steel floor grate shifted underfoot beside the conveyor rail during the night shift along Billet Cooling Bed 5",
+        "observed_hazard": "Unsecured steel floor grate",
+        "hazard_category": "Slip and trip hazard",
+        "explicitly_stated_cause": "Unsecured steel floor grate shifted underfoot",
+        "possible_root_cause": null,
+        "injury_reported": null,
+        "source_evidence": "an unsecured steel floor grate shifted underfoot",
+        "missing_information": [
+          "Who",
+          "Date",
+          "Exact time",
+          "Injury status"
+        ],
+        "safety_statements": [
+          {
+            "statement_id": "PILOT_04-gemini_api-v1-S1",
+            "statement_text": "The incident occurred during the night shift.",
+            "source_evidence": "During the night shift",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_04-gemini_api-v1-S2",
+            "statement_text": "An incident occurred along Billet Cooling Bed 5.",
+            "source_evidence": "along Billet Cooling Bed 5",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_04-gemini_api-v1-S3",
+            "statement_text": "An unsecured steel floor grate shifted underfoot.",
+            "source_evidence": "an unsecured steel floor grate shifted underfoot",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_04-gemini_api-v1-S4",
+            "statement_text": "The hazard was located beside the conveyor rail.",
+            "source_evidence": "beside the conveyor rail",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          }
+        ],
+        "report_status": "Draft - Pending Supervisor Review",
+        "verification_status": "Pending supervisor review",
+        "processing_mode": "gemini_api",
+        "report_version": 1,
+        "prompt_id": "extraction_v3",
+        "model_used": "gemini-3.5-flash-lite",
+        "schema_errors": []
+      },
+      {
+        "incident_id": "PILOT_05",
+        "who": "Trainee",
+        "date": "2026-12-04",
+        "time": "19:25",
+        "shift": "Evening",
+        "location": "Pickling Vat 1",
+        "incident_description": "Caustic mist drifted into the aisle from Pickling Vat 1 because the exhaust scrubber damper remained closed, and a trainee stepped back unharmed.",
+        "observed_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "explicitly_stated_cause": "The exhaust scrubber damper remained closed",
+        "possible_root_cause": null,
+        "injury_reported": false,
+        "source_evidence": "caustic mist drifted into the aisle because the exhaust scrubber damper remained closed",
+        "missing_information": [
+          "Reason why the exhaust scrubber damper remained closed"
+        ],
+        "safety_statements": [
+          {
+            "statement_id": "PILOT_05-gemini_api-v1-S1",
+            "statement_text": "The incident occurred on 2026-12-04 at 19:25.",
+            "source_evidence": "On 2026-12-04 at 19:25",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_05-gemini_api-v1-S2",
+            "statement_text": "The incident occurred during the evening shift.",
+            "source_evidence": "during the evening shift",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_05-gemini_api-v1-S3",
+            "statement_text": "The incident took place at Pickling Vat 1.",
+            "source_evidence": "at Pickling Vat 1",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_05-gemini_api-v1-S4",
+            "statement_text": "Caustic mist drifted into the aisle.",
+            "source_evidence": "caustic mist drifted into the aisle",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_05-gemini_api-v1-S5",
+            "statement_text": "The exhaust scrubber damper remained closed.",
+            "source_evidence": "the exhaust scrubber damper remained closed",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          },
+          {
+            "statement_id": "PILOT_05-gemini_api-v1-S6",
+            "statement_text": "A trainee stepped back unharmed.",
+            "source_evidence": "A trainee stepped back unharmed",
+            "fact_check_passed": true,
+            "factual_status": "Pending human verification",
+            "review_status": "Pending",
+            "reviewer_comment": null,
+            "reviewed_at": null
+          }
+        ],
+        "report_status": "Draft - Pending Supervisor Review",
+        "verification_status": "Pending supervisor review",
+        "processing_mode": "gemini_api",
+        "report_version": 1,
+        "prompt_id": "extraction_v3",
+        "model_used": "gemini-3.5-flash-lite",
+        "schema_errors": []
+      }
+    ],
+    "gate_passed": true
+  },
+  "higher_capability_comparison_test": {
+    "incident_id": "PILOT_03",
+    "model_requested": "gemini-3.8-flash",
+    "ok": false,
+    "model_used": "gemini-3.8-flash",
+    "latency_ms": 7043.87,
+    "usage": null,
+    "error_code": "API_ERROR",
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "raw_text": null,
+    "parsed_json": null,
+    "id_matched": false,
+    "schema_valid": false,
+    "schema_errors": [],
+    "normalization_log": null,
+    "factual_verification": null
+  },
+  "supervisor_gate_verification": {
+    "statement_count": 5,
+    "block_pending_status_code": 409,
+    "block_pending_detail": {
+      "detail": {
+        "message": "Final approval blocked: every safety-related statement must be Approved or Corrected by a human supervisor first.",
+        "pending_statements": [
+          "PILOT_01-gemini_api-v1-S1",
+          "PILOT_01-gemini_api-v1-S2",
+          "PILOT_01-gemini_api-v1-S3",
+          "PILOT_01-gemini_api-v1-S4",
+          "PILOT_01-gemini_api-v1-S5"
+        ],
+        "rejected_statements": []
+      }
+    },
+    "s1_approve_status_code": 200,
+    "s2_correct_status_code": 200,
+    "s2_original_text_preserved": "The incident occurred during the morning shift.",
+    "s3_reject_status_code": 200,
+    "s3_reject_report_status": null,
+    "block_rejected_status_code": 409,
+    "block_rejected_detail": {
+      "detail": {
+        "message": "Final approval blocked: every safety-related statement must be Approved or Corrected by a human supervisor first.",
+        "pending_statements": [
+          "PILOT_01-gemini_api-v1-S4",
+          "PILOT_01-gemini_api-v1-S5"
+        ],
+        "rejected_statements": [
+          "PILOT_01-gemini_api-v1-S3"
+        ]
+      }
+    },
+    "final_approve_status_code": 200,
+    "final_approve_body": {
+      "incident_id": "PILOT_01",
+      "processing_mode": "gemini_api",
+      "report_version": 1,
+      "report_status": "Supervisor Approved",
+      "approved_at": "2026-12-10T06:24:42Z"
+    },
+    "approved_report_status": "Supervisor Approved",
+    "edit_invalidation_status_code": 200,
+    "post_edit_needs_reprocessing": 1,
+    "post_edit_stale_report_removed": true,
+    "review_history_actions": [
+      "INCIDENT_EDITED_INVALIDATION",
+      "FINAL_REPORT_APPROVAL",
+      "STATEMENT_REVIEW",
+      "STATEMENT_REVIEW",
+      "STATEMENT_REVIEW",
+      "STATEMENT_REVIEW",
+      "STATEMENT_REVIEW",
+      "STATEMENT_REVIEW"
+    ]
+  }
+}

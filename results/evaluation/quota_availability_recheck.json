@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-12-10T14:52:17Z",
+  "models": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "checked_at_utc": "2026-12-10T14:51:56Z",
+      "requests_sent": 1,
+      "ok": false,
+      "http_status": 429,
+      "error_code": "RATE_LIMIT",
+      "daily_quota_exhausted": true,
+      "latency_ms": 383.77,
+      "parsed_json": null,
+      "reset_info": {
+        "retry_in_human": "17h8m3",
+        "retry_delay_seconds": 61683.0,
+        "quota_id": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+        "quota_limit": 500,
+        "quota_model_dim": "gemini-3.5-flash-lite"
+      },
+      "error_summary": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded"
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "checked_at_utc": "2026-12-10T14:52:17Z",
+      "requests_sent": 1,
+      "ok": true,
+      "http_status": 200,
+      "error_code": null,
+      "daily_quota_exhausted": false,
+      "latency_ms": 20561.94,
+      "parsed_json": {
+        "ok": true,
+        "model": "gemini-3.5-flash"
+      },
+      "reset_info": {
+        "retry_in_human": null,
+        "retry_delay_seconds": null,
+        "quota_id": null,
+        "quota_limit": null,
+        "quota_model_dim": null
+      },
+      "error_summary": null
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "checked_at_utc": "2026-12-10T14:52:17Z",
+      "requests_sent": 1,
+      "ok": false,
+      "http_status": 429,
+      "error_code": "RATE_LIMIT",
+      "daily_quota_exhausted": true,
+      "latency_ms": 315.9,
+      "parsed_json": null,
+      "reset_info": {
+        "retry_in_human": "17h7m42",
+        "retry_delay_seconds": 61662.0,
+        "quota_id": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+        "quota_limit": 20,
+        "quota_model_dim": "gemini-3.8-flash"
+      },
+      "error_summary": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Fr"
+    }
+  ]
+}

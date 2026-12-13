@@ -1,0 +1,86 @@
+{
+  "frozen_at_utc": "2026-12-10T09:37:08Z",
+  "case_study": "Academic Case Study #132 (Variant B) \u2014 SteelSync Jamshedpur",
+  "models": {
+    "fast_model_id": "gemini-3.5-flash-lite",
+    "reasoning_comparison_model_id": "gemini-3.8-flash",
+    "alternative_verified_model_id": "gemini-3.5-flash"
+  },
+  "generation_settings": {
+    "temperature": 0.0,
+    "response_mime_type": "application/json",
+    "fast_timeout_seconds": 30.0,
+    "reasoning_timeout_seconds": 90.0,
+    "sdk_http_timeout_unit": "milliseconds (verified types.HttpOptions(timeout=int(seconds*1000)))",
+    "max_transient_retries": 2,
+    "batch_delay_seconds": 0.5
+  },
+  "prompt_revisions": {
+    "extraction_v1": {
+      "version": "1.0.3",
+      "prompt_hash": "8c8973092ed8",
+      "experimental_version": "V1"
+    },
+    "extraction_v2": {
+      "version": "2.0.3",
+      "prompt_hash": "5011e174efe2",
+      "experimental_version": "V2"
+    },
+    "extraction_v3": {
+      "version": "3.0.3",
+      "prompt_hash": "c0817d34bd7c",
+      "experimental_version": "V3"
+    },
+    "classification_v1": {
+      "version": "1.0.2",
+      "prompt_hash": "c347301e85c0",
+      "experimental_version": "V1"
+    },
+    "counting_v1": {
+      "version": "1.0.1",
+      "prompt_hash": "cbde0055574f",
+      "experimental_version": "V1"
+    },
+    "report_generation_v1": {
+      "version": "1.0.2",
+      "prompt_hash": "b20d67affafe",
+      "experimental_version": "V1"
+    }
+  },
+  "schema_hashes": {
+    "stage1_input_validation.schema.json": {
+      "sha256_12": "ce5e1e7e2a34",
+      "sha256_full": "ce5e1e7e2a344ae3ded8c2f36c17901acd895bdc575d2a050c90f017493df247"
+    },
+    "stage2_extraction.schema.json": {
+      "sha256_12": "9dcd8711446a",
+      "sha256_full": "9dcd8711446a00a1422fcb2376a6463a51f8d634a776310ffcfaeb1ab6163a4a"
+    },
+    "stage3_counting_verification.schema.json": {
+      "sha256_12": "b70fe59207cc",
+      "sha256_full": "b70fe59207cc8ecc2098fcae5a32dbd29b92a87cc1314420a6474b0c86420517"
+    },
+    "stage4_report.schema.json": {
+      "sha256_12": "f8e0709ba24d",
+      "sha256_full": "f8e0709ba24d88a8f1d57f871c44780834111743a417859701448fe18a7c5f30"
+    }
+  },
+  "dataset": {
+    "path": "data/synthetic_incidents.csv",
+    "record_count": 110,
+    "sha256": "d26cce53166f81793abcf3aa93a8470dacafc8cbacc8240c59359db7a8fa25b4"
+  },
+  "ground_truth": {
+    "path": "data/ground_truth.json",
+    "version": "v1.0-original",
+    "case_count": 35,
+    "sha256": "0b1fc7e1d13b657306336e45f83db87eda260773cf297e4a0cfdcc62ccf8a7a0",
+    "leakage_and_bias_disclosure": "The deterministic non-AI baseline (77.14% strict match) was previously debugged using cases from this 35-case benchmark and must not be represented as an untouched generalization test. Prompts V1-V3 and live AI normalization rules were NOT tuned against ground_truth.json expected answers."
+  },
+  "backend_normalization_and_verification": {
+    "sensory_guard": "Unconfirmed sensory cues without concrete source hazard route to 'Ambiguous / unconfirmed hazard'",
+    "chemical_mist_preservation": "Caustic/acid/chemical mists retain source specificity rather than merging into 'Dust and fume accumulation'",
+    "floor_grate_canonicalization": "Floor grate synonyms map to 'Unsecured floor grating' under 'Structural / housekeeping hazard'",
+    "evidence_vs_factual_separation": "Verbatim source_evidence quotation matching stays distinct from semantic verification and mandatory supervisor sign-off"
+  }
+}

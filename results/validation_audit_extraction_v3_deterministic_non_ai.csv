@@ -1,0 +1,36 @@
+incident_id,score,fact_verified,latency_ms,error_description,correction
+INC001,Correct,True,0.6,,None required
+INC002,Correct,True,0.12,,None required
+INC003,Correct,True,0.08,,None required
+INC004,Correct,True,0.07,,None required
+INC005,Correct,True,0.02,,None required
+INC009,Correct,True,0.03,,None required
+INC010,Correct,True,0.12,,None required
+INC011,Correct,True,0.08,,None required
+INC015,Correct,True,0.04,,None required
+INC016,Correct,True,0.08,,None required
+INC017,Correct,True,0.08,,None required
+INC020,Correct,True,0.1,,None required
+INC021,Correct,True,0.06,,None required
+INC022,Partly Correct,True,0.07,"who: got 'Operator', expected 'Machine Operator'.","who: got 'Operator', expected 'Machine Operator'."
+INC025,Partly Correct,True,0.07,"who: got 'Operator', expected 'Grinder'.","who: got 'Operator', expected 'Grinder'."
+INC026,Correct,True,0.1,,None required
+INC027,Correct,True,0.1,,None required
+INC030,Partly Correct,True,0.1,"hazard_category: got 'Mechanical / machine guarding', expected 'Electrical hazard'.","hazard_category: got 'Mechanical / machine guarding', expected 'Electrical hazard'."
+INC031,Partly Correct,True,0.12,"who: got 'None', expected 'Gas Cutter'.","who: got 'None', expected 'Gas Cutter'."
+INC032,Correct,True,0.11,,None required
+INC035,Partly Correct,True,0.14,"who: got 'None', expected 'Supervisor'.","who: got 'None', expected 'Supervisor'."
+INC036,Correct,True,0.1,,None required
+INC039,Partly Correct,True,0.04,"hazard_category: got 'Mechanical / machine guarding', expected 'Thermal / molten splash hazard'.","hazard_category: got 'Mechanical / machine guarding', expected 'Thermal / molten splash hazard'."
+INC040,Partly Correct,True,0.13,"who: got 'None', expected 'Melter'.","who: got 'None', expected 'Melter'."
+INC042,Partly Correct,True,0.13,"who: got 'None', expected 'Dust Collector Attendant'.","who: got 'None', expected 'Dust Collector Attendant'."
+INC043,Partly Correct,True,0.13,"who: got 'None', expected 'Chemist'.","who: got 'None', expected 'Chemist'."
+INC044,Partly Correct,True,0.12,"who: got 'None', expected 'Attendant'.","who: got 'None', expected 'Attendant'."
+INC045,Correct,True,0.09,,None required
+INC046,Partly Correct,True,0.09,"hazard_category: got 'Mechanical / machine guarding', expected 'Ambiguous / unconfirmed hazard'.","hazard_category: got 'Mechanical / machine guarding', expected 'Ambiguous / unconfirmed hazard'."
+INC051,Correct,True,0.08,,None required
+INC059,Correct,True,0.08,,None required
+INC067,Partly Correct,True,0.08,"hazard_category: got 'Mechanical / machine guarding', expected 'Thermal / molten splash hazard'.","hazard_category: got 'Mechanical / machine guarding', expected 'Thermal / molten splash hazard'."
+INC076,Correct,True,0.12,,None required
+INC090,Correct,True,0.06,,None required
+INC100,Correct,True,0.09,,None required

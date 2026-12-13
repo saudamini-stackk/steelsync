@@ -1,0 +1,90 @@
+{
+  "dataset_name": "SteelSync Ground Truth — Proposed Source-Grounded Annotation Revision",
+  "ground_truth_version": "v2.0-proposed",
+  "base_version": "v1.0-original (data/ground_truth.json)",
+  "approval_status": "Pending Manual Confirmation",
+  "warning": "PROPOSED REVISION ONLY: Do not adopt for official scoring or overwrite v1.0-original until a human student/supervisor confirms each annotation change.",
+  "audit_scope": "All 35 held-out cases in data/ground_truth.json inspected against raw_note text.",
+  "annotation_change_log": [
+    {
+      "incident_id": "INC022",
+      "field": "who",
+      "original_expected": "Machine Operator",
+      "actual_source_evidence": "On 2026-11-04 at 10:20 morning shift at Wire Rod Shearing Unit, an operator noticed the belt drive guard was left open...",
+      "existing_extracted_value": "Operator",
+      "proposed_value": "Operator",
+      "justification": "The raw note explicitly states 'an operator' rather than 'Machine Operator'. Requiring 'Machine Operator' penalises faithful extraction for not inventing specificity absent from the input.",
+      "human_confirmation_status": "Pending Manual Confirmation"
+    },
+    {
+      "incident_id": "INC025",
+      "field": "who",
+      "original_expected": "Grinder",
+      "actual_source_evidence": "...a spark shield was missing on Grinder 3 during test run, sending sparks near the operator's visor.",
+      "existing_extracted_value": "Operator",
+      "proposed_value": "Operator",
+      "justification": "'Grinder 3' refers to the machine/equipment, whereas the worker mentioned in the note is 'the operator'. 'Operator' is the source-supported role.",
+      "human_confirmation_status": "Pending Manual Confirmation"
+    },
+    {
+      "incident_id": "INC031",
+      "field": "who",
+      "original_expected": "Gas Cutter",
+      "actual_source_evidence": "At 21:10 on 2026-11-19 evening shift in Scrap Cutting Yard, a heavy power cable had crushed outer sheathing where a cart rolled over it. No injury reported.",
+      "existing_extracted_value": null,
+      "proposed_value": null,
+      "justification": "No worker role is mentioned anywhere in the source note. 'Gas Cutter' came from synthetic generator metadata and is unsupported by input text.",
+      "human_confirmation_status": "Pending Manual Confirmation"
+    },
+    {
+      "incident_id": "INC035",
+      "field": "who",
+      "original_expected": "Supervisor",
+      "actual_source_evidence": "On 2026-11-18 at 08:05 morning shift at Dispatch Loading Dock, a forklift carrying high crates entered the pedestrian lane without sounding its horn. No collision or injury.",
+      "existing_extracted_value": null,
+      "proposed_value": null,
+      "justification": "No worker or supervisor role appears in the note text. 'Supervisor' came from generator metadata.",
+      "human_confirmation_status": "Pending Manual Confirmation"
+    },
+    {
+      "incident_id": "INC040",
+      "field": "who",
+      "original_expected": "Melter",
+      "actual_source_evidence": "On 2026-11-20 at 06:50 morning shift in Electric Arc Furnace Bay, slag overflowed slightly from the slag pot rim near the walkway chain. Area cleared; no injury.",
+      "existing_extracted_value": null,
+      "proposed_value": null,
+      "justification": "No worker role appears in the note text. 'Melter' came from generator metadata.",
+      "human_confirmation_status": "Pending Manual Confirmation"
+    },
+    {
+      "incident_id": "INC042",
+      "field": "who",
+      "original_expected": "Dust Collector Attendant",
+      "actual_source_evidence": "At 16:20 on 2026-11-13 evening shift in Sinter Crusher House, heavy iron ore dust plumed around conveyor transfer chute 4 when a side skirt seal detached. No injury.",
+      "existing_extracted_value": null,
+      "proposed_value": null,
+      "justification": "No worker role appears in the note text. 'Dust Collector Attendant' came from generator metadata.",
+      "human_confirmation_status": "Pending Manual Confirmation"
+    },
+    {
+      "incident_id": "INC043",
+      "field": "who",
+      "original_expected": "Chemist",
+      "actual_source_evidence": "On 2026-11-18 at 03:05 night shift at Galvanizing Line Entry, welding fumes accumulated near the strip joiner because the local extraction fan was switched off. No injury.",
+      "existing_extracted_value": null,
+      "proposed_value": null,
+      "justification": "No worker role appears in the note text. 'Chemist' came from generator metadata.",
+      "human_confirmation_status": "Pending Manual Confirmation"
+    },
+    {
+      "incident_id": "INC044",
+      "field": "who",
+      "original_expected": "Attendant",
+      "actual_source_evidence": "At 20:40 on 2026-11-21 evening shift at Lime Kiln Baghouse, fine lime dust drifted across the inspection stairs after a hopper hatch latch loosened. No injury.",
+      "existing_extracted_value": null,
+      "proposed_value": null,
+      "justification": "No worker role appears in the note text. 'Attendant' came from generator metadata.",
+      "human_confirmation_status": "Pending Manual Confirmation"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "created_at_utc": "2026-12-10T09:37:08Z",
+  "note": "Historical results in results/pilot/pilot_run_report.json preserved unmodified. These checks replay saved raw Gemini responses through finalized normalization rules.",
+  "affected_cases": [
+    {
+      "incident_id": "PILOT_02",
+      "test_type": "Deterministic replay of preserved genuine live Stage 2a raw response + Stage 2b suggestion",
+      "source_evidence": "intermittent chemical tang lingering inside Tool Crib 4",
+      "before": {
+        "observed_hazard": "Intermittent chemical tang",
+        "hazard_category": "Airborne dust / fume hazard",
+        "normalization_method": "preserved_novel"
+      },
+      "after": {
+        "observed_hazard": "Intermittent chemical tang",
+        "hazard_category": "Ambiguous / unconfirmed hazard",
+        "normalization_log": {
+          "raw_observed_hazard": "Intermittent chemical tang",
+          "raw_hazard_category": "Airborne dust / fume hazard",
+          "canonical_observed_hazard": "Intermittent chemical tang",
+          "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+          "normalization_applied": true,
+          "category_adjusted": true,
+          "method": "ambiguous_sensory_guard",
+          "reason": "Unconfirmed sensory cue without source-established leak, mist, fume, dust, or physical failure; preserved verbatim under 'Ambiguous / unconfirmed hazard'."
+        },
+        "schema_valid": true,
+        "evidence_quotation_matched": true,
+        "is_ambiguous_in_stage3": true
+      }
+    },
+    {
+      "incident_id": "PILOT_04",
+      "test_type": "Deterministic replay of preserved genuine live Stage 2a raw response + Stage 2b suggestion",
+      "source_evidence": "an unsecured steel floor grate shifted underfoot",
+      "before": {
+        "observed_hazard": "Unsecured steel floor grate",
+        "hazard_category": "Slip and trip hazard",
+        "normalization_method": "preserved_novel"
+      },
+      "after": {
+        "observed_hazard": "Unsecured floor grating",
+        "hazard_category": "Structural / housekeeping hazard",
+        "normalization_log": {
+          "raw_observed_hazard": "Unsecured steel floor grate",
+          "raw_hazard_category": "Slip and trip hazard",
+          "canonical_observed_hazard": "Unsecured floor grating",
+          "canonical_hazard_category": "Structural / housekeeping hazard",
+          "normalization_applied": true,
+          "category_adjusted": true,
+          "method": "canonical_taxonomy_rule",
+          "reason": "Mapped 'Unsecured steel floor grate' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+        },
+        "schema_valid": true,
+        "evidence_quotation_matched": true,
+        "is_ambiguous_in_stage3": false
+      }
+    },
+    {
+      "incident_id": "PILOT_05",
+      "test_type": "Deterministic replay of preserved genuine live Stage 2a raw response + Stage 2b suggestion",
+      "source_evidence": "caustic mist drifted into the aisle because the exhaust scrubber damper remained closed",
+      "before": {
+        "observed_hazard": "Dust and fume accumulation",
+        "hazard_category": "Airborne dust / fume hazard",
+        "normalization_method": "canonical_taxonomy_rule"
+      },
+      "after": {
+        "observed_hazard": "Caustic mist",
+        "hazard_category": "Airborne dust / fume hazard",
+        "normalization_log": {
+          "raw_observed_hazard": "Caustic mist",
+          "raw_hazard_category": "Airborne dust / fume hazard",
+          "canonical_observed_hazard": "Caustic mist",
+          "canonical_hazard_category": "Airborne dust / fume hazard",
+          "normalization_applied": false,
+          "category_adjusted": false,
+          "method": "preserved_chemical_specificity",
+          "reason": "Retained chemical exposure specificity 'Caustic mist' under 'Airborne dust / fume hazard' instead of collapsing into generic 'Dust and fume accumulation'."
+        },
+        "schema_valid": true,
+        "evidence_quotation_matched": true,
+        "is_ambiguous_in_stage3": false
+      }
+    }
+  ],
+  "stage3_classification_summary": [
+    {
+      "hazard": "Intermittent chemical tang",
+      "hazard_category": "Ambiguous / unconfirmed hazard",
+      "shift": "Unknown",
+      "is_ambiguous": true
+    },
+    {
+      "hazard": "Unsecured floor grating",
+      "hazard_category": "Structural / housekeeping hazard",
+      "shift": "Night",
+      "is_ambiguous": false
+    },
+    {
+      "hazard": "Caustic mist",
+      "hazard_category": "Airborne dust / fume hazard",
+      "shift": "Evening",
+      "is_ambiguous": false
+    }
+  ]
+}

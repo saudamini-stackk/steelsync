@@ -1,0 +1,36 @@
+incident_id,processing_engine,model_used,prompt_version,score,factual_status,evidence_matched,latency_ms,error_description,correction
+INC001,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.13,,None required
+INC002,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.1,,None required
+INC003,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.11,,None required
+INC004,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.09,,None required
+INC005,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.03,,None required
+INC009,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.04,,None required
+INC010,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.12,,None required
+INC011,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.1,,None required
+INC015,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.06,,None required
+INC016,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.09,,None required
+INC017,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.1,,None required
+INC020,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.12,,None required
+INC021,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.07,,None required
+INC022,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Partly Correct,Pending human verification,True,0.08,"who: got 'Operator', expected 'Machine Operator'.","who: got 'Operator', expected 'Machine Operator'."
+INC025,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Partly Correct,Pending human verification,True,0.08,"who: got 'Operator', expected 'Grinder'.","who: got 'Operator', expected 'Grinder'."
+INC026,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.11,,None required
+INC027,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.11,,None required
+INC030,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.1,,None required
+INC031,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Partly Correct,Pending human verification,True,0.13,"who: got 'None', expected 'Gas Cutter'.","who: got 'None', expected 'Gas Cutter'."
+INC032,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.13,,None required
+INC035,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Partly Correct,Pending human verification,True,0.14,"who: got 'None', expected 'Supervisor'.","who: got 'None', expected 'Supervisor'."
+INC036,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.11,,None required
+INC039,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.05,,None required
+INC040,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Partly Correct,Pending human verification,True,0.13,"who: got 'None', expected 'Melter'.","who: got 'None', expected 'Melter'."
+INC042,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Partly Correct,Pending human verification,True,0.14,"who: got 'None', expected 'Dust Collector Attendant'.","who: got 'None', expected 'Dust Collector Attendant'."
+INC043,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Partly Correct,Pending human verification,True,0.25,"who: got 'None', expected 'Chemist'.","who: got 'None', expected 'Chemist'."
+INC044,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Partly Correct,Pending human verification,True,0.18,"who: got 'None', expected 'Attendant'.","who: got 'None', expected 'Attendant'."
+INC045,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.16,,None required
+INC046,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.19,,None required
+INC051,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.19,,None required
+INC059,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.11,,None required
+INC067,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.11,,None required
+INC076,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.14,,None required
+INC090,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.07,,None required
+INC100,Deterministic Non-AI Baseline,deterministic-rule-baseline,deterministic_non_ai_rules,Correct,Pending human verification,True,0.1,,None required

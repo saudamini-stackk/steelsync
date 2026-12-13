@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "stage4_report.schema.json",
+  "title": "Stage 4 Structured Incident Report Contract",
+  "description": "Final structured incident report with individual safety statements queued for mandatory supervisor verification.",
+  "type": "object",
+  "required": [
+    "incident_id",
+    "date",
+    "time",
+    "shift",
+    "location",
+    "incident_description",
+    "observed_hazard",
+    "hazard_category",
+    "explicitly_stated_cause",
+    "possible_root_cause",
+    "source_evidence",
+    "missing_information",
+    "safety_statements",
+    "report_status",
+    "verification_status"
+  ],
+  "properties": {
+    "incident_id": { "type": "string" },
+    "date": { "type": ["string", "null"] },
+    "time": { "type": ["string", "null"] },
+    "shift": { "type": ["string", "null"] },
+    "location": { "type": ["string", "null"] },
+    "incident_description": { "type": "string" },
+    "observed_hazard": { "type": ["string", "null"] },
+    "hazard_category": { "type": "string" },
+    "explicitly_stated_cause": { "type": ["string", "null"] },
+    "possible_root_cause": { "type": ["string", "null"] },
+    "source_evidence": { "type": ["string", "null"] },
+    "missing_information": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "safety_statements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["statement_id", "statement_text", "source_evidence", "fact_check_passed", "review_status"],
+        "properties": {
+          "statement_id": { "type": "string" },
+          "statement_text": { "type": "string" },
+          "source_evidence": { "type": ["string", "null"] },
+          "fact_check_passed": { "type": "boolean" },
+          "review_status": { "type": "string", "enum": ["Pending", "Approved", "Rejected", "Corrected"] },
+          "reviewer_comment": { "type": ["string", "null"] },
+          "reviewed_at": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "report_status": {
+      "type": "string",
+      "enum": ["Draft - Pending Supervisor Review", "Supervisor Approved", "Supervisor Rejected / Needs Correction"]
+    },
+    "verification_status": { "type": "string" }
+  }
+}

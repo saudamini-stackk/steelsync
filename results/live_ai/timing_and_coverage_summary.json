@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": "2026-12-10T10:08:37Z",
+  "total_official_incidents": 110,
+  "live_ai_processed_count": 110,
+  "live_ai_reports_count": 110,
+  "live_ai_safety_statements_count": 565,
+  "unprocessed_incident_ids": [],
+  "halted_reason": null,
+  "coverage_pct": 100.0,
+  "schema_valid_count": 110,
+  "schema_compliance_pct": 100.0,
+  "evidence_quotation_matched_count": 110,
+  "evidence_quotation_match_pct": 100.0,
+  "supervisor_approved_live_reports": 0,
+  "supervisor_pending_live_reports": 110,
+  "latency_stats_ms": {
+    "count": 110,
+    "min": 1027.23,
+    "max": 25396.43,
+    "mean": 2430.85,
+    "total_stage2a_ms": 267394.01
+  },
+  "total_batches_recorded": 11,
+  "total_api_attempts_logged": 335,
+  "retry_events_count": 161
+}

@@ -1,0 +1,25 @@
+# Case-by-Case 10-Point Quality Rubric Breakdown (10 Matched Productivity Incidents)
+
+**Verification Status:** `PROVISIONAL (Programmatically Scored — Pending Human Confirmation)`
+
+**Rubric Weights:** Completeness (`0–3`) + Factual Grounding & Absence of Invented Information (`0–4`) + Shift & Classification Accuracy (`0–3`) = **`0–10` Total**
+
+**Human Supervisor Review Duration:** `Not Measured` *(automated timings are kept strictly separate from human-inclusive claims)*
+
+| Incident | Shift | Non-AI Score (`C/G/A = Total`) | Live AI Score (`C/G/A = Total`) | Delta (`AI - Non-AI`) | Scoring Rationale & Supporting Source Evidence |
+|---|---|---|---|---|---|
+| `INC001` | `Morning` | 3.0/4.0/3.0 = **10.0** | 3.0/4.0/3.0 = **10.0** | `+0.0` | Exact parity: both matched `Oil leakage` (`Slip and trip hazard`). Exact compliance across all criteria. Source: *"During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported."* |
+| `INC004` | `Evening` | 3.0/4.0/3.0 = **10.0** | 3.0/4.0/3.0 = **10.0** | `+0.0` | Exact parity: both matched `Oil leakage` (`Slip and trip hazard`). Exact compliance across all criteria. Source: *"At 16:40 on 2026-11-03 in the evening shift, a millwright nearly slipped in the Hydraulic Pump Room due to hydraulic oil pooling beside Pump B. No injury occurred."* |
+| `INC011` | `Morning` | 3.0/4.0/3.0 = **10.0** | 3.0/4.0/3.0 = **10.0** | `+0.0` | Exact parity: both matched `Overhead crane load swing` (`Crane & rigging hazard`). Exact compliance across all criteria. Source: *"On 2026-11-02 at 09:30 morning shift in SMS Crane Bay 2, a suspended steel billet swung unexpectedly toward a rigger because the tag line was not attached. Worker stepped clear; no injury."* |
+| `INC019` | `Night` | 3.0/4.0/3.0 = **10.0** | 3.0/4.0/3.0 = **10.0** | `+0.0` | Exact parity: both matched `Unsecured floor grating` (`Structural / housekeeping hazard`). Exact compliance across all criteria. Source: *"On 2026-11-11 at 00:40 night shift, a shift chemist nearly tripped into the Pickling Line Drain when a rusted grating panel shifted underfoot. No injury reported."* |
+| `INC030` | `Morning` | 3.0/4.0/3.0 = **10.0** | 3.0/4.0/3.0 = **10.0** | `+0.0` | Exact parity: both matched `Exposed electrical cable` (`Electrical hazard`). Exact compliance across all criteria. Source: *"On 2026-11-17 at 11:40 morning shift in Substation Annex, an apprentice nearly stepped onto an unshielded temporary extension cord routed across the doorway. No injury."* |
+| `INC035` | `Morning` | 3.0/4.0/3.0 = **10.0** | 3.0/3.0/3.0 = **9.0** | `-1.0` | AI defect: Non-AI `Exact compliance across all criteria.` vs. AI `Inferred unstated worker role who='Forklift operator' (-1.0)`. Source: *"On 2026-11-18 at 08:05 morning shift at Dispatch Loading Dock, a forklift carrying high crates entered the pedestrian lane without sounding its horn. No collision or injury."* |
+| `INC041` | `Morning` | 3.0/4.0/2.5 = **9.5** | 3.0/4.0/3.0 = **10.0** | `+0.5` | AI improvement: Non-AI `Lost hazard specificity in observed_hazard ('Dust and fume accumulation' vs ['acid mist']) (-0.5)` vs. AI `Exact compliance across all criteria.` (`Acid mist escape`, cause: `Partially open exhaust hood`). Source: *"On 2026-11-08 at 08:35 morning shift at Pickling Tank Line 2, acid mist escaped past a partially open exhaust hood causing brief throat irritation before the operator stepped back. No medical treatment required."* |
+| `INC046` | `Evening` | 3.0/4.0/3.0 = **10.0** | 3.0/4.0/1.5 = **8.5** | `-1.5` | AI defect: Non-AI `Exact compliance across all criteria.` vs. AI `Category error: got 'Electrical hazard', expected 'Ambiguous / unconfirmed hazard' (-1.5)`. Source: *"At 18:15 during the evening shift, a guard heard an abnormal clicking sound near the substation exterior fence."* |
+| `INC048` | `Unknown` | 3.0/4.0/3.0 = **10.0** | 3.0/4.0/3.0 = **10.0** | `+0.0` | Exact parity: both matched `Faint burning odour` (`Ambiguous / unconfirmed hazard`). Exact compliance across all criteria (ambiguous sensory observation & missing fields preserved). Source: *"A technician noticed a faint burning odour while passing Pump House Alley."* |
+| `INC050` | `Night` | 3.0/4.0/3.0 = **10.0** | 3.0/4.0/3.0 = **10.0** | `+0.0` | Exact parity: both matched `Unusual smell` (`Ambiguous / unconfirmed hazard`). Exact compliance across all criteria (ambiguous sensory observation & missing fields preserved). Source: *"During night shift at 02:50 at Rolling Mill Stand 1, a rigger noticed an unusual smell near the side wall."* |
+
+## Aggregate Summary (`10` Matched Incidents)
+- **Deterministic Non-AI Baseline:** `9.95 / 10` (`99.5 / 100` — Completeness `3.0`, Grounding `4.0`, Accuracy `2.95`)
+- **Live Gemini AI (`gemini-3.5-flash-lite`):** `9.75 / 10` (`97.5 / 100` — Completeness `3.0`, Grounding `3.9`, Accuracy `2.85`)
+- **Case Study Caveat:** These automated programmatic scores remain explicitly marked **Provisional / Pending Human Confirmation**, and human supervisor review timing remains **`Not Measured`**.

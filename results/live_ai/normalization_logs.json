@@ -1,0 +1,1652 @@
+[
+  {
+    "incident_id": "INC001",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Oil leaking onto the walkway",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Oil leaking onto the walkway' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC002",
+    "observed_hazard": "Unusual smell",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unusual smell",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Unusual smell",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC003",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Lubricating oil leak",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Lubricating oil leak' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC004",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hydraulic oil pooling beside Pump B",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hydraulic oil pooling beside Pump B' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC005",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Leaked gear oil on the steel floor plate",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Leaked gear oil on the steel floor plate' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC006",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Coolant oil spill on access path",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Coolant oil spill on access path' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC007",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Oil slick on the walkway",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Oil slick on the walkway' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC008",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Spilled cutting oil",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Spilled cutting oil' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC009",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hydraulic fluid leaked onto the floor mat",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hydraulic fluid leaked onto the floor mat' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC010",
+    "observed_hazard": "Accumulated oil",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Accumulated oil",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Accumulated oil",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "preserved_novel",
+      "reason": "Distinct or novel hazard preserved without forcing into unrelated canonical label."
+    }
+  },
+  {
+    "incident_id": "INC011",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Swung suspended steel billet without tag line",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Swung suspended steel billet without tag line' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC012",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Overhead crane load drifted sideways during rapid trolley braking",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Overhead crane load drifted sideways during rapid trolley braking' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC013",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Lifted bundle swung over pedestrian walkway with failed warning horn",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Lifted bundle swung over pedestrian walkway with failed warning horn' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC014",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Ladle hook swung sharply when lifted off-centre",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Ladle hook swung sharply when lifted off-centre' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC015",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Plate stack swaying during hoist start",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Plate stack swaying during hoist start' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC016",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Swinging crane-carried coil",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Swinging crane-carried coil' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC017",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Loose steel floor grating with missing anchor clips",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Loose steel floor grating with missing anchor clips' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC018",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unbolted trench cover",
+      "raw_hazard_category": "Structural / housekeeping hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unbolted trench cover' (Structural / housekeeping hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC019",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Rusted grating panel shifted underfoot",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Rusted grating panel shifted underfoot' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC020",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing clamp on floor grating",
+      "raw_hazard_category": "Structural / housekeeping hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing clamp on floor grating' (Structural / housekeeping hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC021",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Raised grating edge with no barricade tape",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Raised grating edge with no barricade tape' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC022",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Belt drive guard left open",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Belt drive guard left open' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC023",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Exposed rotating chuck with interlock shield removed",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Exposed rotating chuck with interlock shield removed' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC024",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing side safety cover over the pinch rollers",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing side safety cover over the pinch rollers' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC025",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing spark shield",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing spark shield' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC026",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Unguarded coupling",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unguarded coupling' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC027",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Frayed insulation exposing copper strands on a 440V welding lead",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Frayed insulation exposing copper strands on a 440V welding lead' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC028",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Loose junction box cover with hanging live wire leads",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Loose junction box cover with hanging live wire leads' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC029",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Pinched portable floodlight cable sparking against a metal rail",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "classification_v1",
+      "reason": "Normalised via classification_v1 to 'Exposed electrical cable' within 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC030",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unshielded temporary extension cord routed across the doorway",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unshielded temporary extension cord routed across the doorway' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC031",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Crushed outer sheathing on a heavy power cable",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Crushed outer sheathing on a heavy power cable' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC032",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Reversing forklift with an obstructed rear view",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Reversing forklift with an obstructed rear view' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC033",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Forklift braking abruptly at a blind corner near pedestrian",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Forklift braking abruptly at a blind corner near pedestrian' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC034",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Dim headlight and poor lighting",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Dim headlight and poor lighting' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC035",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Forklift entering pedestrian lane without sounding its horn",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Forklift entering pedestrian lane without sounding its horn' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC036",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Reach truck rounded the rack corner too fast",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Reach truck rounded the rack corner too fast' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC037",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hot slag splash",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "exact_canonical",
+      "reason": "Model output already matches canonical hazard label."
+    }
+  },
+  {
+    "incident_id": "INC038",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Molten sparks spraying during tapping",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Molten sparks spraying during tapping' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC039",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hot scale popped from the mold face",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hot scale popped from the mold face' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC040",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Slag overflow from slag pot rim",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Slag overflow from slag pot rim' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC041",
+    "observed_hazard": "Acid mist escape",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Acid mist escape",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Acid mist escape",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "preserved_chemical_specificity",
+      "reason": "Retained chemical exposure specificity 'Acid mist escape' under 'Airborne dust / fume hazard' instead of collapsing into generic 'Dust and fume accumulation'."
+    }
+  },
+  {
+    "incident_id": "INC042",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Heavy iron ore dust plume",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Heavy iron ore dust plume' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC043",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Welding fumes accumulation",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Welding fumes accumulation' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC044",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Fine lime dust drift",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Fine lime dust drift' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC045",
+    "observed_hazard": "Strange vibration",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Strange vibration",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Strange vibration",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC046",
+    "observed_hazard": "Abnormal clicking sound",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Abnormal clicking sound",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Abnormal clicking sound",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "preserved_novel",
+      "reason": "Distinct or novel hazard preserved without forcing into unrelated canonical label."
+    }
+  },
+  {
+    "incident_id": "INC047",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Sudden draft of warm air",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "classification_v1",
+      "reason": "Normalised via classification_v1 to 'Hot slag splash' within 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC048",
+    "observed_hazard": "Faint burning odour",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Faint burning odour",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Faint burning odour",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC049",
+    "observed_hazard": "Wet / slippery floor",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Puddle of clear liquid",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Wet / slippery floor",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "classification_v1",
+      "reason": "Normalised via classification_v1 to 'Wet / slippery floor' within 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC050",
+    "observed_hazard": "Unusual smell near the side wall",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unusual smell near the side wall",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Unusual smell near the side wall",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC051",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Oil leaking from the gearbox onto the walkway",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Oil leaking from the gearbox onto the walkway' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC052",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Suspended coil swinging sideways",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Suspended coil swinging sideways' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC053",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unsecured floor grating",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unsecured floor grating' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC054",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing safety guard over the drive belt",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing safety guard over the drive belt' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC055",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Damaged power cable with exposed conductors",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Damaged power cable with exposed conductors' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC056",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Forklift reversing at a blind junction without horn",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Forklift reversing at a blind junction without horn' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC057",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hot slag droplets splashed onto the walkway edge",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hot slag droplets splashed onto the walkway edge' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC058",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Dense metallic dust cloud",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Dense metallic dust cloud' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC059",
+    "observed_hazard": "Wet / slippery floor",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Water pooling on the painted concrete floor",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Wet / slippery floor",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Water pooling on the painted concrete floor' (Slip and trip hazard) to canonical 'Wet / slippery floor' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC060",
+    "observed_hazard": "Unusual smell",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unusual smell",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Unusual smell",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC061",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Oil leaking from the gearbox onto the walkway",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Oil leaking from the gearbox onto the walkway' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC062",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Suspended coil swinging sideways during lifting",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Suspended coil swinging sideways during lifting' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC063",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unsecured floor grating",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unsecured floor grating' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC064",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing safety guard over the drive belt",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing safety guard over the drive belt' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC065",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Damaged power cable with exposed conductors",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Damaged power cable with exposed conductors' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC066",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Forklift reversing at a blind junction without horn",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Forklift reversing at a blind junction without horn' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC067",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hot slag droplets splashed onto the walkway edge",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hot slag droplets splashed onto the walkway edge' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC068",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Dense metallic dust cloud",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Dense metallic dust cloud' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC069",
+    "observed_hazard": "Wet / slippery floor",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Water pooling on the painted concrete floor",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Wet / slippery floor",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Water pooling on the painted concrete floor' (Slip and trip hazard) to canonical 'Wet / slippery floor' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC070",
+    "observed_hazard": "Unusual smell",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unusual smell",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Unusual smell",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC071",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Oil leaking onto the walkway",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Oil leaking onto the walkway' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC072",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Suspended coil swinging sideways during lifting",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Suspended coil swinging sideways during lifting' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC073",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unsecured floor grating",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unsecured floor grating' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC074",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing safety guard over the drive belt",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing safety guard over the drive belt' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC075",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Damaged power cable with exposed conductors",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Damaged power cable with exposed conductors' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC076",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Forklift reversing at a blind junction without horn",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Forklift reversing at a blind junction without horn' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC077",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hot slag droplets splashed onto walkway edge behind heat shield",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hot slag droplets splashed onto walkway edge behind heat shield' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC078",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Dense metallic dust cloud",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Dense metallic dust cloud' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC079",
+    "observed_hazard": "Wet / slippery floor",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Water pooling on the painted concrete floor",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Wet / slippery floor",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Water pooling on the painted concrete floor' (Slip and trip hazard) to canonical 'Wet / slippery floor' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC080",
+    "observed_hazard": "Unusual smell",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unusual smell",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Unusual smell",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC081",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Oil leaking onto the walkway",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Oil leaking onto the walkway' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC082",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Suspended coil swung sideways during lifting",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Suspended coil swung sideways during lifting' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC083",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unsecured floor grating",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unsecured floor grating' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC084",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing safety guard over the drive belt",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing safety guard over the drive belt' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC085",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Damaged power cable with exposed conductors",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Damaged power cable with exposed conductors' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC086",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Forklift reversing at a blind junction without horn",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Forklift reversing at a blind junction without horn' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC087",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hot slag droplets splashed onto the walkway edge behind the heat shield",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hot slag droplets splashed onto the walkway edge behind the heat shield' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC088",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Dense metallic dust cloud",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Dense metallic dust cloud' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC089",
+    "observed_hazard": "Wet / slippery floor",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Water pooling on the painted concrete floor",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Wet / slippery floor",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Water pooling on the painted concrete floor' (Slip and trip hazard) to canonical 'Wet / slippery floor' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC090",
+    "observed_hazard": "Unusual smell",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unusual smell",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Unusual smell",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC091",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Oil leaking from the gearbox onto the walkway",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Oil leaking from the gearbox onto the walkway' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC092",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Suspended coil swinging sideways",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Suspended coil swinging sideways' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC093",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unsecured floor grating",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unsecured floor grating' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC094",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing safety guard over the drive belt",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing safety guard over the drive belt' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC095",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Damaged power cable with exposed conductors",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Damaged power cable with exposed conductors' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC096",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Forklift reversing at a blind junction without horn",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Forklift reversing at a blind junction without horn' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC097",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hot slag droplets splashed onto walkway edge",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hot slag droplets splashed onto walkway edge' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC098",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Dense metallic dust cloud",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Dense metallic dust cloud' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC099",
+    "observed_hazard": "Wet / slippery floor",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Water pooling on the painted concrete floor",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Wet / slippery floor",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Water pooling on the painted concrete floor' (Slip and trip hazard) to canonical 'Wet / slippery floor' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC100",
+    "observed_hazard": "Unusual smell",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unusual smell",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Unusual smell",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  },
+  {
+    "incident_id": "INC101",
+    "observed_hazard": "Oil leakage",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Oil leaking from the gearbox onto the walkway",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Oil leakage",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Oil leaking from the gearbox onto the walkway' (Slip and trip hazard) to canonical 'Oil leakage' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC102",
+    "observed_hazard": "Overhead crane load swing",
+    "hazard_category": "Crane & rigging hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Suspended coil swung sideways across the bay during lifting",
+      "raw_hazard_category": "Crane & rigging hazard",
+      "canonical_observed_hazard": "Overhead crane load swing",
+      "canonical_hazard_category": "Crane & rigging hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Suspended coil swung sideways across the bay during lifting' (Crane & rigging hazard) to canonical 'Overhead crane load swing' under 'Crane & rigging hazard'."
+    }
+  },
+  {
+    "incident_id": "INC103",
+    "observed_hazard": "Unsecured floor grating",
+    "hazard_category": "Structural / housekeeping hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unsecured floor grating",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Unsecured floor grating",
+      "canonical_hazard_category": "Structural / housekeeping hazard",
+      "normalization_applied": true,
+      "category_adjusted": true,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Unsecured floor grating' (Slip and trip hazard) to canonical 'Unsecured floor grating' under 'Structural / housekeeping hazard'."
+    }
+  },
+  {
+    "incident_id": "INC104",
+    "observed_hazard": "Missing machine guard",
+    "hazard_category": "Mechanical / machine guarding",
+    "normalization_log": {
+      "raw_observed_hazard": "Missing safety guard over the drive belt",
+      "raw_hazard_category": "Mechanical / machine guarding",
+      "canonical_observed_hazard": "Missing machine guard",
+      "canonical_hazard_category": "Mechanical / machine guarding",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Missing safety guard over the drive belt' (Mechanical / machine guarding) to canonical 'Missing machine guard' under 'Mechanical / machine guarding'."
+    }
+  },
+  {
+    "incident_id": "INC105",
+    "observed_hazard": "Exposed electrical cable",
+    "hazard_category": "Electrical hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Damaged power cable with exposed conductors",
+      "raw_hazard_category": "Electrical hazard",
+      "canonical_observed_hazard": "Exposed electrical cable",
+      "canonical_hazard_category": "Electrical hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Damaged power cable with exposed conductors' (Electrical hazard) to canonical 'Exposed electrical cable' under 'Electrical hazard'."
+    }
+  },
+  {
+    "incident_id": "INC106",
+    "observed_hazard": "Forklift blind-spot near miss",
+    "hazard_category": "Mobile equipment / forklift hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Forklift reversing at a blind junction without horn",
+      "raw_hazard_category": "Mobile equipment / forklift hazard",
+      "canonical_observed_hazard": "Forklift blind-spot near miss",
+      "canonical_hazard_category": "Mobile equipment / forklift hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Forklift reversing at a blind junction without horn' (Mobile equipment / forklift hazard) to canonical 'Forklift blind-spot near miss' under 'Mobile equipment / forklift hazard'."
+    }
+  },
+  {
+    "incident_id": "INC107",
+    "observed_hazard": "Hot slag splash",
+    "hazard_category": "Thermal / molten splash hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Hot slag droplets splashed onto walkway edge",
+      "raw_hazard_category": "Thermal / molten splash hazard",
+      "canonical_observed_hazard": "Hot slag splash",
+      "canonical_hazard_category": "Thermal / molten splash hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Hot slag droplets splashed onto walkway edge' (Thermal / molten splash hazard) to canonical 'Hot slag splash' under 'Thermal / molten splash hazard'."
+    }
+  },
+  {
+    "incident_id": "INC108",
+    "observed_hazard": "Dust and fume accumulation",
+    "hazard_category": "Airborne dust / fume hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Dense metallic dust cloud",
+      "raw_hazard_category": "Airborne dust / fume hazard",
+      "canonical_observed_hazard": "Dust and fume accumulation",
+      "canonical_hazard_category": "Airborne dust / fume hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Dense metallic dust cloud' (Airborne dust / fume hazard) to canonical 'Dust and fume accumulation' under 'Airborne dust / fume hazard'."
+    }
+  },
+  {
+    "incident_id": "INC109",
+    "observed_hazard": "Wet / slippery floor",
+    "hazard_category": "Slip and trip hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Water pooling on the painted concrete floor",
+      "raw_hazard_category": "Slip and trip hazard",
+      "canonical_observed_hazard": "Wet / slippery floor",
+      "canonical_hazard_category": "Slip and trip hazard",
+      "normalization_applied": true,
+      "category_adjusted": false,
+      "method": "canonical_taxonomy_rule",
+      "reason": "Mapped 'Water pooling on the painted concrete floor' (Slip and trip hazard) to canonical 'Wet / slippery floor' under 'Slip and trip hazard'."
+    }
+  },
+  {
+    "incident_id": "INC110",
+    "observed_hazard": "Unusual smell",
+    "hazard_category": "Ambiguous / unconfirmed hazard",
+    "normalization_log": {
+      "raw_observed_hazard": "Unusual smell",
+      "raw_hazard_category": "Ambiguous / unconfirmed hazard",
+      "canonical_observed_hazard": "Unusual smell",
+      "canonical_hazard_category": "Ambiguous / unconfirmed hazard",
+      "normalization_applied": false,
+      "category_adjusted": false,
+      "method": "none",
+      "reason": "Ambiguous or unconfirmed observation kept separate from established hazard taxonomy."
+    }
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "stage2_extraction.schema.json",
+  "title": "Stage 2 Extraction & Cause Classification Contract",
+  "description": "Structured incident extraction separating verified observations from possible root causes, with explicit source evidence and missing fields.",
+  "type": "object",
+  "required": [
+    "incident_id",
+    "who",
+    "shift",
+    "date",
+    "time",
+    "location",
+    "incident_type",
+    "description",
+    "observed_hazard",
+    "hazard_category",
+    "explicitly_stated_cause",
+    "possible_root_cause",
+    "injury_reported",
+    "source_evidence",
+    "missing_information",
+    "verification_status"
+  ],
+  "properties": {
+    "incident_id": { "type": "string", "pattern": "^(INC[0-9]{3,}|(?:DEV|PILOT)_[A-Z0-9_]{2,})$" },
+    "who": { "type": ["string", "null"] },
+    "shift": { "type": ["string", "null"], "enum": ["Morning", "Evening", "Night", null] },
+    "date": { "type": ["string", "null"] },
+    "time": { "type": ["string", "null"] },
+    "location": { "type": ["string", "null"] },
+    "incident_type": { "type": "string" },
+    "description": { "type": "string", "minLength": 3 },
+    "observed_hazard": { "type": ["string", "null"] },
+    "hazard_category": {
+      "type": "string",
+      "enum": [
+        "Slip and trip hazard",
+        "Mechanical / machine guarding",
+        "Crane & rigging hazard",
+        "Electrical hazard",
+        "Thermal / molten splash hazard",
+        "Airborne dust / fume hazard",
+        "Mobile equipment / forklift hazard",
+        "Structural / housekeeping hazard",
+        "Ambiguous / unconfirmed hazard"
+      ]
+    },
+    "explicitly_stated_cause": { "type": ["string", "null"] },
+    "possible_root_cause": { "type": ["string", "null"] },
+    "injury_reported": { "type": ["boolean", "null"] },
+    "source_evidence": { "type": ["string", "null"] },
+    "missing_information": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["Pending supervisor review", "Approved", "Correction required", "Rejected"]
+    }
+  },
+  "additionalProperties": false
+}

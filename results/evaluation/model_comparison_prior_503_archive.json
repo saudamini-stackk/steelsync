@@ -1,0 +1,89 @@
+{
+  "execution_id": "EVAL-CMP-D5D8BB71",
+  "executed": false,
+  "status": "Partial \u2014 Reasoning Model Unavailable",
+  "reason": "SERVICE_UNAVAILABLE: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "prompt_id": "extraction_v3",
+  "sample_size": 35,
+  "fast_reused_from_validation_run_id": 14,
+  "matched_case_count": 0,
+  "fast_model": {
+    "execution_id": "EVAL-VAL-F03B12E3",
+    "executed": true,
+    "status": "Completed",
+    "aborted_reason": null,
+    "attempted_cases": 35,
+    "completed_cases": 35,
+    "failed_cases_count": 0,
+    "failed_cases": [],
+    "unprocessed_incident_ids": [],
+    "prompt_id": "extraction_v3",
+    "prompt_revision": "3.0.3",
+    "prompt_hash": "c0817d34bd7c",
+    "model_name": "gemini-3.5-flash-lite",
+    "mode": "gemini",
+    "processing_engine_label": "Live Gemini AI",
+    "total_cases": 35,
+    "correct": 21,
+    "partly_correct": 14,
+    "wrong": 0,
+    "unverifiable": 0,
+    "strict_accuracy_pct": 60.0,
+    "acceptable_accuracy_pct": 100.0,
+    "raw_ai_correct": 20,
+    "raw_ai_partly_correct": 15,
+    "raw_ai_strict_accuracy_pct": 57.14,
+    "raw_ai_acceptable_accuracy_pct": 100.0,
+    "unsupported_claims_count": 1,
+    "json_compliance_pct": 100.0,
+    "evidence_quotation_match_pct": 100.0,
+    "missing_info_accuracy_pct": 100.0,
+    "null_preservation_pct": 100.0,
+    "field_level_accuracy": {
+      "who": 77.14,
+      "shift": 100.0,
+      "date": 100.0,
+      "time": 100.0,
+      "hazard_category": 97.14,
+      "observed_hazard": 85.71,
+      "injury_reported": 100.0,
+      "possible_root_cause": 100.0
+    },
+    "avg_latency_ms": 1696.28,
+    "median_latency_ms": 1465.04,
+    "run_at": "2026-12-10T11:21:47Z"
+  },
+  "reasoning_model": {
+    "model_name": "gemini-3.8-flash",
+    "status": "Failed",
+    "attempted_cases": 35,
+    "completed_cases": 0,
+    "failed_cases_count": 35,
+    "aborted_reason": "SERVICE_UNAVAILABLE: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  "specs": {
+    "configured": true,
+    "fast_model": "gemini-3.5-flash-lite",
+    "reasoning_model": "gemini-3.8-flash",
+    "specs_note": "Model token limits are read from Google Gemini models metadata; exact free-tier RPM/RPD quotas vary by project and are verified via live testing.",
+    "reference_specs": {
+      "gemini-3.5-flash-lite": {
+        "role": "Fast / High-Volume Extraction Model",
+        "context_window": "1,048,576 input / 65,536 output tokens (models.list metadata)",
+        "tier_notes": "Accessible on current API key; selected for high-volume structured extraction.",
+        "cost_notes": "Free tier ($0 within project quota; no billing enabled).",
+        "privacy_notes": "Only anonymised synthetic plant notes sent; API key stays server-side in .env.",
+        "integration": "google-genai Python SDK with response_mime_type='application/json'"
+      },
+      "gemini-3.8-flash": {
+        "role": "Higher-Capability Comparison / Reasoning Model (Replacement for unavailable Pro SKU)",
+        "context_window": "1,048,576 input / 65,536 output tokens (models.list metadata)",
+        "tier_notes": "Selected after gemini-2.5-pro returned 404 NOT_FOUND for new API keys; higher per-call latency observed in live probe.",
+        "cost_notes": "Free tier ($0 within project quota; avoid unnecessary batch retries).",
+        "privacy_notes": "Only anonymised synthetic plant notes sent; ground-truth answers never transmitted.",
+        "integration": "google-genai Python SDK with response_mime_type='application/json'"
+      }
+    }
+  },
+  "run_at": "2026-12-10T11:22:57Z"
+}

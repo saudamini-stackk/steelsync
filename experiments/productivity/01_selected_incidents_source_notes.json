@@ -1,0 +1,100 @@
+{
+  "experiment": "SteelSync Manual vs AI-Assisted Productivity Experiment",
+  "case_study": "Academic Case Study #132 Variant B (Jamshedpur Plant)",
+  "sample_size": 10,
+  "frozen_incident_ids": [
+    "INC001",
+    "INC004",
+    "INC011",
+    "INC019",
+    "INC030",
+    "INC035",
+    "INC041",
+    "INC046",
+    "INC048",
+    "INC050"
+  ],
+  "selection_rationale": "Balanced 10-incident sample spanning Morning (5), Evening (2), Night (2), and Unknown (1) shifts; missing date/time/metadata cases (INC001, INC046, INC048, INC050); clear canonical hazards (oil/slip, suspended load, rusted floor grating, unshielded electrical cord, forklift traffic, acid mist); and ambiguous sensory observations (INC046 abnormal clicking, INC048 faint burning odour, INC050 unusual smell).",
+  "incidents": [
+    {
+      "incident_id": "INC001",
+      "date": "",
+      "time": "",
+      "shift": "Morning",
+      "location": "Walkway near Machine 4",
+      "raw_note": "During the morning shift, an operator nearly slipped near Machine 4 after noticing oil leaking onto the walkway. No injury was reported."
+    },
+    {
+      "incident_id": "INC004",
+      "date": "2026-11-03",
+      "time": "16:40",
+      "shift": "Evening",
+      "location": "Hydraulic Pump Room",
+      "raw_note": "At 16:40 on 2026-11-03 in the evening shift, a millwright nearly slipped in the Hydraulic Pump Room due to hydraulic oil pooling beside Pump B. No injury occurred."
+    },
+    {
+      "incident_id": "INC011",
+      "date": "2026-11-02",
+      "time": "09:30",
+      "shift": "Morning",
+      "location": "SMS Crane Bay 2",
+      "raw_note": "On 2026-11-02 at 09:30 morning shift in SMS Crane Bay 2, a suspended steel billet swung unexpectedly toward a rigger because the tag line was not attached. Worker stepped clear; no injury."
+    },
+    {
+      "incident_id": "INC019",
+      "date": "2026-11-11",
+      "time": "00:40",
+      "shift": "Night",
+      "location": "Pickling Line Drain",
+      "raw_note": "On 2026-11-11 at 00:40 night shift, a shift chemist nearly tripped into the Pickling Line Drain when a rusted grating panel shifted underfoot. No injury reported."
+    },
+    {
+      "incident_id": "INC030",
+      "date": "2026-11-17",
+      "time": "11:40",
+      "shift": "Morning",
+      "location": "Substation Annex",
+      "raw_note": "On 2026-11-17 at 11:40 morning shift in Substation Annex, an apprentice nearly stepped onto an unshielded temporary extension cord routed across the doorway. No injury."
+    },
+    {
+      "incident_id": "INC035",
+      "date": "2026-11-18",
+      "time": "08:05",
+      "shift": "Morning",
+      "location": "Dispatch Loading Dock",
+      "raw_note": "On 2026-11-18 at 08:05 morning shift at Dispatch Loading Dock, a forklift carrying high crates entered the pedestrian lane without sounding its horn. No collision or injury."
+    },
+    {
+      "incident_id": "INC041",
+      "date": "2026-11-08",
+      "time": "08:35",
+      "shift": "Morning",
+      "location": "Pickling Tank Line 2",
+      "raw_note": "On 2026-11-08 at 08:35 morning shift at Pickling Tank Line 2, acid mist escaped past a partially open exhaust hood causing brief throat irritation before the operator stepped back. No medical treatment required."
+    },
+    {
+      "incident_id": "INC046",
+      "date": "",
+      "time": "18:15",
+      "shift": "Evening",
+      "location": "Substation Exterior",
+      "raw_note": "At 18:15 during the evening shift, a guard heard an abnormal clicking sound near the substation exterior fence."
+    },
+    {
+      "incident_id": "INC048",
+      "date": "",
+      "time": "",
+      "shift": "",
+      "location": "Pump House Alley",
+      "raw_note": "A technician noticed a faint burning odour while passing Pump House Alley."
+    },
+    {
+      "incident_id": "INC050",
+      "date": "",
+      "time": "02:50",
+      "shift": "Night",
+      "location": "Rolling Mill Stand 1",
+      "raw_note": "During night shift at 02:50 at Rolling Mill Stand 1, a rigger noticed an unusual smell near the side wall."
+    }
+  ]
+}

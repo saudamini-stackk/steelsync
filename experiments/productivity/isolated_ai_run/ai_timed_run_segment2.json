@@ -1,0 +1,24 @@
+{
+  "segment": 2,
+  "target_ids": [
+    "INC048",
+    "INC050"
+  ],
+  "wall_clock_seconds": 41.2348,
+  "stage_durations_seconds": {
+    "stage1_validation": 0.0008,
+    "stage2_extraction_and_classification": 25.6901,
+    "stage3_counting_and_verification": 6.4539,
+    "stage4_report_generation_and_gate": 9.09
+  },
+  "stage2_processed_count": 2,
+  "stage2_processed_ids": [
+    "INC048",
+    "INC050"
+  ],
+  "stage2_error_count": 0,
+  "stage2_errors": [],
+  "stage3_total_records": 10,
+  "stage4_generated_count": 2,
+  "stage4_errors": []
+}

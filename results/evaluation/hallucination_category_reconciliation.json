@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-11T13:10:00Z",
+  "total_ledger_entries": 25,
+  "before_category_counts": {
+    "Compound metadata phrasing": 1,
+    "Unsupported factual claim": 8,
+    "Classification error": 1,
+    "Arithmetic error": 1,
+    "API / infrastructure failure": 4,
+    "Deterministic baseline error": 1,
+    "Ground-truth annotation defect": 8
+  },
+  "after_category_counts": {
+    "Compound metadata phrasing": 1,
+    "Unsupported factual claim": 8,
+    "Classification error": 1,
+    "Arithmetic error": 1,
+    "API / infrastructure failure": 5,
+    "Deterministic baseline error": 1,
+    "Ground-truth annotation defect": 8
+  },
+  "separated_taxonomy_breakdown": {
+    "Unsupported factual claim": {
+      "count": 8,
+      "ledger_ids": [
+        2,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24
+      ]
+    },
+    "Non-verbatim evidence quotation error": {
+      "count": 0,
+      "ledger_ids": []
+    },
+    "Classification error": {
+      "count": 1,
+      "ledger_ids": [
+        3
+      ]
+    },
+    "Extraction omission": {
+      "count": 0,
+      "ledger_ids": []
+    },
+    "Ground-truth annotation defect": {
+      "count": 8,
+      "ledger_ids": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "Arithmetic error": {
+      "count": 1,
+      "ledger_ids": [
+        4
+      ]
+    },
+    "API / infrastructure failure": {
+      "count": 5,
+      "ledger_ids": [
+        5,
+        6,
+        7,
+        23,
+        25
+      ]
+    },
+    "Deterministic baseline error": {
+      "count": 1,
+      "ledger_ids": [
+        8
+      ]
+    },
+    "Compound metadata phrasing": {
+      "count": 1,
+      "ledger_ids": [
+        1
+      ]
+    }
+  },
+  "auditor_corrections_applied": [
+    {
+      "ledger_id": 1,
+      "incident_id": "INC033",
+      "before_error_type": "Genuine unsupported AI claim",
+      "after_error_type": "Compound metadata phrasing",
+      "reason": "Raw source_evidence matched note verbatim (True); only compound actor label 'Pedestrian / Forklift driver' triggered metadata string check."
+    },
+    {
+      "ledger_id": 2,
+      "incident_id": "INC035",
+      "before_error_type": "Genuine unsupported AI claim",
+      "after_error_type": "Unsupported factual claim",
+      "reason": "Corrected misleading description that claimed non-verbatim source_evidence; actual unsupported item is inferred role who='Forklift operator' (not stated in text)."
+    },
+    {
+      "ledger_id": 3,
+      "incident_id": "INC046",
+      "before_error_type": "Classification error",
+      "after_error_type": "Classification error",
+      "reason": "Fixed location wording ('control cabinet' -> 'substation exterior fence') to match original input verbatim."
+    },
+    {
+      "ledger_ids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24
+      ],
+      "before_error_type": "Genuine unsupported AI claim",
+      "after_error_type": "Unsupported factual claim",
+      "reason": "Standardized onto exact 8-category evaluation reconciliation taxonomy; noted #22 INC046 (V1) also includes Classification error, and #17/#18/#20 co-occur with GT #12."
+    },
+    {
+      "ledger_id": 4,
+      "incident_id": "STAGE3-BATCH",
+      "before_error_type": "Arithmetic discrepancy",
+      "after_error_type": "Arithmetic error",
+      "reason": "Standardized onto exact 8-category evaluation reconciliation taxonomy."
+    }
+  ]
+}

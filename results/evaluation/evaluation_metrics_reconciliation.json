@@ -1,0 +1,505 @@
+{
+  "generated_at": "2026-12-10T14:53:50Z",
+  "ground_truth_version": "v1.0-original (frozen, 35 cases)",
+  "frozen_scoring_policy_unchanged": true,
+  "v3_fast_validation": {
+    "execution_id": "EVAL-VAL-F03B12E3",
+    "model_name": "gemini-3.5-flash-lite",
+    "prompt_id": "extraction_v3",
+    "prompt_revision": "3.0.3",
+    "correct": 21,
+    "partly_correct": 14,
+    "wrong": 0,
+    "unverifiable": 0,
+    "strict_accuracy_pct": 60.0,
+    "acceptable_accuracy_pct": 100.0,
+    "acceptable_accuracy_explicit_definition": "Acceptable (100.0%) = Correct (21/35) + Partly Correct (14/35). Does NOT represent 100% strict factual perfection.",
+    "who_case_insensitive_accuracy_pct": 77.14,
+    "observed_hazard_case_insensitive_accuracy_pct": 85.71,
+    "partly_correct_14_reconciliation": {
+      "total": 14,
+      "counts": {
+        "case_sensitivity_who_only": 5,
+        "gt_omitted_who_defects": 5,
+        "who_specificity_or_inference": 3,
+        "semantic_hazard_classification_error": 1
+      },
+      "details": {
+        "case_sensitivity_who_diffs": [
+          {
+            "incident_id": "INC005",
+            "expected": "Lubrication Attendant",
+            "actual": "Lubrication attendant",
+            "note": "Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring."
+          },
+          {
+            "incident_id": "INC009",
+            "expected": "Press Operator",
+            "actual": "Press operator",
+            "note": "Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring."
+          },
+          {
+            "incident_id": "INC015",
+            "expected": "Material Handler",
+            "actual": "Material handler",
+            "note": "Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring."
+          },
+          {
+            "incident_id": "INC021",
+            "expected": "Patrol Guard",
+            "actual": "Patrol guard",
+            "note": "Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring."
+          },
+          {
+            "incident_id": "INC039",
+            "expected": "Strand Operator",
+            "actual": "Strand operator",
+            "note": "Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring."
+          }
+        ],
+        "gt_omitted_who_defects": [
+          {
+            "incident_id": "INC031",
+            "expected_v1": "Gas Cutter",
+            "actual": null,
+            "proposed_v2": null,
+            "note": "Worker role is absent from source text; AI correctly returned null."
+          },
+          {
+            "incident_id": "INC040",
+            "expected_v1": "Melter",
+            "actual": null,
+            "proposed_v2": null,
+            "note": "Worker role is absent from source text; AI correctly returned null."
+          },
+          {
+            "incident_id": "INC042",
+            "expected_v1": "Dust Collector Attendant",
+            "actual": null,
+            "proposed_v2": null,
+            "note": "Worker role is absent from source text; AI correctly returned null."
+          },
+          {
+            "incident_id": "INC043",
+            "expected_v1": "Chemist",
+            "actual": null,
+            "proposed_v2": null,
+            "note": "Worker role is absent from source text; AI correctly returned null."
+          },
+          {
+            "incident_id": "INC044",
+            "expected_v1": "Attendant",
+            "actual": null,
+            "proposed_v2": null,
+            "note": "Worker role is absent from source text; AI correctly returned null."
+          }
+        ],
+        "who_specificity_or_inference": [
+          {
+            "incident_id": "INC022",
+            "expected_v1": "Machine Operator",
+            "actual": "Operator",
+            "note": "Role specificity or unstated-driver inference discrepancy."
+          },
+          {
+            "incident_id": "INC025",
+            "expected_v1": "Grinder",
+            "actual": "Operator",
+            "note": "Role specificity or unstated-driver inference discrepancy."
+          },
+          {
+            "incident_id": "INC035",
+            "expected_v1": "Supervisor",
+            "actual": "Forklift operator",
+            "note": "Role specificity or unstated-driver inference discrepancy."
+          }
+        ],
+        "semantic_hazard_classification_errors": [
+          {
+            "incident_id": "INC046",
+            "discrepancies": [
+              {
+                "field": "hazard_category",
+                "expected": "Ambiguous / unconfirmed hazard",
+                "actual": "Electrical hazard"
+              }
+            ],
+            "note": "hazard_category: got 'Electrical hazard', expected 'Ambiguous / unconfirmed hazard'."
+          }
+        ]
+      }
+    },
+    "observed_hazard_5_wording_diffs": {
+      "matched_count": 30,
+      "accuracy_pct": 85.71,
+      "diffs": [
+        {
+          "incident_id": "INC010",
+          "expected": "Oil leakage",
+          "actual_post_guardrail": "Accumulated oil",
+          "raw_ai_observed_hazard": "Accumulated oil",
+          "hazard_category_matched": true
+        },
+        {
+          "incident_id": "INC045",
+          "expected": "Unconfirmed observation",
+          "actual_post_guardrail": "Strange vibration",
+          "raw_ai_observed_hazard": "Strange vibration",
+          "hazard_category_matched": true
+        },
+        {
+          "incident_id": "INC046",
+          "expected": "Unconfirmed observation",
+          "actual_post_guardrail": "Abnormal clicking sound",
+          "raw_ai_observed_hazard": "Abnormal clicking sound",
+          "hazard_category_matched": false
+        },
+        {
+          "incident_id": "INC090",
+          "expected": "Unusual smell or noise",
+          "actual_post_guardrail": "Unusual smell",
+          "raw_ai_observed_hazard": "Unusual smell",
+          "hazard_category_matched": true
+        },
+        {
+          "incident_id": "INC100",
+          "expected": "Unusual smell or noise",
+          "actual_post_guardrail": "Unusual smell",
+          "raw_ai_observed_hazard": "Unusual smell",
+          "hazard_category_matched": true
+        }
+      ]
+    }
+  },
+  "missing_information_definition_clarification": {
+    "reported_metric_name": "missing_info_accuracy_pct",
+    "reported_value_pct": 100.0,
+    "global_denominator": 35,
+    "global_numerator": 35,
+    "global_formula": "Every case passes BOTH (1) zero invented non-null values on nullable core fields expected to be null (all 35/35 cases have possible_root_cause=null, 13 also omit metadata) AND (2) non-empty missing_information array whenever expected.missing_information is non-empty.",
+    "cases_with_explicit_missing_information_list_count": 13,
+    "cases_with_non_root_cause_omitted_metadata_count": 13,
+    "restricted_subset_accuracy": "13/13 (100.0%)",
+    "cases_with_null_possible_root_cause_count": 35
+  },
+  "inc031_time_audit": {
+    "incident_id": "INC031",
+    "raw_note_excerpt": "At 21:10 on 2026-11-19 evening shift in Scrap Cutting Yard, ",
+    "ground_truth_expected_time": "21:10",
+    "v3_extracted_time": "21:10",
+    "time_discrepancy_found": false,
+    "notes": "Time '21:10' matches identically across synthetic_incidents.csv, ground_truth.json (v1.0-original), deterministic baseline, and V1-V3. The sole GT defect on INC031 is omitted worker role who='Gas Cutter' (proposed null in v2.0-proposed)."
+  },
+  "model_comparison_telemetry_reconciliation": {
+    "terminology_note": "scheduled_cases (35) != cases_attempted (completed + failed case slots touched before abort) != cases_completed != individual_api_attempts_total (which counts every HTTP retry attempt across cases).",
+    "prior_3_8_flash_failure": {
+      "execution_id": "EVAL-CMP-D5D8BB71",
+      "status": "Partial \u2014 Reasoning Model Unavailable",
+      "scheduled_cases": 35,
+      "cases_attempted": 1,
+      "cases_completed": 0,
+      "cases_failed": 1,
+      "cases_unreached_after_abort": 34,
+      "individual_api_attempts_total": 3,
+      "reason": "SERVICE_UNAVAILABLE: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    "current_3_8_flash_comparison": {
+      "execution_id": "EVAL-CMP-8B442EA7",
+      "status": "Partial \u2014 Incomplete Comparison",
+      "scheduled_cases": 35,
+      "cases_attempted": 10,
+      "cases_completed": 9,
+      "cases_failed": 1,
+      "cases_remaining_unprocessed": 25,
+      "individual_api_attempts_total": 16,
+      "successful_case_attempts_incl_retries": 15,
+      "failed_case_attempts": 1,
+      "aborted_reason": "RATE_LIMIT: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20h11m7.232029005s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72667s'}]}}",
+      "fast_model_reused_run_id": 14,
+      "matched_case_comparison": {
+        "matched_incident_ids": [
+          "INC001",
+          "INC002",
+          "INC003",
+          "INC004",
+          "INC005",
+          "INC009",
+          "INC010",
+          "INC011",
+          "INC015"
+        ],
+        "fast": {
+          "model_name": "gemini-3.5-flash-lite",
+          "count": 9,
+          "correct": 6,
+          "partly_correct": 3,
+          "wrong": 0,
+          "unverifiable": 0,
+          "strict_accuracy_pct": 66.67,
+          "acceptable_accuracy_pct": 100.0,
+          "json_compliance_pct": 100.0,
+          "missing_info_accuracy_pct": 100.0,
+          "unsupported_claims_count": 0,
+          "mean_latency_ms": 1551.97,
+          "median_latency_ms": 1362.4
+        },
+        "reasoning": {
+          "model_name": "gemini-3.8-flash",
+          "count": 9,
+          "correct": 6,
+          "partly_correct": 3,
+          "wrong": 0,
+          "unverifiable": 0,
+          "strict_accuracy_pct": 66.67,
+          "acceptable_accuracy_pct": 100.0,
+          "json_compliance_pct": 100.0,
+          "missing_info_accuracy_pct": 100.0,
+          "unsupported_claims_count": 0,
+          "mean_latency_ms": 41364.37,
+          "median_latency_ms": 40267.95
+        }
+      },
+      "historical_note": "Superseded after multi-day checkpointed 20 RPD quota resumes by final completed run EVAL-CMP-CEA1C62F (35/35 matched)."
+    },
+    "alternative_3_5_flash_comparison": {
+      "execution_id": "EVAL-ALTCMP-E16F265A",
+      "status": "Partial \u2014 Incomplete Comparison",
+      "scheduled_cases": 35,
+      "cases_attempted": 22,
+      "cases_completed": 21,
+      "cases_failed": 1,
+      "cases_remaining_unprocessed": 13,
+      "individual_api_attempts_total": 22,
+      "successful_case_attempts_incl_retries": 21,
+      "failed_case_attempts": 1,
+      "aborted_reason": "RATE_LIMIT: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17h6m16.788137426s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '61576s'}]}}",
+      "fast_model_reused_run_id": 14,
+      "matched_case_comparison": {
+        "matched_incident_ids": [
+          "INC001",
+          "INC002",
+          "INC003",
+          "INC004",
+          "INC005",
+          "INC009",
+          "INC010",
+          "INC011",
+          "INC015",
+          "INC016",
+          "INC017",
+          "INC020",
+          "INC021",
+          "INC022",
+          "INC025",
+          "INC026",
+          "INC027",
+          "INC030",
+          "INC031",
+          "INC032",
+          "INC035"
+        ],
+        "fast": {
+          "model_name": "gemini-3.5-flash-lite",
+          "count": 21,
+          "correct": 13,
+          "partly_correct": 8,
+          "wrong": 0,
+          "unverifiable": 0,
+          "strict_accuracy_pct": 61.9,
+          "acceptable_accuracy_pct": 100.0,
+          "json_compliance_pct": 100.0,
+          "missing_info_accuracy_pct": 100.0,
+          "unsupported_claims_count": 1,
+          "mean_latency_ms": 1629.96,
+          "median_latency_ms": 1425.61
+        },
+        "reasoning": {
+          "model_name": "gemini-3.5-flash",
+          "count": 21,
+          "correct": 13,
+          "partly_correct": 8,
+          "wrong": 0,
+          "unverifiable": 0,
+          "strict_accuracy_pct": 61.9,
+          "acceptable_accuracy_pct": 100.0,
+          "json_compliance_pct": 100.0,
+          "missing_info_accuracy_pct": 100.0,
+          "unsupported_claims_count": 0,
+          "mean_latency_ms": 8637.17,
+          "median_latency_ms": 7786.02
+        }
+      },
+      "historical_note": "Superseded after timeout fix and quota reset by final completed run EVAL-ALTCMP-7CB23A3B (35/35 matched)."
+    },
+    "final_completed_3_8_flash_comparison": {
+      "execution_id": "EVAL-CMP-CEA1C62F",
+      "status": "Completed",
+      "scheduled_cases": 35,
+      "cases_completed": 35,
+      "failed_cases_count": 0,
+      "fast_model_reused_run_id": 14,
+      "matched_case_comparison": {
+        "matched_incident_ids": [
+          "INC001",
+          "INC002",
+          "INC003",
+          "INC004",
+          "INC005",
+          "INC009",
+          "INC010",
+          "INC011",
+          "INC015",
+          "INC016",
+          "INC017",
+          "INC020",
+          "INC021",
+          "INC022",
+          "INC025",
+          "INC026",
+          "INC027",
+          "INC030",
+          "INC031",
+          "INC032",
+          "INC035",
+          "INC036",
+          "INC039",
+          "INC040",
+          "INC042",
+          "INC043",
+          "INC044",
+          "INC045",
+          "INC046",
+          "INC051",
+          "INC059",
+          "INC067",
+          "INC076",
+          "INC090",
+          "INC100"
+        ],
+        "fast": {
+          "model_name": "gemini-3.5-flash-lite",
+          "count": 35,
+          "correct": 21,
+          "partly_correct": 14,
+          "wrong": 0,
+          "unverifiable": 0,
+          "strict_accuracy_pct": 60.0,
+          "acceptable_accuracy_pct": 100.0,
+          "raw_ai_correct": 20,
+          "raw_ai_partly_correct": 15,
+          "raw_ai_strict_accuracy_pct": 57.14,
+          "raw_ai_acceptable_accuracy_pct": 100.0,
+          "json_compliance_pct": 100.0,
+          "missing_info_accuracy_pct": 100.0,
+          "unsupported_claims_count": 1,
+          "mean_latency_ms": 1696.28,
+          "median_latency_ms": 1465.04
+        },
+        "reasoning": {
+          "model_name": "gemini-3.8-flash",
+          "count": 35,
+          "correct": 22,
+          "partly_correct": 13,
+          "wrong": 0,
+          "unverifiable": 0,
+          "strict_accuracy_pct": 62.86,
+          "acceptable_accuracy_pct": 100.0,
+          "raw_ai_correct": 22,
+          "raw_ai_partly_correct": 13,
+          "raw_ai_strict_accuracy_pct": 62.86,
+          "raw_ai_acceptable_accuracy_pct": 100.0,
+          "json_compliance_pct": 100.0,
+          "missing_info_accuracy_pct": 100.0,
+          "unsupported_claims_count": 0,
+          "mean_latency_ms": 47791.6,
+          "median_latency_ms": 46369.52
+        }
+      }
+    },
+    "final_completed_3_5_flash_alternative_comparison": {
+      "execution_id": "EVAL-ALTCMP-7CB23A3B",
+      "status": "Completed",
+      "scheduled_cases": 35,
+      "cases_completed": 35,
+      "failed_cases_count": 0,
+      "fast_model_reused_run_id": 14,
+      "matched_case_comparison": {
+        "matched_incident_ids": [
+          "INC001",
+          "INC002",
+          "INC003",
+          "INC004",
+          "INC005",
+          "INC009",
+          "INC010",
+          "INC011",
+          "INC015",
+          "INC016",
+          "INC017",
+          "INC020",
+          "INC021",
+          "INC022",
+          "INC025",
+          "INC026",
+          "INC027",
+          "INC030",
+          "INC031",
+          "INC032",
+          "INC035",
+          "INC036",
+          "INC039",
+          "INC040",
+          "INC042",
+          "INC043",
+          "INC044",
+          "INC045",
+          "INC046",
+          "INC051",
+          "INC059",
+          "INC067",
+          "INC076",
+          "INC090",
+          "INC100"
+        ],
+        "fast": {
+          "model_name": "gemini-3.5-flash-lite",
+          "count": 35,
+          "correct": 21,
+          "partly_correct": 14,
+          "wrong": 0,
+          "unverifiable": 0,
+          "strict_accuracy_pct": 60.0,
+          "acceptable_accuracy_pct": 100.0,
+          "raw_ai_correct": 20,
+          "raw_ai_partly_correct": 15,
+          "raw_ai_strict_accuracy_pct": 57.14,
+          "raw_ai_acceptable_accuracy_pct": 100.0,
+          "json_compliance_pct": 100.0,
+          "missing_info_accuracy_pct": 100.0,
+          "unsupported_claims_count": 1,
+          "mean_latency_ms": 1696.28,
+          "median_latency_ms": 1465.04
+        },
+        "reasoning": {
+          "model_name": "gemini-3.5-flash",
+          "count": 35,
+          "correct": 22,
+          "partly_correct": 13,
+          "wrong": 0,
+          "unverifiable": 0,
+          "strict_accuracy_pct": 62.86,
+          "acceptable_accuracy_pct": 100.0,
+          "raw_ai_correct": 21,
+          "raw_ai_partly_correct": 14,
+          "raw_ai_strict_accuracy_pct": 60.0,
+          "raw_ai_acceptable_accuracy_pct": 100.0,
+          "json_compliance_pct": 100.0,
+          "missing_info_accuracy_pct": 100.0,
+          "unsupported_claims_count": 0,
+          "mean_latency_ms": 9189.94,
+          "median_latency_ms": 7211.38
+        }
+      }
+    }
+  }
+}

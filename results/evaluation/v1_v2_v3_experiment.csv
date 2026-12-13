@@ -1,0 +1,4 @@
+prompt_id,prompt_revision,prompt_hash,status,total_cases,correct,partly_correct,wrong,strict_accuracy_pct,acceptable_accuracy_pct,raw_ai_strict_accuracy_pct,unsupported_claims_count,missing_info_accuracy_pct,json_compliance_pct,avg_latency_ms
+extraction_v1,1.0.3,8c8973092ed8,Completed,35,18,16,1,51.43,97.14,48.57,5,88.57,100.0,1594.61
+extraction_v2,2.0.3,5011e174efe2,Completed,35,21,14,0,60.0,100.0,54.29,1,100.0,100.0,1707.09
+extraction_v3,3.0.3,c0817d34bd7c,Completed,35,21,14,0,60.0,100.0,57.14,1,100.0,100.0,1696.28

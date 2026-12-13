@@ -1,0 +1,47 @@
+{
+  "dataset_name": "SteelSync Isolated Live AI Pilot Dataset",
+  "purpose": "Pre-batch live AI stabilization across 5 independent development cases covering oil leakage, ambiguous observation, misleading guard/electrical terminology, missing metadata/injury, and explicit immediate causal mechanism without systemic root cause.",
+  "isolation_policy": "Must NEVER be merged into data/synthetic_incidents.csv, data/ground_truth.json, or official 110-incident analytics in data/steelsync.db.",
+  "incidents": [
+    {
+      "incident_id": "PILOT_01",
+      "date": "2026-12-03",
+      "time": "09:40",
+      "shift": "Morning",
+      "location": "Coil Storage Rack B",
+      "raw_note": "On 2026-12-03 at 09:40 during the morning shift near Coil Storage Rack B, a crane helper noticed gear oil dripping onto the pedestrian walkway. No injury was reported."
+    },
+    {
+      "incident_id": "PILOT_02",
+      "date": null,
+      "time": null,
+      "shift": null,
+      "location": "Tool Crib 4",
+      "raw_note": "A storekeeper noted an intermittent chemical tang lingering inside Tool Crib 4."
+    },
+    {
+      "incident_id": "PILOT_03",
+      "date": null,
+      "time": null,
+      "shift": "Evening",
+      "location": "Billet Shear Panel 2",
+      "raw_note": "During the evening shift near Billet Shear Panel 2, an electrician spotted brittle cable insulation with exposed copper conductors tucked behind a damaged plastic splash guard. No injury occurred."
+    },
+    {
+      "incident_id": "PILOT_04",
+      "date": null,
+      "time": null,
+      "shift": "Night",
+      "location": "Billet Cooling Bed 5",
+      "raw_note": "During the night shift along Billet Cooling Bed 5, an unsecured steel floor grate shifted underfoot beside the conveyor rail."
+    },
+    {
+      "incident_id": "PILOT_05",
+      "date": "2026-12-04",
+      "time": "19:25",
+      "shift": "Evening",
+      "location": "Pickling Vat 1",
+      "raw_note": "On 2026-12-04 at 19:25 during the evening shift at Pickling Vat 1, caustic mist drifted into the aisle because the exhaust scrubber damper remained closed. A trainee stepped back unharmed."
+    }
+  ]
+}

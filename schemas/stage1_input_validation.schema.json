@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "stage1_input_validation.schema.json",
+  "title": "Stage 1 Input Validation Contract",
+  "description": "Validates incoming synthetic incident records for ID format, required text, shift validity, and duplicate detection.",
+  "type": "object",
+  "required": [
+    "batch_id",
+    "total_received",
+    "valid_count",
+    "invalid_count",
+    "duplicate_ids",
+    "validated_records",
+    "rejected_records",
+    "gate_passed"
+  ],
+  "properties": {
+    "batch_id": { "type": "string" },
+    "total_received": { "type": "integer", "minimum": 0 },
+    "valid_count": { "type": "integer", "minimum": 0 },
+    "invalid_count": { "type": "integer", "minimum": 0 },
+    "duplicate_ids": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "validated_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["incident_id", "raw_note", "shift", "validation_warnings"],
+        "properties": {
+          "incident_id": { "type": "string", "pattern": "^(INC[0-9]{3,}|(?:DEV|PILOT)_[A-Z0-9_]{2,})$" },
+          "raw_note": { "type": "string", "minLength": 10 },
+          "shift": { "type": ["string", "null"], "enum": ["Morning", "Evening", "Night", null] },
+          "date": { "type": ["string", "null"] },
+          "time": { "type": ["string", "null"] },
+          "location": { "type": ["string", "null"] },
+          "validation_warnings": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "rejected_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["incident_id", "reason"],
+        "properties": {
+          "incident_id": { "type": ["string", "null"] },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "gate_passed": { "type": "boolean" }
+  }
+}

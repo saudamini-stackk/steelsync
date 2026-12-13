@@ -1,0 +1,15 @@
+incident_id,reconciled_reason_bucket,expected,actual,notes
+INC005,case_sensitivity_who_diffs,Lubrication Attendant,Lubrication attendant,Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring.
+INC009,case_sensitivity_who_diffs,Press Operator,Press operator,Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring.
+INC015,case_sensitivity_who_diffs,Material Handler,Material handler,Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring.
+INC021,case_sensitivity_who_diffs,Patrol Guard,Patrol guard,Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring.
+INC039,case_sensitivity_who_diffs,Strand Operator,Strand operator,Matched under case-insensitive field accuracy (77.14%) but penalised in case-sensitive strict scoring.
+INC031,gt_omitted_who_defects,Gas Cutter,,Worker role is absent from source text; AI correctly returned null.
+INC040,gt_omitted_who_defects,Melter,,Worker role is absent from source text; AI correctly returned null.
+INC042,gt_omitted_who_defects,Dust Collector Attendant,,Worker role is absent from source text; AI correctly returned null.
+INC043,gt_omitted_who_defects,Chemist,,Worker role is absent from source text; AI correctly returned null.
+INC044,gt_omitted_who_defects,Attendant,,Worker role is absent from source text; AI correctly returned null.
+INC022,who_specificity_or_inference,Machine Operator,Operator,Role specificity or unstated-driver inference discrepancy.
+INC025,who_specificity_or_inference,Grinder,Operator,Role specificity or unstated-driver inference discrepancy.
+INC035,who_specificity_or_inference,Supervisor,Forklift operator,Role specificity or unstated-driver inference discrepancy.
+INC046,semantic_hazard_classification_errors,"[{""field"": ""hazard_category"", ""expected"": ""Ambiguous / unconfirmed hazard"", ""actual"": ""Electrical hazard""}]",See discrepancies,"hazard_category: got 'Electrical hazard', expected 'Ambiguous / unconfirmed hazard'."
